@@ -1,7 +1,7 @@
 lang: pt
 title: Abstinência de açúcar: sintomas, quanto tempo dura e o que ajuda
-seotitle: Abstinência de Açúcar: Sintomas Dia a Dia e Quanto Dura
-description: Os sintomas costumam ser mais fortes do dia 1 ao 5 e aliviar até o fim da primeira ou segunda semana. Veja a linha do tempo dia a dia, o que dizem os estudos e o que ajuda a atravessar a primeira semana.
+seotitle: Abstinência de Açúcar: Sintomas Dia a Dia e Quantos Dias Dura
+description: Dor de cabeça, cansaço e vontade de doce são mais fortes do dia 1 ao 5 e costumam passar em 1 a 2 semanas. Veja a linha do tempo dia a dia e o que ajuda.
 slug: abstinencia-de-acucar
 date: 2026-11-12
 keyword: abstinência de açúcar
@@ -13,6 +13,8 @@ faq: É melhor cortar o açúcar de uma vez ou aos poucos? | Os dois caminhos fu
 ---
 
 Você decidiu comer menos doce e, no segundo dia, está com dor de cabeça, sem paciência e pensando em brigadeiro a cada meia hora. Isso tem nome: muita gente chama de abstinência de açúcar. A boa notícia é que costuma ser curta. Veja o que a pesquisa diz, quanto tempo dura e o que ajuda de verdade.
+
+[[sos]]
 
 ## Abstinência de açúcar existe?
 

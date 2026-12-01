@@ -32,7 +32,13 @@ S = {
         locale="en_US", home="/", blog="/blog/", app=app_link("blog"), get="Get the app", blog_label="Blog",
         by="By the Pipgrove team.", read="min read", quick="Quick answers", more="Keep reading",
         cta_h="Beat cravings. <em>Grow a garden.</em>",
-        cta_p="Pipgrove gives you an SOS for cravings, a garden that grows with every sugar-free day and a kind letter each morning. Free for your first week.",
+        cta_p="Pipgrove gives you an SOS for cravings, a garden that grows with every sugar-free day and a kind letter each morning. Try it free for 7 days.",
+        tip_scan_h="See the hidden sugar before you buy",
+        tip_scan_p="Scan a barcode in the store and Pipgrove shows the sugar in cubes, so you can see it before it goes in your cart.",
+        tip_scan_a="Try the sugar scanner",
+        tip_sos_h="Craving right now?",
+        tip_sos_p="Open Pipgrove's 2-minute SOS. Breathe with Pip until the urge passes, no guilt and no calorie counting.",
+        tip_sos_a="Try the 2-minute SOS",
         badge="Download on the App Store",
         foot="Pipgrove is a calm iPhone coach for quitting added sugar. <a href=\"/\">See how it works</a>.",
         legal="Articles are for general information and are not medical advice. Apple and the App Store are trademarks of Apple Inc. © 2026 Pipgrove",
@@ -47,7 +53,13 @@ S = {
         locale="pt_BR", home="/pt/", blog="/pt/blog/", app=app_link("pt-blog"), get="Baixar o app", blog_label="Blog",
         by="Pela equipe Pipgrove.", read="min de leitura", quick="Respostas rápidas", more="Continue lendo",
         cta_h="Vença a vontade. <em>Cultive um jardim.</em>",
-        cta_p="O Pipgrove tem um SOS para a vontade de doce, um jardim que cresce a cada dia sem açúcar e uma carta gentil toda manhã. Grátis na primeira semana.",
+        cta_p="O Pipgrove tem um SOS para a vontade de doce, um jardim que cresce a cada dia sem açúcar e uma carta gentil toda manhã. Teste grátis por 7 dias.",
+        tip_scan_h="Veja o açúcar escondido antes de comprar",
+        tip_scan_p="Escaneie o código de barras no mercado e o Pipgrove mostra o açúcar em cubos antes de ir para o carrinho.",
+        tip_scan_a="Testar o leitor de açúcar",
+        tip_sos_h="Bateu a vontade de doce agora?",
+        tip_sos_p="Abra o SOS de 2 minutos do Pipgrove. Respire com o Pip até a vontade passar, sem culpa e sem contar calorias.",
+        tip_sos_a="Testar o SOS de 2 minutos",
         badge="Baixar na App Store",
         foot="Pipgrove é um coach calmo para iPhone que ajuda a largar o açúcar adicionado. <a href=\"/pt/\">Veja como funciona</a>.",
         legal="Os artigos são informativos e não substituem orientação médica. Apple e App Store são marcas da Apple Inc. © 2026 Pipgrove",
@@ -62,7 +74,13 @@ S = {
         locale="tr_TR", home="/tr/", blog="/tr/blog/", app=app_link("tr-blog"), get="Uygulamayı indir", blog_label="Blog",
         by="Pipgrove ekibi.", read="dk okuma", quick="Kısa cevaplar", more="Okumaya devam et",
         cta_h="Tatlı krizini yen. <em>Bir bahçe büyüt.</em>",
-        cta_p="Pipgrove'da tatlı krizi için bir SOS düğmesi, şekersiz geçen her günle büyüyen bir bahçe ve her sabah nazik bir mektup var. İlk hafta ücretsiz.",
+        cta_p="Pipgrove'da tatlı krizi için bir SOS düğmesi, şekersiz geçen her günle büyüyen bir bahçe ve her sabah nazik bir mektup var. 7 gün ücretsiz dene.",
+        tip_scan_h="Gizli şekeri almadan önce gör",
+        tip_scan_p="Markette ürünün barkodunu tara, Pipgrove şekeri küp olarak göstersin. Sepete girmeden önce gör.",
+        tip_scan_a="Şeker tarayıcıyı dene",
+        tip_sos_h="Tatlı krizi şu an mı geldi?",
+        tip_sos_p="Pipgrove'un 2 dakikalık SOS'unu aç. Pip ile nefes al, istek geçene kadar bekle. Suçluluk yok, kalori sayma yok.",
+        tip_sos_a="2 dakikalık SOS'u dene",
         badge="App Store'dan indir",
         foot="Pipgrove, eklenmiş şekeri bırakmana yardım eden sakin bir iPhone koçu. <a href=\"/tr/\">Nasıl çalıştığını gör</a>.",
         legal="Yazılar genel bilgi amaçlıdır, tıbbi tavsiye yerine geçmez. Apple ve App Store, Apple Inc.'in ticari markalarıdır. © 2026 Pipgrove",
@@ -184,6 +202,11 @@ def post_page(p, others):
     if p["faq"]:
         faq_html = f'<section class="post-faq" aria-labelledby="faq-h"><h2 id="faq-h">{s["quick"]}</h2>' + "".join(
             f"<details><summary>{html.escape(q)}</summary><p>{html.escape(a)}</p></details>" for q, a in p["faq"]) + "</section>"
+    for kind, img in (("scan", "pip_encourage"), ("sos", "pip_calm")):
+        tip = (f'<aside class="tip" aria-label="Pipgrove"><img src="/assets/art/{img}.webp" alt="" width="64" height="64" loading="lazy" decoding="async">'
+               f'<div><p class="tip-h">{s["tip_" + kind + "_h"]}</p><p>{s["tip_" + kind + "_p"]}</p>'
+               f'<a href="{s["app"].replace("ct=", "ct=" + kind + "-")}">{s["tip_" + kind + "_a"]} &rarr;</a></div></aside>')
+        p["html"] = re.sub(rf"<p>\[\[{kind}\]\]</p>", lambda m: tip, p["html"])
     more = "".join(f'<li><a href="{o["path"]}">{html.escape(o["title"])}</a></li>' for o in others[:6])
     minutes = max(1, round(p["words"] / 230))
     out = head(s, lang, title=html.escape(p.get("seotitle", p["title"])), description=html.escape(p["description"]), url=url,
