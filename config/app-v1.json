@@ -1,7 +1,13 @@
 {
   "paywallXDelayMs": 1500,
-  "day3Paywall": true,
+  "day3Paywall": false,
   "lifetime": true,
   "giftOffer": false,
-  "freeScansPerDay": 3
+  "freeScansPerDay": 3,
+  "notice": {
+    "id": "v120-update",
+    "title": "Pipgrove 1.2 is here",
+    "body": "New: the sugar scanner is on Home, reminders arrive right before your usual craving time, and a gentle fresh start after a slip. Already updated? Just close this.",
+    "url": "https://apps.apple.com/app/id6831633288"
+  }
 }
