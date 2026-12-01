@@ -182,6 +182,18 @@
       note: "Porsiyon 20 g (yaklaşık 3-4 kare). %70-85 ve %60-69 değerleri USDA FoodData Central'dan, diğerleri tipik etiket değerleri; markaya göre değişir, kendi etiketine bak. Bir küp yaklaşık 4 g.",
       list: [["Bitter %90, 20 g (tipik)", 2], ["Bitter %85, 20 g (tipik)", 3], ["Bitter %70, 20 g", 5], ["Bitter %60, 20 g", 7],
         ["Sütlü çikolata, 20 g", 10], ["Beyaz çikolata, 20 g", 12], ["Bitter %70, 80 g tablet", 19], ["Sütlü çikolata, 80 g tablet", 42]] },
+    cranberry: { h: "Cranberry drinks and snacks, in sugar cubes", of: "of sugar", about: "about", cubes: "sugar cubes", cube1: "sugar cube", none: "no cubes", limit: 25,
+      note: "Fresh cranberries from USDA FoodData Central (about 4 g of sugar per 100 g); the other values are typical US labels for an 8 oz (240 ml) glass or the serving shown and vary a lot by brand, so check yours. One cube is about 4 g. Red cubes go past the AHA's 25 g a day suggested for most women.",
+      list: [["Cranberry juice cocktail, 8 oz (typical)", 28], ["100% juice cranberry blend, 8 oz (typical)", 28], ["Light cranberry cocktail, 8 oz (typical)", 10],
+        ["Pure unsweetened cranberry juice, 8 oz (typical)", 9], ["Diet cranberry drink, 8 oz", 0], ["Fresh cranberries, 1 cup (100 g)", 4], ["Sweetened dried cranberries, 1/4 cup (typical)", 28], ["Canned cranberry sauce, 1/4 cup (typical)", 22]] },
+    cafe: { h: "Açúcar no café ao longo do dia, em cubos", of: "de açúcar", about: "cerca de", cubes: "cubos de açúcar", cube1: "cubo de açúcar", none: "nenhum cubo", limit: 25,
+      note: "Uma colher de chá rasa de açúcar tem cerca de 4 g, e um sachê costuma ter 5 g; confira a sua medida. Um cubo tem cerca de 4 g. Os cubos vermelhos passam dos 25 g por dia que a OMS considera o ideal de açúcar livre.",
+      list: [["1 cafezinho, 1 colher de chá", 4], ["1 cafezinho, 2 colheres de chá", 8], ["4 cafezinhos, 2 colheres cada", 32], ["6 cafezinhos, 2 colheres cada", 48],
+        ["4 cafezinhos, meia colher cada", 8], ["1 sachê de açúcar (5 g)", 5], ["Café sem açúcar, quantos forem", 0]] },
+    muz: { h: "Muz ve muzlu ürünler, küp şekerle", of: "şeker", about: "yaklaşık", cubes: "küp şeker", none: "küp yok", limit: 25,
+      note: "Taze muz değerleri USDA FoodData Central'dan (100 g'da yaklaşık 12 g şeker, kabuksuz ağırlık). Muz cipsi ve muzlu süt tipik değerlerdir, markaya göre değişir; kendi etiketine bak. Bir küp yaklaşık 4 g. Bütün meyvedeki şeker DSÖ'ye göre serbest şeker sayılmaz.",
+      list: [["Küçük muz (yaklaşık 100 g)", 12], ["Orta boy muz (yaklaşık 120 g)", 14], ["Büyük muz (yaklaşık 135 g)", 17], ["Yarım orta boy muz", 7],
+        ["Muz cipsi, 1 avuç (30 g, tipik)", 10], ["Hazır muzlu süt, 200 ml (tipik)", 22], ["Orta boy elma, 1 tane", 19]] },
     tr: { h: "Bir içecek seç, küp şekeri gör", of: "şeker", about: "yaklaşık", cubes: "küp şeker", none: "küp yok", limit: 25,
       note: "Kola değerleri 100 ml'de yaklaşık 10,6 g şekerle hesaplandı; nektar tipik bir değer. Kendi etiketine bak. Bir küp yaklaşık 4 g. Kırmızı küpler DSÖ'nün ideal günlük 25 g serbest şeker sınırını aşan kısım.",
       list: [["Kola, 200 ml bardak", 21], ["Kola, 330 ml kutu", 35], ["Kola, 500 ml şişe", 53], ["Kola, 1 litre", 106],
@@ -202,7 +214,7 @@
     out.append(big, cb); root.append(row, out);
     root.appendChild(el("p", "tool-note", D.note));
     function show(d) {
-      big.innerHTML = d[1] ? "<b>" + d[1] + " g</b> " + D.of + " · " + D.about + " <b>" + Math.round(d[1] / CUBE) + " " + D.cubes + "</b>" : "<b>0 g</b> " + D.of + " · " + D.none;
+      big.innerHTML = d[1] ? "<b>" + d[1] + " g</b> " + D.of + " · " + D.about + " <b>" + Math.round(d[1] / CUBE) + " " + (Math.round(d[1] / CUBE) === 1 && D.cube1 ? D.cube1 : D.cubes) + "</b>" : "<b>0 g</b> " + D.of + " · " + D.none;
       cubes(cb, d[1], D.limit);
     }
     show(drinks[0]);
