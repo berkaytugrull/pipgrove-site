@@ -2,7 +2,7 @@
   "paywallXDelayMs": 1500,
   "day3Paywall": false,
   "lifetime": true,
-  "giftOffer": false,
+  "giftOffer": true,
   "freeScansPerDay": 3,
   "notice": {
     "id": "v120-update",
