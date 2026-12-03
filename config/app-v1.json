@@ -4,9 +4,5 @@
   "lifetime": true,
   "giftOffer": true,
   "freeScansPerDay": 3,
-  "notice": {
-    "id": "v120-update",
-    "title": "A new Pipgrove is out",
-    "body": "New: the sugar scanner is on Home, reminders arrive right before your usual craving time, and a gentle fresh start after a slip. Update from your app store. Already updated? Just close this."
-  }
+  "recommendedIos": "1.2.1"
 }
