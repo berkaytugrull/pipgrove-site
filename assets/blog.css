@@ -53,7 +53,7 @@ h1, h2, h3 { font-weight: 400; text-wrap: balance; }
 
 .cta { display: flex; gap: 22px; align-items: center; margin: 56px 0 0; padding: 26px; border-radius: 26px; border: 1px solid rgba(247,169,196,.35); background: radial-gradient(100% 90% at 100% 0%, rgba(247,169,196,.16), transparent 60%), linear-gradient(160deg, #15243f, #0d1830); }
 .cta img { width: 110px; flex: none; }
-.cta-h { font-family: var(--serif); font-size: 1.9rem; line-height: 1.05; margin: 0 0 8px; }
+.cta .cta-h { font-family: var(--serif); font-size: 1.9rem; line-height: 1.05; margin: 0 0 8px; }
 .cta-h em { color: var(--pink); }
 .cta p { margin: 0 0 14px; color: var(--muted); font-size: .98rem; }
 .badge { display: inline-block; background: #000; color: #fff; border: 1px solid #a6a6a6; border-radius: 11px; padding: 10px 16px; font-weight: 700; text-decoration: none; }
@@ -107,3 +107,26 @@ h1, h2, h3 { font-weight: 400; text-wrap: balance; }
 .tip p { margin: 0 0 6px; font-size: .95rem; color: var(--muted); }
 .tip .tip-h { font-weight: 700; color: inherit; font-size: 1.02rem; margin-bottom: 4px; }
 .tip a { font-weight: 700; color: var(--pink); text-decoration: none; }
+
+/* Store badges: App Store first on iPhone, Google Play first on Android (ga.js sets .is-android) */
+.badges { display: flex; flex-wrap: wrap; gap: 10px; }
+.is-android .badges .play { order: -1; }
+@media (max-width: 560px) { .badges { justify-content: center; } }
+
+/* Mobile app bar, shown by ga.js after 40% of the article */
+.appbar { display: none; }
+@media (max-width: 820px) {
+  .appbar { display: flex; align-items: center; gap: 6px; position: fixed; left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom)); z-index: 30; padding: 8px 6px 8px 12px; border-radius: 22px;
+    background: rgba(19, 33, 58, .9); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); border: 1px solid var(--line); box-shadow: 0 16px 40px rgba(0, 0, 0, .45);
+    transform: translateY(140%); transition: transform .45s cubic-bezier(.2, .9, .3, 1); }
+  .appbar[hidden] { display: none; }
+  .appbar.on { transform: none; }
+  .appbar a { display: flex; align-items: center; gap: 12px; flex: 1; min-width: 0; color: var(--ink); text-decoration: none; }
+  .appbar img { border-radius: 9px; flex: none; }
+  .appbar span { display: flex; flex-direction: column; line-height: 1.2; flex: 1; min-width: 0; font-size: .95rem; }
+  .appbar small { color: var(--muted); font-size: .8rem; }
+  .appbar em { font-style: normal; font-weight: 800; background: var(--pink); color: var(--pink-ink); padding: 10px 18px; border-radius: 999px; white-space: nowrap; }
+  .appbar button { flex: none; width: 36px; height: 36px; border: 0; background: none; color: var(--muted); font-size: 1.4rem; line-height: 1; cursor: pointer; }
+  .foot { padding-bottom: calc(110px + env(safe-area-inset-bottom)); }
+}
+@media (prefers-reduced-motion: reduce) { .appbar { transition: none; } }
