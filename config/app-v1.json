@@ -4,5 +4,6 @@
   "lifetime": true,
   "giftOffer": true,
   "freeScansPerDay": 3,
+  "freeDays": 1,
   "recommendedIos": "1.2.1"
 }
