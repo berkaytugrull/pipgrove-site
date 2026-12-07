@@ -1,12 +1,14 @@
 lang: pt
-title: Pão tem açúcar? Quanto açúcar tem o pão francês, o de forma e o integral
-seotitle: Pão Tem Açúcar? Francês ~1 g, de Forma 2 a 4 g
-description: Pão tem açúcar? Veja quanto açúcar costuma ter o pão francês, o pão de forma, o integral, a bisnaguinha e o panetone, a diferença entre açúcar e amido e como ler o rótulo.
+title: Pão francês tem açúcar? Quanto açúcar tem o pão francês, o de forma e o integral
+seotitle: Pão Francês Tem Açúcar? Cerca de 1 g; de Forma, 2 a 4 g
+description: Pão francês tem açúcar? Cerca de 1 g por unidade. Veja se ele leva açúcar na receita e quanto açúcar têm o pão de forma, o integral e o panetone.
 slug: pao-tem-acucar
 date: 2026-11-27
 keyword: pão tem açúcar
 image: /assets/art/pip_calm.webp
 faq: Pão tem açúcar? | Depende do pão. O pão francês costuma ter muito pouco, perto de 1 g por unidade. Pães de forma, integrais e bisnaguinhas muitas vezes levam açúcar na receita, em geral de 2 a 5 g por porção. Pães doces e panetone têm bem mais.
+faq: Pão francês leva açúcar na receita? | A receita tradicional leva só farinha, água, sal e fermento. Algumas padarias acrescentam uma pitada de açúcar ou um melhorador de farinha para dourar a casca, mas a quantidade é pequena. O resultado costuma ficar perto de 1 g de açúcar por unidade.
+faq: Quanto açúcar tem um pão francês? | Cerca de 1 g por unidade de 50 g, menos de um quarto de cubo de açúcar. Ele tem perto de 28 g de carboidratos, mas quase todo esse carboidrato é amido, não açúcar.
 faq: O pão vira açúcar no corpo? | O pão é rico em amido, um carboidrato que o corpo quebra em glicose durante a digestão. Isso é diferente de açúcar adicionado. Os limites da OMS para açúcar se referem aos açúcares livres, não ao amido.
 faq: Pão integral tem menos açúcar que pão branco? | Nem sempre. Muitos pães de forma integrais levam açúcar, mel ou açúcar mascavo para suavizar o sabor, e alguns têm tanto açúcar quanto o pão branco. A vantagem do integral costuma estar nas fibras, não no açúcar. Confira a tabela.
 faq: Como saber se o pão tem açúcar adicionado? | Olhe a lista de ingredientes e a linha "açúcares adicionados" da tabela nutricional. Açúcar, açúcar invertido, xarope de glicose, maltodextrina, mel e extrato de malte são formas comuns de açúcar em pães.
@@ -15,6 +17,16 @@ faq: Como saber se o pão tem açúcar adicionado? | Olhe a lista de ingrediente
 Quando a gente começa a prestar atenção no açúcar, o pão é uma das primeiras dúvidas. Ele não tem gosto doce, mas é feito de farinha, e todo mundo já ouviu que "pão vira açúcar".
 
 A resposta curta: **pão tem pouco açúcar, mas varia muito de um tipo para outro.** O pão francês costuma ter cerca de 1 g por unidade. Pão de forma, integral e bisnaguinha muitas vezes levam açúcar na receita. Pão doce e panetone já entram na categoria de doce.
+
+## Pão francês tem açúcar? Leva açúcar na receita?
+
+O pão francês de padaria é feito, na receita tradicional, com **farinha de trigo, água, sal e fermento**. Não precisa de açúcar para crescer, porque o fermento se alimenta dos açúcares que já se formam a partir da própria farinha.
+
+Na prática, algumas padarias colocam uma pitada de açúcar ou usam um **melhorador de farinha** (um pó que deixa a massa mais leve e a casca mais dourada) que pode conter um pouco de açúcar. Mesmo assim, a quantidade é pequena: um pão francês de 50 g costuma ter **perto de 1 g de açúcar**, menos de um quarto de cubo.
+
+O que ele tem bastante é **carboidrato**, perto de 28 g por unidade, quase tudo na forma de amido. É por isso que o pão francês aparece nas buscas como "doce" ou "que vira açúcar". Explicamos a diferença [mais abaixo](#acucar-e-amido).
+
+Se quiser ter certeza no pão que você compra, pergunte na padaria se a massa leva açúcar ou melhorador. No pão francês congelado ou embalado, a lista de ingredientes mostra tudo.
 
 ## Quanto açúcar tem cada pão
 
@@ -47,7 +59,7 @@ Em muitos pães o açúcar não está ali para adoçar. Ele tem outros papéis:
 
 Por isso o pão de forma industrializado quase sempre tem açúcar na lista, enquanto o pão francês da padaria, feito com farinha, água, sal e fermento, costuma ter muito pouco ou nenhum.
 
-## Açúcar e amido não são a mesma coisa
+## Açúcar e amido não são a mesma coisa {#acucar-e-amido}
 
 Aqui está a origem da confusão. O pão tem bastante **carboidrato**, e quase todo ele é **amido**. Durante a digestão, o corpo quebra o amido em glicose. Por isso pão branco pode subir a glicemia rápido, principalmente sozinho.
 
@@ -88,6 +100,7 @@ Algumas trocas simples:
 - Pão com ovo, queijo, pasta de amendoim sem açúcar ou abacate amassado.
 - Café com menos açúcar a cada semana, até se acostumar.
 - Fruta inteira no lugar do suco.
+- Tapioca com recheio salgado, que tem quase nada de açúcar ([veja os números](/pt/blog/tapioca-tem-acucar/)).
 
 Se quiser mais ideias, veja [como substituir o açúcar](/pt/blog/como-substituir-o-acucar/) e [como cortar o açúcar](/pt/blog/como-cortar-o-acucar/), com um plano de quatro semanas.
 
@@ -97,7 +110,7 @@ Se você tem diabetes, pré-diabetes ou resistência à insulina, a quantidade e
 
 ## Resumo
 
-- Pão francês: perto de 1 g de açúcar por unidade.
+- Pão francês: perto de 1 g de açúcar por unidade. A receita tradicional não leva açúcar; algumas padarias usam uma pitada.
 - Pão de forma e integral: em geral 2 a 4 g por duas fatias, porque levam açúcar na receita.
 - Pão doce e panetone: bem mais, perto de doce.
 - O carboidrato do pão é sobretudo amido, que não entra no limite de açúcares livres da OMS.
