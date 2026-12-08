@@ -1,13 +1,16 @@
 lang: tr
 title: Kolada ne kadar şeker var? Kutu, şişe ve litre için küp şeker hesabı
-seotitle: Kolada Kaç Küp Şeker Var? 200 ml, 330 ml, 1 Litre Tablosu
-description: 330 ml kutu kolada yaklaşık 35 g şeker (9 küp), 200 ml bardakta 21 g, 1 litrede 106 g (27 küp) var. Boy boy tablo ve günlük sınırla kıyas.
+seotitle: Kolada Kaç Küp Şeker Var? 1 Bardak, Kutu ve 1 Litre Tablosu
+description: 1 su bardağı (200 ml) kolada yaklaşık 21 g şeker (5 küp), 330 ml kutuda 35 g (9 küp), 1 litrede 106 g (27 küp) var. Bardak bardak tablo ve gram-küp çevirisi.
+updated: 2026-12-08
 slug: kolada-ne-kadar-seker-var
 date: 2026-11-18
 keyword: kolada ne kadar şeker var
 image: /assets/art/pip_encourage.webp
 faq: Bir kutu kolada kaç küp şeker var? | 330 ml'lik bir kutu klasik kolada yaklaşık 35 g şeker vardır. Bir küp şekeri 4 g kabul edersek bu yaklaşık 8 ila 9 küp şeker eder.
 faq: 1 litre kolada ne kadar şeker var? | Klasik kola 100 ml'de yaklaşık 10,6 g şeker içerir. Bu da 1 litrede yaklaşık 106 g, yani 25 küp şekerden fazlası demek.
+faq: Bir bardak kolada kaç küp şeker var? | 200 ml'lik bir su bardağı klasik kolada yaklaşık 21 g şeker vardır, bu da yaklaşık 5 küp şeker eder. Küçük bir çay bardağında (yaklaşık 100 ml) 2 ila 3 küp, 300 ml'lik büyük bir bardakta yaklaşık 8 küp vardır.
+faq: Kaç gram şeker bir küp eder? | Bir küp şeker markaya göre 3 ile 5 g arasında değişir, hesaplarda genelde 4 g alınır. Buna göre 12 g şeker yaklaşık 3 küp, 21 g yaklaşık 5 küp, 35 g yaklaşık 9 küp eder.
 faq: Zero ya da light kolada şeker var mı? | Hayır. Şekersiz kolalarda şeker yerine düşük kalorili tatlandırıcılar kullanılır, etikette şeker 0 g görünür. Kafein ise klasik kolaya yakındır.
 faq: Kolada şeker mi yoksa fruktoz şurubu mu var? | Ülkeye ve fabrikaya göre değişir. Kimi ürünlerde sofra şekeri, kimisinde glikoz-fruktoz şurubu kullanılır. İkisi de eklenmiş şekerdir ve günlük sınıra aynı şekilde sayılır.
 ---
@@ -32,6 +35,30 @@ Klasik kolanın etiketinde 100 ml'de yaklaşık **10,6 g şeker** yazar. Buna g�
 [[scan]]
 
 Değerler ülkeye ve tarife göre biraz değişebilir; elindeki şişenin etiketine bakmak en doğrusu. Küp şekerin ağırlığı da markaya göre 3 ile 5 g arasında değişiyor. Bu yazıda, sitedeki diğer hesaplarla uyumlu olsun diye bir küpü 4 g kabul ediyoruz.
+
+## Bir bardak kolada kaç küp şeker var?
+
+Evde kola çoğu zaman kutudan değil, bardaktan içiliyor. Bardak boyuna göre yaklaşık değerler:
+
+| Bardak | Hacim | Şeker | Küp şeker (4 g) |
+|---|---|---|---|
+| Çay bardağı | yaklaşık 100 ml | yaklaşık 11 g | 2 ila 3 |
+| Su bardağı | yaklaşık 200 ml | yaklaşık 21 g | yaklaşık 5 |
+| Büyük bardak / kupa | yaklaşık 300 ml | yaklaşık 32 g | yaklaşık 8 |
+| Fast food orta boy | yaklaşık 400 ml | yaklaşık 42 g | yaklaşık 10 |
+
+Yani yemekte içilen **tek bir su bardağı kola**, DSÖ'nün ideal günlük 25 g hedefinin yaklaşık %85'i. İkinci bardakta bu hedef çoktan aşılmış oluyor.
+
+### Gramdan küpe hızlı çeviri
+
+Etikette gram yazar, ama gözümüzde canlanan küptür. Bir küpü 4 g kabul edersen:
+
+- 12 g şeker yaklaşık **3 küp**
+- 21 g şeker yaklaşık **5 küp**
+- 35 g şeker yaklaşık **9 küp**
+- 53 g şeker yaklaşık **13 küp**
+
+Kendi şişeni hesaplamak için: etiketteki 100 ml'deki şekeri, içtiğin miktarla (ml / 100) çarp, sonra 4'e böl.
 
 ## Küplerle gör
 
@@ -83,4 +110,4 @@ Diyabetin, gebelik diyabetin ya da insülin direncin varsa içecek seçimlerini 
 - Tek bir kutu, DSÖ'nün ideal günlük 25 g hedefini geçiyor.
 - Boyu küçültmek, kolayı öğünlerden çıkarmak ve maden suyuna geçmek en kolay başlangıçlar.
 
-[Pipgrove](/tr/), eklenmiş şekeri azaltmana yardım eden sakin bir iPhone koçu. Kola isteği geldiğinde basabileceğin bir SOS düğmesi ve her gün büyüyen bir bahçesi var.
+[Pipgrove](/tr/), eklenmiş şekeri azaltmana yardım eden sakin bir koç; iPhone ve Android'de var. Kola isteği geldiğinde basabileceğin bir SOS düğmesi ve her gün büyüyen bir bahçesi var.
