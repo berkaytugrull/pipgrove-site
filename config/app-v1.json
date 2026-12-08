@@ -3,7 +3,17 @@
   "day3Paywall": false,
   "lifetime": true,
   "giftOffer": true,
+  "giftOfferTiming": "onboarding_dismiss",
   "freeScansPerDay": 3,
   "freeDays": 1,
-  "recommendedIos": "1.2.1"
+  "recommendedIos": "1.3.0",
+  "updateText": {
+    "en": "Bug fixes, improvements and a clearer Pro screen. Your garden stays as it is.",
+    "pt": "Correções, melhorias e uma tela Pro mais clara. Seu jardim continua como está.",
+    "es": "Correcciones, mejoras y una pantalla Pro más clara. Tu jardín sigue igual.",
+    "de": "Fehlerbehebungen, Verbesserungen und ein klarerer Pro-Bildschirm. Dein Garten bleibt, wie er ist.",
+    "fr": "Corrections, améliorations et un écran Pro plus clair. Ton jardin reste tel quel.",
+    "ja": "不具合の修正と改善、わかりやすくなったPro画面。お庭はそのままです。",
+    "tr": "Hata düzeltmeleri, iyileştirmeler ve daha net bir Pro ekranı. Bahçen olduğu gibi kalır."
+  }
 }
