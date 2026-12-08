@@ -3,6 +3,7 @@
   "day3Paywall": false,
   "lifetime": true,
   "giftOffer": true,
+  "giftOfferTiming": "onboarding_dismiss",
   "freeScansPerDay": 3,
   "freeDays": 1,
   "recommendedIos": "1.3.0",
