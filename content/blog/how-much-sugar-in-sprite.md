@@ -40,7 +40,7 @@ Clear sodas are not lighter in sugar than dark ones. Per 12 oz can, using typica
 
 - **Sprite:** 38 g
 - **Coca-Cola:** 39 g
-- **Mountain Dew:** 46 g
+- **Mountain Dew:** 46 g ([full breakdown](/blog/how-much-sugar-in-mountain-dew/))
 
 The real differences between Sprite and Coke are caffeine (Sprite has none) and color, not sugar. If you want the full breakdown for cola, see [how much sugar is in Coke](/blog/how-much-sugar-in-coke/).
 
