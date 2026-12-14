@@ -46,6 +46,6 @@ Sugar in a drink goes down fast and does not fill you up the way food does. You 
 
 ## How much sugar are you having in total?
 
-A can of soda is only part of the picture. Use our [daily sugar calculator](/blog/how-much-sugar-per-day/) to add up a normal day, including coffee drinks, snacks and breakfast.
+A can of soda is only part of the picture. Use our [daily sugar calculator](/blog/how-much-sugar-per-day/) to add up a normal day, including coffee drinks, snacks and breakfast. Other sodas are in the same range: see [how much sugar is in Dr Pepper](/blog/how-much-sugar-in-dr-pepper/) and [how much sugar is in Mountain Dew](/blog/how-much-sugar-in-mountain-dew/).
 
 If the hardest part is the moment the craving hits, read [how to stop sugar cravings](/blog/how-to-stop-sugar-cravings/). [Pipgrove](/) has an SOS button for exactly that moment, and it is always free.

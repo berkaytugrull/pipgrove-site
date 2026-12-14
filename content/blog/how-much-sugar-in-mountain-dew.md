@@ -46,7 +46,7 @@ That 7 to 8 gram gap does not sound like much, but it adds up. Someone who drink
 
 Mountain Dew also has more caffeine than cola: about 54 mg per 12 oz can and about 91 mg per 20 oz bottle, compared with about 34 mg in a 12 oz Coke. That still sits well under the 400 mg a day the US FDA says is generally fine for healthy adults, but it matters if you are sensitive to caffeine, pregnant, or drinking it late in the day.
 
-For the cola and lemon-lime numbers in full, see [how much sugar is in Coke](/blog/how-much-sugar-in-coke/) and [how much sugar is in Sprite](/blog/how-much-sugar-in-sprite/).
+For the cola and lemon-lime numbers in full, see [how much sugar is in Coke](/blog/how-much-sugar-in-coke/), [how much sugar is in Dr Pepper](/blog/how-much-sugar-in-dr-pepper/) and [how much sugar is in Sprite](/blog/how-much-sugar-in-sprite/).
 
 ## What kind of sugar is in Mountain Dew?
 
