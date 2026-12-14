@@ -32,6 +32,16 @@
       note: "Tipik etiket değerleri. Kendi etiketlerine bak: 4 g eklenmiş şeker yaklaşık bir küp şekerdir.",
       items: [["Kutu kola (330 ml)", 35], ["Şekerli kahve / frappe", 30], ["Çikolata bar", 25], ["Bir bardak meyve suyu (kutu)", 22],
         ["Meyveli yoğurt", 12], ["Kase şekerli mısır gevreği", 12], ["Kremalı bisküvi (3 adet)", 15], ["Bir top dondurma", 14], ["Çaya bir küp şeker", 4], ["Bir dilim baklava", 20]]
+    },
+    de: {
+      title: "Dein freier Zucker pro Tag", sub: "Tippe an, was du an einem normalen Tag isst und trinkst.",
+      limit: "Tagesgrenze", lims: [["WHO-Idealwert (25 g)", 25], ["WHO-Obergrenze (50 g)", 50]],
+      grams: "Gramm freier Zucker", cubes: "Teelöffel Zucker", of: "deiner Tagesgrenze", year: "pro Jahr in diesem Tempo",
+      ok: "Gut unter der Grenze. Weiter so.", near: "Nah an der Grenze. Ein Tausch pro Tag macht viel aus.",
+      over: "Über der Grenze. Fang mit dem größten Posten auf deiner Liste an.",
+      note: "Typische Werte von Etiketten in Deutschland, je nach Marke verschieden. Ein Teelöffel Zucker hat etwa 4 g.",
+      items: [["Cola, 0,33-l-Dose", 35], ["Apfelsaft, Glas 0,2 l", 20], ["Fruchtjoghurt, 150 g", 18], ["Schokoriegel", 25],
+        ["Gezuckerte Frühstücksflocken, Schale", 12], ["Nuss-Nougat-Creme, 1 Brot", 9], ["Kaffee mit 2 TL Zucker", 8], ["Gummibärchen, Handvoll (25 g)", 12], ["Eiskugel", 14], ["Müsliriegel", 9]]
     }
   };
 
@@ -49,7 +59,7 @@
     root.appendChild(el("p", "tool-h", s.title));
     root.appendChild(el("p", "tool-sub", s.sub));
     var lim = el("div", "seg"); lim.setAttribute("role", "group"); lim.setAttribute("aria-label", s.limit);
-    [[s.women, 25], [s.men, 36], [s.kids, 25]].forEach(function (o, i) {
+    (s.lims || [[s.women, 25], [s.men, 36], [s.kids, 25]]).forEach(function (o, i) {
       var b = el("button", i === 0 ? "on" : "", o[0]); b.type = "button";
       b.onclick = function () { limit = o[1]; [].forEach.call(lim.children, function (c) { c.classList.remove("on"); }); b.classList.add("on"); draw(); };
       lim.appendChild(b);
@@ -73,6 +83,7 @@
       var kg = (g * 365 / 1000).toFixed(1);
       big.innerHTML = "<b>" + g + "</b> " + s.grams + " · <b>" + Math.round(g / CUBE) + "</b> " + s.cubes + " · " +
         (L === "tr" ? s.of + " <b>%" + pct + "</b><br><small>" + s.year + " " + kg.replace(".", ",") + " kg</small>"
+          : L === "de" ? "<b>" + pct + " %</b> " + s.of + "<br><small>" + kg.replace(".", ",") + " kg " + s.year + "</small>"
                     : "<b>" + pct + "%</b> " + s.of + "<br><small>" + kg + " kg " + s.year + "</small>");
       cubes(cb, g, limit);
       verdict.textContent = g === 0 ? "" : pct <= 70 ? s.ok : pct <= 100 ? s.near : s.over;
@@ -207,6 +218,10 @@
       note: "Taze muz değerleri USDA FoodData Central'dan (100 g'da yaklaşık 12 g şeker, kabuksuz ağırlık). Muz cipsi ve muzlu süt tipik değerlerdir, markaya göre değişir; kendi etiketine bak. Bir küp yaklaşık 4 g. Bütün meyvedeki şeker DSÖ'ye göre serbest şeker sayılmaz.",
       list: [["Küçük muz (yaklaşık 100 g)", 12], ["Orta boy muz (yaklaşık 120 g)", 14], ["Büyük muz (yaklaşık 135 g)", 17], ["Yarım orta boy muz", 7],
         ["Muz cipsi, 1 avuç (30 g, tipik)", 10], ["Hazır muzlu süt, 200 ml (tipik)", 22], ["Orta boy elma, 1 tane", 19]] },
+    de: { h: "Getränk wählen, Zucker in Teelöffeln sehen", of: "Zucker", about: "etwa", cubes: "Teelöffel Zucker", cube1: "Teelöffel Zucker", none: "kein Zucker", limit: 25,
+      note: "Cola mit etwa 10,6 g Zucker pro 100 ml berechnet; Saft, Limo und Eistee sind typische Werte und je nach Marke verschieden, also schau aufs Etikett. Ein Teelöffel hat etwa 4 g. Rote Würfel liegen über dem WHO-Idealwert von 25 g freiem Zucker pro Tag.",
+      list: [["Cola, Glas 0,2 l", 21], ["Cola, Dose 0,33 l", 35], ["Cola, Flasche 0,5 l", 53], ["Cola, Flasche 1 l", 106],
+        ["Apfelsaft, Glas 0,2 l (typisch)", 20], ["Eistee, Flasche 0,5 l (typisch)", 30], ["Cola Zero, Dose 0,33 l", 0]] },
     tr: { h: "Bir içecek seç, küp şekeri gör", of: "şeker", about: "yaklaşık", cubes: "küp şeker", none: "küp yok", limit: 25,
       note: "Kola değerleri 100 ml'de yaklaşık 10,6 g şekerle hesaplandı; nektar tipik bir değer. Kendi etiketine bak. Bir küp yaklaşık 4 g. Kırmızı küpler DSÖ'nün ideal günlük 25 g serbest şeker sınırını aşan kısım.",
       list: [["Kola, 200 ml bardak", 21], ["Kola, 330 ml kutu", 35], ["Kola, 500 ml şişe", 53], ["Kola, 1 litre", 106],

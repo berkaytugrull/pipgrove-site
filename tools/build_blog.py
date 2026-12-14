@@ -2,7 +2,7 @@
 """Build the static blog (English + other languages) and the sitemap.
 
 Posts live in content/blog/*.md: header lines (key: value, `faq: Q | A` may
-repeat, optional `lang: pt`), a line with `---`, then Markdown. English posts go
+repeat, optional `lang: pt|tr|de`), a line with `---`, then Markdown. English posts go
 to blog/<slug>/, other languages to <lang>/blog/<slug>/. Each language gets its
 own index. A post can embed an interactive tool with
 <div class="tool" data-tool="sugar-calc"></div> (see assets/tools.js).
@@ -30,6 +30,7 @@ def play_link(medium):
 
 
 MONTHS_TR = ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"]
+MONTHS_DE = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"]
 MONTHS_PT = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"]
 
 S = {
@@ -47,7 +48,7 @@ S = {
         badge="Download on the App Store",
         foot="Pipgrove is a calm iPhone and Android coach for quitting added sugar. <a href=\"/\">See how it works</a>.",
         legal="Articles are for general information and are not medical advice. Apple and the App Store are trademarks of Apple Inc. Google Play is a trademark of Google LLC. © 2026 Pipgrove",
-        other='<a href="/pt/" hreflang="pt" lang="pt">Português</a> · <a href="/tr/" hreflang="tr" lang="tr">Türkçe</a>',
+        other='<a href="/pt/" hreflang="pt" lang="pt">Português</a> · <a href="/tr/" hreflang="tr" lang="tr">Türkçe</a> · <a href="/de/" hreflang="de" lang="de">Deutsch</a>',
         idx_title="Quit Sugar Blog: Cravings, Withdrawal, Habits",
         idx_desc="Plain, research-backed guides to sugar cravings, sugar withdrawal and building a calmer relationship with sugar.",
         idx_h1="Notes from <em>the garden.</em>",
@@ -68,7 +69,7 @@ S = {
         badge="Baixar na App Store",
         foot="Pipgrove é um coach calmo para iPhone e Android que ajuda a largar o açúcar adicionado. <a href=\"/pt/\">Veja como funciona</a>.",
         legal="Os artigos são informativos e não substituem orientação médica. Apple e App Store são marcas da Apple Inc. Google Play é uma marca da Google LLC. © 2026 Pipgrove",
-        other='<a href="/" hreflang="en" lang="en">English</a> · <a href="/tr/" hreflang="tr" lang="tr">Türkçe</a>',
+        other='<a href="/" hreflang="en" lang="en">English</a> · <a href="/tr/" hreflang="tr" lang="tr">Türkçe</a> · <a href="/de/" hreflang="de" lang="de">Deutsch</a>',
         idx_title="Blog para largar o açúcar: vontade de doce e hábitos",
         idx_desc="Guias simples e baseados em pesquisa sobre vontade de comer doce, abstinência de açúcar e hábitos que duram.",
         idx_h1="Notas do <em>jardim.</em>",
@@ -89,12 +90,33 @@ S = {
         badge="App Store'dan indir",
         foot="Pipgrove, eklenmiş şekeri bırakmana yardım eden sakin bir iPhone ve Android koçu. <a href=\"/tr/\">Nasıl çalıştığını gör</a>.",
         legal="Yazılar genel bilgi amaçlıdır, tıbbi tavsiye yerine geçmez. Apple ve App Store, Apple Inc.'in, Google Play ise Google LLC'nin ticari markalarıdır. © 2026 Pipgrove",
-        other='<a href="/" hreflang="en" lang="en">English</a> · <a href="/pt/" hreflang="pt" lang="pt">Português</a>',
+        other='<a href="/" hreflang="en" lang="en">English</a> · <a href="/pt/" hreflang="pt" lang="pt">Português</a> · <a href="/de/" hreflang="de" lang="de">Deutsch</a>',
         idx_title="Şekeri Bırakma Blogu: Tatlı Krizi ve Alışkanlıklar",
         idx_desc="Tatlı krizi, şekeri bırakma ve kalıcı alışkanlıklar hakkında sade, araştırmaya dayalı rehberler.",
         idx_h1="Bahçeden <em>notlar.</em>",
         idx_dek="Tatlı krizi ve şekeri bırakma üzerine sade rehberler. Diyet modası yok, suçluluk yok.",
         idx_og="Pipgrove blogu",
+    ),
+    "de": dict(
+        locale="de_DE", home="/de/", blog="/de/blog/", app=app_link('de-blog'), play=play_link("de-blog"), play_badge='Jetzt bei Google Play', bar_t='Pipgrove', bar_s='Die erste Woche gratis', bar_get='Laden', bar_x='Schließen', get="App laden", blog_label="Blog",
+        by="Vom Pipgrove-Team.", read="Min. Lesezeit", quick="Kurz beantwortet", more="Weiterlesen",
+        cta_h="Heißhunger besiegen. <em>Einen Garten wachsen lassen.</em>",
+        cta_p="Pipgrove gibt dir einen SOS-Knopf für Heißhunger, einen Garten, der mit jedem zuckerfreien Tag wächst, und jeden Morgen einen freundlichen Brief. 7 Tage kostenlos testen.",
+        tip_scan_h="Versteckten Zucker vor dem Kauf sehen",
+        tip_scan_p="Scanne im Supermarkt den Barcode, und Pipgrove zeigt dir den Zucker in Würfeln, bevor das Produkt im Einkaufswagen landet.",
+        tip_scan_a="Zucker-Scanner ausprobieren",
+        tip_sos_h="Gerade Heißhunger auf Süßes?",
+        tip_sos_p="Öffne den 2-Minuten-SOS in Pipgrove. Atme mit Pip, bis der Drang vorbei ist, ohne schlechtes Gewissen und ohne Kalorienzählen.",
+        tip_sos_a="2-Minuten-SOS ausprobieren",
+        badge="Laden im App Store",
+        foot="Pipgrove ist ein ruhiger Coach für iPhone und Android, der dir hilft, weniger zugesetzten Zucker zu essen. <a href=\"/de/\">So funktioniert es</a>.",
+        legal="Die Artikel dienen der allgemeinen Information und ersetzen keine ärztliche Beratung. Apple und App Store sind Marken der Apple Inc. Google Play ist eine Marke der Google LLC. © 2026 Pipgrove",
+        other='<a href="/" hreflang="en" lang="en">English</a> · <a href="/pt/" hreflang="pt" lang="pt">Português</a> · <a href="/tr/" hreflang="tr" lang="tr">Türkçe</a>',
+        idx_title="Zuckerfrei-Blog: Heißhunger, Zuckerentzug, Gewohnheiten",
+        idx_desc="Einfache, fundierte Ratgeber zu Heißhunger auf Süßes, Zucker im Alltag und Gewohnheiten, die bleiben.",
+        idx_h1="Notizen aus <em>dem Garten.</em>",
+        idx_dek="Einfache Ratgeber zu Heißhunger, Zucker im Alltag und Gewohnheiten, die bleiben. Keine Diätkultur, kein schlechtes Gewissen.",
+        idx_og="Der Pipgrove-Blog",
     ),
 }
 
@@ -169,6 +191,8 @@ def nice_date(d, lang):
         return f"{dd} de {MONTHS_PT[m - 1]} de {y}"
     if lang == "tr":
         return f"{dd} {MONTHS_TR[m - 1]} {y}"
+    if lang == "de":
+        return f"{dd}. {MONTHS_DE[m - 1]} {y}"
     return date(y, m, dd).strftime("%B %-d, %Y")
 
 
@@ -209,7 +233,7 @@ def post_page(p, others):
             f"<details><summary>{html.escape(q)}</summary><p>{html.escape(a)}</p></details>" for q, a in p["faq"]) + "</section>"
     if "[[scan]]" not in p["html"] and "[[sos]]" not in p["html"]:
         # Every post gets one mid-article app box: sugar-in-X posts get the scanner, the rest the SOS
-        kind = "scan" if re.search(r"sugar-in|seker-var|tem-acucar|acucar-escondido|kolada|leite", p["slug"]) else "sos"
+        kind = "scan" if re.search(r"sugar-in|seker-var|tem-acucar|acucar-escondido|kolada|leite|zucker-in|wie-viel-zucker", p["slug"]) else "sos"
         hs = [m.start() for m in re.finditer(r"<h2[ >]", p["html"])]
         if len(hs) >= 2:
             p["html"] = p["html"][:hs[1]] + f"<p>[[{kind}]]</p>\n" + p["html"][hs[1]:]
@@ -279,8 +303,9 @@ def main():
     alt = ('<xhtml:link rel="alternate" hreflang="en" href="https://pipgrove.com/"/>'
            '<xhtml:link rel="alternate" hreflang="pt" href="https://pipgrove.com/pt/"/>'
            '<xhtml:link rel="alternate" hreflang="tr" href="https://pipgrove.com/tr/"/>'
+           '<xhtml:link rel="alternate" hreflang="de" href="https://pipgrove.com/de/"/>'
            '<xhtml:link rel="alternate" hreflang="x-default" href="https://pipgrove.com/"/>')
-    urls = [("/", today, "1.0", alt), ("/pt/", today, "0.9", alt), ("/tr/", today, "0.9", alt)]
+    urls = [("/", today, "1.0", alt), ("/pt/", today, "0.9", alt), ("/tr/", today, "0.9", alt), ("/de/", today, "0.9", alt)]
     for lang in S:
         mine = [p for p in posts if p["lang"] == lang]
         if mine:
