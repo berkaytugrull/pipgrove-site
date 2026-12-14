@@ -130,3 +130,8 @@ h1, h2, h3 { font-weight: 400; text-wrap: balance; }
   .foot { padding-bottom: calc(110px + env(safe-area-inset-bottom)); }
 }
 @media (prefers-reduced-motion: reduce) { .appbar { transition: none; } }
+/* Japanese pages: the Latin web fonts have no kana/kanji, so use system Japanese fonts and looser line heights */
+html:lang(ja) { --serif: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", serif; --body: system-ui, -apple-system, "Hiragino Sans", "Yu Gothic", "Noto Sans JP", sans-serif; }
+html:lang(ja) .post-head h1 { font-size: clamp(1.9rem, 5vw, 3rem); line-height: 1.3; letter-spacing: 0; }
+html:lang(ja) .prose h2 { font-size: 1.6rem; line-height: 1.35; }
+html:lang(ja) .prose, html:lang(ja) .dek { line-break: strict; overflow-wrap: anywhere; }

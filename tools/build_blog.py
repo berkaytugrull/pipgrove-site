@@ -2,7 +2,7 @@
 """Build the static blog (English + other languages) and the sitemap.
 
 Posts live in content/blog/*.md: header lines (key: value, `faq: Q | A` may
-repeat, optional `lang: pt|tr|de`), a line with `---`, then Markdown. English posts go
+repeat, optional `lang: pt|tr|de|ja`), a line with `---`, then Markdown. English posts go
 to blog/<slug>/, other languages to <lang>/blog/<slug>/. Each language gets its
 own index. A post can embed an interactive tool with
 <div class="tool" data-tool="sugar-calc"></div> (see assets/tools.js).
@@ -48,7 +48,7 @@ S = {
         badge="Download on the App Store",
         foot="Pipgrove is a calm iPhone and Android coach for quitting added sugar. <a href=\"/\">See how it works</a>.",
         legal="Articles are for general information and are not medical advice. Apple and the App Store are trademarks of Apple Inc. Google Play is a trademark of Google LLC. © 2026 Pipgrove",
-        other='<a href="/pt/" hreflang="pt" lang="pt">Português</a> · <a href="/tr/" hreflang="tr" lang="tr">Türkçe</a> · <a href="/de/" hreflang="de" lang="de">Deutsch</a>',
+        other='<a href="/pt/" hreflang="pt" lang="pt">Português</a> · <a href="/tr/" hreflang="tr" lang="tr">Türkçe</a> · <a href="/de/" hreflang="de" lang="de">Deutsch</a> · <a href="/ja/" hreflang="ja" lang="ja">日本語</a>',
         idx_title="Quit Sugar Blog: Cravings, Withdrawal, Habits",
         idx_desc="Plain, research-backed guides to sugar cravings, sugar withdrawal and building a calmer relationship with sugar.",
         idx_h1="Notes from <em>the garden.</em>",
@@ -69,7 +69,7 @@ S = {
         badge="Baixar na App Store",
         foot="Pipgrove é um coach calmo para iPhone e Android que ajuda a largar o açúcar adicionado. <a href=\"/pt/\">Veja como funciona</a>.",
         legal="Os artigos são informativos e não substituem orientação médica. Apple e App Store são marcas da Apple Inc. Google Play é uma marca da Google LLC. © 2026 Pipgrove",
-        other='<a href="/" hreflang="en" lang="en">English</a> · <a href="/tr/" hreflang="tr" lang="tr">Türkçe</a> · <a href="/de/" hreflang="de" lang="de">Deutsch</a>',
+        other='<a href="/" hreflang="en" lang="en">English</a> · <a href="/tr/" hreflang="tr" lang="tr">Türkçe</a> · <a href="/de/" hreflang="de" lang="de">Deutsch</a> · <a href="/ja/" hreflang="ja" lang="ja">日本語</a>',
         idx_title="Blog para largar o açúcar: vontade de doce e hábitos",
         idx_desc="Guias simples e baseados em pesquisa sobre vontade de comer doce, abstinência de açúcar e hábitos que duram.",
         idx_h1="Notas do <em>jardim.</em>",
@@ -90,7 +90,7 @@ S = {
         badge="App Store'dan indir",
         foot="Pipgrove, eklenmiş şekeri bırakmana yardım eden sakin bir iPhone ve Android koçu. <a href=\"/tr/\">Nasıl çalıştığını gör</a>.",
         legal="Yazılar genel bilgi amaçlıdır, tıbbi tavsiye yerine geçmez. Apple ve App Store, Apple Inc.'in, Google Play ise Google LLC'nin ticari markalarıdır. © 2026 Pipgrove",
-        other='<a href="/" hreflang="en" lang="en">English</a> · <a href="/pt/" hreflang="pt" lang="pt">Português</a> · <a href="/de/" hreflang="de" lang="de">Deutsch</a>',
+        other='<a href="/" hreflang="en" lang="en">English</a> · <a href="/pt/" hreflang="pt" lang="pt">Português</a> · <a href="/de/" hreflang="de" lang="de">Deutsch</a> · <a href="/ja/" hreflang="ja" lang="ja">日本語</a>',
         idx_title="Şekeri Bırakma Blogu: Tatlı Krizi ve Alışkanlıklar",
         idx_desc="Tatlı krizi, şekeri bırakma ve kalıcı alışkanlıklar hakkında sade, araştırmaya dayalı rehberler.",
         idx_h1="Bahçeden <em>notlar.</em>",
@@ -111,12 +111,33 @@ S = {
         badge="Laden im App Store",
         foot="Pipgrove ist ein ruhiger Coach für iPhone und Android, der dir hilft, weniger zugesetzten Zucker zu essen. <a href=\"/de/\">So funktioniert es</a>.",
         legal="Die Artikel dienen der allgemeinen Information und ersetzen keine ärztliche Beratung. Apple und App Store sind Marken der Apple Inc. Google Play ist eine Marke der Google LLC. © 2026 Pipgrove",
-        other='<a href="/" hreflang="en" lang="en">English</a> · <a href="/pt/" hreflang="pt" lang="pt">Português</a> · <a href="/tr/" hreflang="tr" lang="tr">Türkçe</a>',
+        other='<a href="/" hreflang="en" lang="en">English</a> · <a href="/pt/" hreflang="pt" lang="pt">Português</a> · <a href="/tr/" hreflang="tr" lang="tr">Türkçe</a> · <a href="/ja/" hreflang="ja" lang="ja">日本語</a>',
         idx_title="Zuckerfrei-Blog: Heißhunger, Zuckerentzug, Gewohnheiten",
         idx_desc="Einfache, fundierte Ratgeber zu Heißhunger auf Süßes, Zucker im Alltag und Gewohnheiten, die bleiben.",
         idx_h1="Notizen aus <em>dem Garten.</em>",
         idx_dek="Einfache Ratgeber zu Heißhunger, Zucker im Alltag und Gewohnheiten, die bleiben. Keine Diätkultur, kein schlechtes Gewissen.",
         idx_og="Der Pipgrove-Blog",
+    ),
+    "ja": dict(
+        locale="ja_JP", home="/ja/", blog="/ja/blog/", app=app_link('ja-blog'), play=play_link("ja-blog"), play_badge='Google Play で手に入れよう', bar_t='Pipgrove', bar_s='最初の1週間は無料', bar_get='入手', bar_x='閉じる', get="アプリを入手", blog_label="ブログ",
+        by="Pipgrove編集部", read="分で読めます", quick="よくある質問", more="あわせて読みたい",
+        cta_h="甘いものの欲求に勝つ。<em>庭を育てよう。</em>",
+        cta_p="Pipgroveには、甘いものが欲しくなった瞬間のためのSOSボタン、砂糖を控えた日ごとに育つ庭、毎朝届くやさしい手紙があります。7日間無料で試せます。",
+        tip_scan_h="買う前に、隠れた砂糖を見える化",
+        tip_scan_p="お店で商品のバーコードをスキャンすると、Pipgroveが砂糖の量を角砂糖の数で表示します。カゴに入れる前に確認できます。",
+        tip_scan_a="砂糖スキャナーを試す",
+        tip_sos_h="今、甘いものが欲しい？",
+        tip_sos_p="Pipgroveの2分間SOSを開いて、Pipと一緒に深呼吸。欲求の波が過ぎるまで寄り添います。罪悪感もカロリー計算もいりません。",
+        tip_sos_a="2分間SOSを試す",
+        badge="App Store からダウンロード",
+        foot="Pipgroveは、加えられた砂糖を減らしたい人のための、やさしいiPhone・Android向けコーチアプリです。<a href=\"/ja/\">詳しく見る</a>",
+        legal="記事は一般的な情報であり、医療上の助言ではありません。Apple、App StoreはApple Inc.の商標です。Google PlayはGoogle LLCの商標です。© 2026 Pipgrove",
+        other='<a href="/" hreflang="en" lang="en">English</a> · <a href="/pt/" hreflang="pt" lang="pt">Português</a> · <a href="/tr/" hreflang="tr" lang="tr">Türkçe</a> · <a href="/de/" hreflang="de" lang="de">Deutsch</a>',
+        idx_title="砂糖を控えるブログ：甘いものの欲求と習慣",
+        idx_desc="甘いものがやめられない、砂糖の摂りすぎが気になる。そんな人のための、やさしく根拠のあるガイド。",
+        idx_h1="庭から<em>のノート。</em>",
+        idx_dek="甘いものの欲求、身近な飲み物や食品の砂糖、続く習慣づくりについてのやさしいガイド。極端なダイエットも罪悪感もなし。",
+        idx_og="Pipgroveブログ",
     ),
 }
 
@@ -193,6 +214,8 @@ def nice_date(d, lang):
         return f"{dd} {MONTHS_TR[m - 1]} {y}"
     if lang == "de":
         return f"{dd}. {MONTHS_DE[m - 1]} {y}"
+    if lang == "ja":
+        return f"{y}年{m}月{dd}日"
     return date(y, m, dd).strftime("%B %-d, %Y")
 
 
@@ -233,7 +256,7 @@ def post_page(p, others):
             f"<details><summary>{html.escape(q)}</summary><p>{html.escape(a)}</p></details>" for q, a in p["faq"]) + "</section>"
     if "[[scan]]" not in p["html"] and "[[sos]]" not in p["html"]:
         # Every post gets one mid-article app box: sugar-in-X posts get the scanner, the rest the SOS
-        kind = "scan" if re.search(r"sugar-in|seker-var|tem-acucar|acucar-escondido|kolada|leite|zucker-in|wie-viel-zucker", p["slug"]) else "sos"
+        kind = "scan" if re.search(r"sugar-in|seker-var|tem-acucar|acucar-escondido|kolada|leite|zucker-in|wie-viel-zucker|satou", p["slug"]) else "sos"
         hs = [m.start() for m in re.finditer(r"<h2[ >]", p["html"])]
         if len(hs) >= 2:
             p["html"] = p["html"][:hs[1]] + f"<p>[[{kind}]]</p>\n" + p["html"][hs[1]:]
@@ -243,7 +266,9 @@ def post_page(p, others):
                f'<a href="{s["app"].replace("ct=", "ct=" + kind + "-")}" data-play="{s["play"].replace("utm_medium=", "utm_medium=" + kind + "-")}" data-loc="tip-{kind}">{s["tip_" + kind + "_a"]} &rarr;</a></div></aside>')
         p["html"] = re.sub(rf"<p>\[\[{kind}\]\]</p>", lambda m: tip, p["html"])
     more = "".join(f'<li><a href="{o["path"]}">{html.escape(o["title"])}</a></li>' for o in others[:6])
-    minutes = max(1, round(p["words"] / 230))
+    minutes = max(1, round(p["words"] / 230)) if lang != "ja" else max(1, round(len(re.sub(r"<[^>]+>|\s", "", p["html"])) / 500))
+    when = f'<time datetime="{p['date']}">{nice_date(p['date'], lang)}</time>'
+    meta_line = f"{s['by']}・{when}・{minutes}{s['read']}" if lang == "ja" else f"{s['by']} {when}, {minutes} {s['read']}."
     out = head(s, lang, title=html.escape(p.get("seotitle", p["title"])), description=html.escape(p["description"]), url=url,
                ogtype="article", ogtitle=html.escape(p["title"]), ld=ld, extra=extra)
     out += f"""<main id="main" class="post">
@@ -251,7 +276,7 @@ def post_page(p, others):
   <header class="post-head">
     <h1>{html.escape(p['title'])}</h1>
     <p class="dek">{html.escape(p['description'])}</p>
-    <p class="meta">{s['by']} <time datetime="{p['date']}">{nice_date(p['date'], lang)}</time>, {minutes} {s['read']}.</p>
+    <p class="meta">{meta_line}</p>
   </header>
   <article class="prose">
 {p['html']}
@@ -304,8 +329,9 @@ def main():
            '<xhtml:link rel="alternate" hreflang="pt" href="https://pipgrove.com/pt/"/>'
            '<xhtml:link rel="alternate" hreflang="tr" href="https://pipgrove.com/tr/"/>'
            '<xhtml:link rel="alternate" hreflang="de" href="https://pipgrove.com/de/"/>'
+           '<xhtml:link rel="alternate" hreflang="ja" href="https://pipgrove.com/ja/"/>'
            '<xhtml:link rel="alternate" hreflang="x-default" href="https://pipgrove.com/"/>')
-    urls = [("/", today, "1.0", alt), ("/pt/", today, "0.9", alt), ("/tr/", today, "0.9", alt), ("/de/", today, "0.9", alt)]
+    urls = [("/", today, "1.0", alt), ("/pt/", today, "0.9", alt), ("/tr/", today, "0.9", alt), ("/de/", today, "0.9", alt), ("/ja/", today, "0.9", alt)]
     for lang in S:
         mine = [p for p in posts if p["lang"] == lang]
         if mine:

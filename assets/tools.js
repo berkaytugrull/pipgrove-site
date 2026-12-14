@@ -42,6 +42,16 @@
       note: "Typische Werte von Etiketten in Deutschland, je nach Marke verschieden. Ein Teelöffel Zucker hat etwa 4 g.",
       items: [["Cola, 0,33-l-Dose", 35], ["Apfelsaft, Glas 0,2 l", 20], ["Fruchtjoghurt, 150 g", 18], ["Schokoriegel", 25],
         ["Gezuckerte Frühstücksflocken, Schale", 12], ["Nuss-Nougat-Creme, 1 Brot", 9], ["Kaffee mit 2 TL Zucker", 8], ["Gummibärchen, Handvoll (25 g)", 12], ["Eiskugel", 14], ["Müsliriegel", 9]]
+    },
+    ja: {
+      title: "あなたの1日の砂糖（遊離糖類）", sub: "ふだんの1日に口にしたものをタップしてください。",
+      limit: "1日の目安", lims: [["WHOの理想値（25g）", 25], ["WHOの上限（50g）", 50]],
+      grams: "gの砂糖", cubes: "個の角砂糖", of: "（1日の目安に対して）", year: "このペースだと1年で",
+      ok: "目安を十分下回っています。この調子で。", near: "目安に近づいています。1日1つの置き換えで大きく変わります。",
+      over: "目安を超えています。リストのいちばん大きいものから見直してみましょう。",
+      note: "日本の一般的な商品の表示をもとにした目安です（炭水化物の量をほぼ砂糖とみなしています）。商品によって異なるので表示を確認してください。角砂糖1個は約4gとしています。",
+      items: [["コーラ 500mlペットボトル", 57], ["加糖の缶コーヒー 185ml", 13], ["スポーツドリンク 500ml", 31], ["果汁100%オレンジジュース 200ml", 21],
+        ["菓子パン 1個", 25], ["板チョコ 半分（25g）", 13], ["加糖ヨーグルト 1個", 12], ["アイス 1個", 20], ["カフェラテ（シロップ入り）", 20], ["どら焼き 1個", 25]]
     }
   };
 
@@ -81,8 +91,11 @@
     function draw() {
       var g = counts.reduce(function (a, c, i) { return a + c * s.items[i][1]; }, 0), pct = Math.round(g / limit * 100);
       var kg = (g * 365 / 1000).toFixed(1);
-      big.innerHTML = "<b>" + g + "</b> " + s.grams + " · <b>" + Math.round(g / CUBE) + "</b> " + s.cubes + " · " +
-        (L === "tr" ? s.of + " <b>%" + pct + "</b><br><small>" + s.year + " " + kg.replace(".", ",") + " kg</small>"
+      var head = "<b>" + g + "</b> " + s.grams + " · <b>" + Math.round(g / CUBE) + "</b> " + s.cubes + " · ";
+      if (L === "ja") head = "<b>" + g + "</b>" + s.grams + "・<b>" + Math.round(g / CUBE) + "</b>" + s.cubes + "・";
+      big.innerHTML = head +
+        (L === "ja" ? "<b>" + pct + "%</b>" + s.of + "<br><small>" + s.year + kg + "kg</small>"
+          : L === "tr" ? s.of + " <b>%" + pct + "</b><br><small>" + s.year + " " + kg.replace(".", ",") + " kg</small>"
           : L === "de" ? "<b>" + pct + " %</b> " + s.of + "<br><small>" + kg.replace(".", ",") + " kg " + s.year + "</small>"
                     : "<b>" + pct + "%</b> " + s.of + "<br><small>" + kg + " kg " + s.year + "</small>");
       cubes(cb, g, limit);
@@ -218,6 +231,10 @@
       note: "Taze muz değerleri USDA FoodData Central'dan (100 g'da yaklaşık 12 g şeker, kabuksuz ağırlık). Muz cipsi ve muzlu süt tipik değerlerdir, markaya göre değişir; kendi etiketine bak. Bir küp yaklaşık 4 g. Bütün meyvedeki şeker DSÖ'ye göre serbest şeker sayılmaz.",
       list: [["Küçük muz (yaklaşık 100 g)", 12], ["Orta boy muz (yaklaşık 120 g)", 14], ["Büyük muz (yaklaşık 135 g)", 17], ["Yarım orta boy muz", 7],
         ["Muz cipsi, 1 avuç (30 g, tipik)", 10], ["Hazır muzlu süt, 200 ml (tipik)", 22], ["Orta boy elma, 1 tane", 19]] },
+    ja: { h: "飲み物を選んで、砂糖を角砂糖で見てみよう", of: "の砂糖", about: "角砂糖", cubes: "個分", cube1: "個分", none: "角砂糖なし", limit: 25,
+      note: "コカ・コーラは日本の表示（100mlあたり炭水化物11.3g）から計算。ほかの飲み物は一般的な商品の目安で、商品により異なります。角砂糖1個は約4g。赤い角砂糖はWHOの理想値25gを超えた分です。",
+      list: [["コーラ コップ1杯 200ml", 23], ["コーラ 350ml缶", 40], ["コーラ 500mlペットボトル", 57], ["コーラ 1.5Lペットボトル", 170],
+        ["サイダー 500ml（目安）", 50], ["スポーツドリンク 500ml（目安）", 31], ["コーラ ゼロ 500ml", 0]] },
     de: { h: "Getränk wählen, Zucker in Teelöffeln sehen", of: "Zucker", about: "etwa", cubes: "Teelöffel Zucker", cube1: "Teelöffel Zucker", none: "kein Zucker", limit: 25,
       note: "Cola mit etwa 10,6 g Zucker pro 100 ml berechnet; Saft, Limo und Eistee sind typische Werte und je nach Marke verschieden, also schau aufs Etikett. Ein Teelöffel hat etwa 4 g. Rote Würfel liegen über dem WHO-Idealwert von 25 g freiem Zucker pro Tag.",
       list: [["Cola, Glas 0,2 l", 21], ["Cola, Dose 0,33 l", 35], ["Cola, Flasche 0,5 l", 53], ["Cola, Flasche 1 l", 106],
