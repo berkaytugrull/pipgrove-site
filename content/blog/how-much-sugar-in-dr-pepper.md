@@ -42,7 +42,7 @@ Tap a drink below to see it as sugar cubes:
 Dr Pepper is often described as "not a cola", but on sugar it lands right next to one. Per 12 oz can, using typical US labels:
 
 - **Mountain Dew:** 46 g
-- **Pepsi:** about 41 g
+- **Pepsi:** about 41 g ([full Pepsi numbers](/blog/how-much-sugar-in-pepsi/))
 - **Dr Pepper:** 39 g
 - **Coca-Cola:** 39 g
 - **Sprite:** 38 g
