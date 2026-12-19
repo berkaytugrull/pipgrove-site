@@ -15,5 +15,12 @@
     "fr": "Corrections, améliorations et un écran Pro plus clair. Ton jardin reste tel quel.",
     "ja": "不具合の修正と改善、わかりやすくなったPro画面。お庭はそのままです。",
     "tr": "Hata düzeltmeleri, iyileştirmeler ve daha net bir Pro ekranı. Bahçen olduğu gibi kalır."
+  },
+  "notice": {
+    "id": "update-old-1912",
+    "platform": "android",
+    "title": "新しいPipgroveが届きました · New Pipgrove is here",
+    "body": "いつもお庭を育ててくれてありがとう。最新版では新しいプログラムと、わかりやすくなったPro画面が使えます。お庭はそのままです。 / Thanks for growing your garden. The new version brings new programs and a clearer Pro screen. Your garden stays.",
+    "url": "https://apps.apple.com/app/pipgrove-quit-sugar-cravings/id6831633288?pt=129745812&ct=notice-update"
   }
 }
