@@ -36,7 +36,7 @@ MONTHS_PT = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho"
 S = {
     "en": dict(
         locale="en_US", home="/", blog="/blog/", app=app_link('blog'), play=play_link("blog"), play_badge='Get it on Google Play', bar_t='Pipgrove', bar_s='Free for your first week', bar_get='Get', bar_x='Close', get="Get the app", blog_label="Blog",
-        by="By the Pipgrove team.", read="min read", quick="Quick answers", more="Keep reading",
+        by='By <a href="/about/" rel="author">Berkay Tuğrul</a>, Pipgrove founder.', read="min read", quick="Quick answers", more="Keep reading",
         cta_h="Beat cravings. <em>Grow a garden.</em>",
         cta_p="Pipgrove gives you an SOS for cravings, a garden that grows with every sugar-free day and a kind letter each morning. Try it free for 7 days.",
         tip_scan_h="See the hidden sugar before you buy",
@@ -54,10 +54,18 @@ S = {
         idx_h1="Notes from <em>the garden.</em>",
         idx_dek="Plain, research-backed guides to sugar cravings, withdrawal and habits that last. No diet culture, no shame.",
         idx_og="The Pipgrove blog",
+        upd='Updated',
+        src_h='Sources',
+        src_p='Numbers in this article come from these sources. We re-check them when labels or guidance change.',
+        about='About',
+        ab_title='About Pipgrove: Who Writes This and How We Check It',
+        ab_desc='Who is behind Pipgrove, how we write and fact-check our sugar guides, which sources we use and how to reach us.',
+        ab_h1='About Pipgrove <em>and how we write.</em>',
+        ab_body='<p>Pipgrove is a small, independent iPhone and Android app that helps people eat less added sugar without diet culture or shame. It is built and run by <strong>Berkay Tuğrul</strong>, an independent app developer based in Antalya, Türkiye. The blog exists for the same reason as the app: to make sugar easy to see and cravings easier to ride out.</p>\n<h2 id="berkay">Who writes the articles</h2>\n<p>Articles are written and edited by Berkay Tuğrul, Pipgrove\'s founder. Berkay is not a doctor or dietitian, so the articles do not give personal medical or diet advice. They explain public, checkable facts (how much sugar is in a drink, what health bodies recommend) and practical habit ideas. Learn more about Berkay\'s work at <a href="https://berkaytugrul.com/" rel="me">berkaytugrul.com</a>.</p>\n<h2 id="sources">How we check facts</h2>\n<ul>\n<li><strong>Sugar amounts</strong> come from manufacturers\' own nutrition labels and from <a href="https://fdc.nal.usda.gov/">USDA FoodData Central</a>. We name the serving size, because the same drink can differ by country and pack size.</li>\n<li><strong>Daily limits</strong> come from the <a href="https://www.who.int/publications/i/item/9789241549028">World Health Organization</a> and the <a href="https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/sugar/added-sugars">American Heart Association</a>, and for other countries from their national health bodies.</li>\n<li><strong>Health effects</strong> are only described when a health body or a peer-reviewed review supports them. We link the source next to the claim and list every source at the end of each article.</li>\n<li>Each article shows when it was published and when it was last updated. When a label, a guideline or a reader\'s correction changes a number, we update the article.</li>\n</ul>\n<h2 id="not-advice">What Pipgrove is not</h2>\n<p>Pipgrove is a habit coach, not a medical device. If you have diabetes, are pregnant, take medication that affects blood sugar or have a history of disordered eating, talk to a doctor before changing how you eat. See our <a href="/health.html">health note</a>.</p>\n<h2 id="contact">Corrections and contact</h2>\n<p>Found a wrong number or an outdated label? Email <a href="mailto:hello@pipgrove.com">hello@pipgrove.com</a> and we will check it and fix the article.</p>',
     ),
     "pt": dict(
         locale="pt_BR", home="/pt/", blog="/pt/blog/", app=app_link('pt-blog'), play=play_link("pt-blog"), play_badge='Disponível no Google Play', bar_t='Pipgrove', bar_s='Grátis na primeira semana', bar_get='Baixar', bar_x='Fechar', get="Baixar o app", blog_label="Blog",
-        by="Pela equipe Pipgrove.", read="min de leitura", quick="Respostas rápidas", more="Continue lendo",
+        by='Por <a href="/pt/about/" rel="author">Berkay Tuğrul</a>, fundador do Pipgrove.', read="min de leitura", quick="Respostas rápidas", more="Continue lendo",
         cta_h="Vença a vontade. <em>Cultive um jardim.</em>",
         cta_p="O Pipgrove tem um SOS para a vontade de doce, um jardim que cresce a cada dia sem açúcar e uma carta gentil toda manhã. Teste grátis por 7 dias.",
         tip_scan_h="Veja o açúcar escondido antes de comprar",
@@ -75,10 +83,18 @@ S = {
         idx_h1="Notas do <em>jardim.</em>",
         idx_dek="Guias simples sobre vontade de doce e hábitos que duram. Sem dieta da moda, sem culpa.",
         idx_og="O blog do Pipgrove",
+        upd='Atualizado em',
+        src_h='Fontes',
+        src_p='Os números deste artigo vêm destas fontes. Revisamos quando rótulos ou recomendações mudam.',
+        about='Sobre',
+        ab_title='Sobre o Pipgrove: quem escreve e como checamos',
+        ab_desc='Quem está por trás do Pipgrove, como escrevemos e checamos nossos guias sobre açúcar e quais fontes usamos.',
+        ab_h1='Sobre o Pipgrove <em>e como escrevemos.</em>',
+        ab_body='<p>O Pipgrove é um app independente para iPhone e Android que ajuda a comer menos açúcar adicionado, sem dieta da moda e sem culpa. Ele é criado e mantido por <strong>Berkay Tuğrul</strong>, desenvolvedor independente de apps em Antalya, Turquia.</p>\n<h2 id="berkay">Quem escreve os artigos</h2>\n<p>Os artigos são escritos e editados por Berkay Tuğrul, fundador do Pipgrove. Berkay não é médico nem nutricionista, por isso os artigos não dão orientação médica ou nutricional individual. Eles explicam fatos públicos e verificáveis (quanto açúcar tem um alimento, o que órgãos de saúde recomendam) e ideias práticas de hábito. Saiba mais em <a href="https://berkaytugrul.com/pt/" rel="me">berkaytugrul.com</a>.</p>\n<h2 id="sources">Como checamos os fatos</h2>\n<ul>\n<li><strong>Quantidade de açúcar:</strong> rótulos nutricionais dos fabricantes e tabelas oficiais como a <a href="https://www.tbca.net.br/">TBCA</a>, sempre com a porção indicada.</li>\n<li><strong>Limites diários:</strong> <a href="https://www.who.int/publications/i/item/9789241549028">Organização Mundial da Saúde</a> e o <a href="https://www.gov.br/saude/pt-br/assuntos/saude-brasil/publicacoes-para-promocao-a-saude/guia_alimentar_populacao_brasileira_2ed.pdf/view">Guia Alimentar do Ministério da Saúde</a>.</li>\n<li><strong>Efeitos na saúde:</strong> só quando um órgão de saúde ou uma revisão científica sustenta. A fonte fica ao lado da afirmação e todas aparecem no fim do artigo.</li>\n<li>Cada artigo mostra a data de publicação e da última atualização.</li>\n</ul>\n<h2 id="not-advice">O que o Pipgrove não é</h2>\n<p>O Pipgrove é um coach de hábitos, não um dispositivo médico. Se você tem diabetes, está grávida, usa remédios que afetam a glicemia ou tem histórico de transtorno alimentar, fale com um médico antes de mudar a alimentação.</p>\n<h2 id="contact">Correções e contato</h2>\n<p>Achou um número errado? Escreva para <a href="mailto:hello@pipgrove.com">hello@pipgrove.com</a> e corrigimos o artigo.</p>',
     ),
     "tr": dict(
         locale="tr_TR", home="/tr/", blog="/tr/blog/", app=app_link('tr-blog'), play=play_link("tr-blog"), play_badge="Google Play'den indir", bar_t='Pipgrove', bar_s='İlk hafta ücretsiz', bar_get='İndir', bar_x='Kapat', get="Uygulamayı indir", blog_label="Blog",
-        by="Pipgrove ekibi.", read="dk okuma", quick="Kısa cevaplar", more="Okumaya devam et",
+        by='Yazan: <a href="/tr/about/" rel="author">Berkay Tuğrul</a>, Pipgrove kurucusu.', read="dk okuma", quick="Kısa cevaplar", more="Okumaya devam et",
         cta_h="Tatlı krizini yen. <em>Bir bahçe büyüt.</em>",
         cta_p="Pipgrove'da tatlı krizi için bir SOS düğmesi, şekersiz geçen her günle büyüyen bir bahçe ve her sabah nazik bir mektup var. 7 gün ücretsiz dene.",
         tip_scan_h="Gizli şekeri almadan önce gör",
@@ -96,10 +112,18 @@ S = {
         idx_h1="Bahçeden <em>notlar.</em>",
         idx_dek="Tatlı krizi ve şekeri bırakma üzerine sade rehberler. Diyet modası yok, suçluluk yok.",
         idx_og="Pipgrove blogu",
+        upd='Güncelleme',
+        src_h='Kaynaklar',
+        src_p='Bu yazıdaki rakamlar şu kaynaklardan geliyor. Etiketler ya da öneriler değişince yeniden kontrol ediyoruz.',
+        about='Hakkımızda',
+        ab_title='Pipgrove Hakkında: Kim Yazıyor, Nasıl Kontrol Ediyoruz',
+        ab_desc="Pipgrove'un arkasında kim var, şeker rehberlerini nasıl yazıp kontrol ediyoruz ve hangi kaynakları kullanıyoruz.",
+        ab_h1='Pipgrove hakkında <em>ve nasıl yazıyoruz.</em>',
+        ab_body='<p>Pipgrove, eklenmiş şekeri diyet baskısı ve suçluluk olmadan azaltmana yardım eden bağımsız bir iPhone ve Android uygulaması. Uygulamayı Antalya\'da bağımsız uygulama geliştiricisi <strong>Berkay Tuğrul</strong> geliştiriyor ve yönetiyor.</p>\n<h2 id="berkay">Yazıları kim yazıyor</h2>\n<p>Yazıları Pipgrove\'un kurucusu Berkay Tuğrul yazıyor ve düzenliyor. Berkay doktor ya da diyetisyen değil; bu yüzden yazılar kişiye özel tıbbi veya beslenme tavsiyesi vermez. Herkesin kontrol edebileceği bilgileri (bir üründe ne kadar şeker var, sağlık kuruluşları ne öneriyor) ve pratik alışkanlık fikirlerini anlatır. Berkay\'ın diğer işleri: <a href="https://berkaytugrul.com/tr/" rel="me">berkaytugrul.com</a>.</p>\n<h2 id="sources">Bilgileri nasıl kontrol ediyoruz</h2>\n<ul>\n<li><strong>Şeker miktarları:</strong> üreticinin besin etiketi ve <a href="https://turkomp.tarimorman.gov.tr/">TürKomp</a> gibi resmi besin veri tabanları; porsiyonu her zaman yazıyoruz.</li>\n<li><strong>Günlük sınırlar:</strong> <a href="https://www.who.int/publications/i/item/9789241549028">Dünya Sağlık Örgütü</a> ve <a href="https://hsgm.saglik.gov.tr/tr/beslenmehareket-haberler/turkiye-beslenme-rehberi-tuber-2022.html">Türkiye Beslenme Rehberi (TÜBER)</a>.</li>\n<li><strong>Sağlık etkileri:</strong> yalnızca bir sağlık kuruluşu ya da bilimsel derleme destekliyorsa yazıyoruz. Kaynak iddianın yanında, tüm kaynaklar yazının sonunda.</li>\n<li>Her yazıda yayın ve son güncelleme tarihi var.</li>\n</ul>\n<h2 id="not-advice">Pipgrove ne değildir</h2>\n<p>Pipgrove bir alışkanlık koçu, tıbbi cihaz değil. Diyabetin varsa, hamileysen, kan şekerini etkileyen ilaç kullanıyorsan ya da yeme bozukluğu geçmişin varsa beslenmeni değiştirmeden önce doktoruna danış.</p>\n<h2 id="contact">Düzeltme ve iletişim</h2>\n<p>Yanlış bir rakam mı gördün? <a href="mailto:hello@pipgrove.com">hello@pipgrove.com</a> adresine yaz, kontrol edip yazıyı düzeltelim.</p>',
     ),
     "de": dict(
         locale="de_DE", home="/de/", blog="/de/blog/", app=app_link('de-blog'), play=play_link("de-blog"), play_badge='Jetzt bei Google Play', bar_t='Pipgrove', bar_s='Die erste Woche gratis', bar_get='Laden', bar_x='Schließen', get="App laden", blog_label="Blog",
-        by="Vom Pipgrove-Team.", read="Min. Lesezeit", quick="Kurz beantwortet", more="Weiterlesen",
+        by='Von <a href="/de/about/" rel="author">Berkay Tuğrul</a>, Gründer von Pipgrove.', read="Min. Lesezeit", quick="Kurz beantwortet", more="Weiterlesen",
         cta_h="Heißhunger besiegen. <em>Einen Garten wachsen lassen.</em>",
         cta_p="Pipgrove gibt dir einen SOS-Knopf für Heißhunger, einen Garten, der mit jedem zuckerfreien Tag wächst, und jeden Morgen einen freundlichen Brief. 7 Tage kostenlos testen.",
         tip_scan_h="Versteckten Zucker vor dem Kauf sehen",
@@ -117,10 +141,18 @@ S = {
         idx_h1="Notizen aus <em>dem Garten.</em>",
         idx_dek="Einfache Ratgeber zu Heißhunger, Zucker im Alltag und Gewohnheiten, die bleiben. Keine Diätkultur, kein schlechtes Gewissen.",
         idx_og="Der Pipgrove-Blog",
+        upd='Aktualisiert am',
+        src_h='Quellen',
+        src_p='Die Zahlen in diesem Artikel stammen aus diesen Quellen. Wir prüfen sie erneut, wenn sich Etiketten oder Empfehlungen ändern.',
+        about='Über uns',
+        ab_title='Über Pipgrove: Wer schreibt und wie wir prüfen',
+        ab_desc='Wer hinter Pipgrove steht, wie wir unsere Zucker-Ratgeber schreiben und prüfen und welche Quellen wir nutzen.',
+        ab_h1='Über Pipgrove <em>und wie wir schreiben.</em>',
+        ab_body='<p>Pipgrove ist eine unabhängige iPhone- und Android-App, die hilft, weniger zugesetzten Zucker zu essen, ohne Diätkultur und ohne schlechtes Gewissen. Entwickelt und betrieben wird sie von <strong>Berkay Tuğrul</strong>, einem unabhängigen App-Entwickler aus Antalya, Türkei.</p>\n<h2 id="berkay">Wer die Artikel schreibt</h2>\n<p>Die Artikel schreibt und redigiert Berkay Tuğrul, der Gründer von Pipgrove. Berkay ist weder Arzt noch Ernährungsberater, deshalb geben die Artikel keine persönliche medizinische oder Ernährungsberatung. Sie erklären öffentliche, überprüfbare Fakten (wie viel Zucker ein Produkt enthält, was Gesundheitsorganisationen empfehlen) und praktische Ideen für Gewohnheiten. Mehr über Berkay: <a href="https://berkaytugrul.com/de/" rel="me">berkaytugrul.com</a>.</p>\n<h2 id="sources">Wie wir Fakten prüfen</h2>\n<ul>\n<li><strong>Zuckermengen:</strong> Nährwertangaben der Hersteller und offizielle Datenbanken wie der <a href="https://www.blsdb.de/">Bundeslebensmittelschlüssel</a>, immer mit Portionsgröße.</li>\n<li><strong>Tageshöchstmengen:</strong> <a href="https://www.who.int/publications/i/item/9789241549028">Weltgesundheitsorganisation</a> und <a href="https://www.dge.de/">Deutsche Gesellschaft für Ernährung</a>.</li>\n<li><strong>Gesundheitliche Wirkungen</strong> nennen wir nur, wenn eine Gesundheitsorganisation oder eine wissenschaftliche Übersichtsarbeit sie stützt. Die Quelle steht neben der Aussage, alle Quellen am Ende des Artikels.</li>\n<li>Jeder Artikel zeigt Veröffentlichungs- und Aktualisierungsdatum.</li>\n</ul>\n<h2 id="not-advice">Was Pipgrove nicht ist</h2>\n<p>Pipgrove ist ein Gewohnheits-Coach, kein Medizinprodukt. Wenn du Diabetes hast, schwanger bist, Medikamente nimmst, die den Blutzucker beeinflussen, oder eine Essstörung hattest, sprich vor einer Ernährungsumstellung mit deiner Ärztin oder deinem Arzt.</p>\n<h2 id="contact">Korrekturen und Kontakt</h2>\n<p>Eine Zahl ist falsch oder veraltet? Schreib an <a href="mailto:hello@pipgrove.com">hello@pipgrove.com</a>, wir prüfen und korrigieren den Artikel.</p>',
     ),
     "ja": dict(
         locale="ja_JP", home="/ja/", blog="/ja/blog/", app=app_link('ja-blog'), play=play_link("ja-blog"), play_badge='Google Play で手に入れよう', bar_t='Pipgrove', bar_s='最初の1週間は無料', bar_get='入手', bar_x='閉じる', get="アプリを入手", blog_label="ブログ",
-        by="Pipgrove編集部", read="分で読めます", quick="よくある質問", more="あわせて読みたい",
+        by='執筆：<a href="/ja/about/" rel="author">Berkay Tuğrul</a>（Pipgrove創業者）', read="分で読めます", quick="よくある質問", more="あわせて読みたい",
         cta_h="甘いものの欲求に勝つ。<em>庭を育てよう。</em>",
         cta_p="Pipgroveには、甘いものが欲しくなった瞬間のためのSOSボタン、砂糖を控えた日ごとに育つ庭、毎朝届くやさしい手紙があります。7日間無料で試せます。",
         tip_scan_h="買う前に、隠れた砂糖を見える化",
@@ -138,6 +170,14 @@ S = {
         idx_h1="庭から<em>のノート。</em>",
         idx_dek="甘いものの欲求、身近な飲み物や食品の砂糖、続く習慣づくりについてのやさしいガイド。極端なダイエットも罪悪感もなし。",
         idx_og="Pipgroveブログ",
+        upd='更新日',
+        src_h='出典',
+        src_p='この記事の数値は以下の出典にもとづいています。表示や指針が変わったときは見直します。',
+        about='運営者情報',
+        ab_title='Pipgroveについて：執筆者と情報の確認方法',
+        ab_desc='Pipgroveの運営者、砂糖に関する記事の書き方と確認方法、使っている出典について。',
+        ab_h1='Pipgroveについて<em>と記事の書き方。</em>',
+        ab_body='<p>Pipgroveは、極端なダイエットや罪悪感なしに、加えられた砂糖を減らすためのiPhone・Android向けの独立系アプリです。トルコ・アンタルヤの独立系アプリ開発者 <strong>Berkay Tuğrul</strong> が開発・運営しています。</p>\n<h2 id="berkay">記事の執筆者</h2>\n<p>記事はPipgrove創業者のBerkay Tuğrulが執筆・編集しています。Berkayは医師や管理栄養士ではないため、記事は個別の医療・栄養指導を行いません。誰でも確認できる事実（食品や飲み物の砂糖の量、公的機関の推奨）と、実践しやすい習慣のアイデアを紹介します。詳しくは <a href="https://berkaytugrul.com/ja/" rel="me">berkaytugrul.com</a>。</p>\n<h2 id="sources">情報の確認方法</h2>\n<ul>\n<li><strong>砂糖の量</strong>：メーカーの栄養成分表示と、<a href="https://fooddb.mext.go.jp/">日本食品標準成分表</a>などの公的データベース。必ず容量を明記します。</li>\n<li><strong>1日の目安</strong>：<a href="https://www.who.int/publications/i/item/9789241549028">世界保健機関（WHO）</a>のガイドラインなど公的機関の情報。</li>\n<li><strong>健康への影響</strong>は、公的機関や学術レビューが裏づける場合のみ記載し、出典を本文と記事末にまとめます。</li>\n<li>各記事に公開日と最終更新日を表示しています。</li>\n</ul>\n<h2 id="not-advice">Pipgroveではないもの</h2>\n<p>Pipgroveは習慣づくりのコーチであり、医療機器ではありません。糖尿病の方、妊娠中の方、血糖に影響する薬を使っている方、摂食障害の経験がある方は、食事を変える前に医師に相談してください。</p>\n<h2 id="contact">訂正とお問い合わせ</h2>\n<p>数値の誤りや古い情報を見つけたら <a href="mailto:hello@pipgrove.com">hello@pipgrove.com</a> までご連絡ください。確認して記事を修正します。</p>',
     ),
 }
 
@@ -197,7 +237,7 @@ HEAD = """<!doctype html>
 FOOT = """<footer class="foot">
   <div class="inner">
     <p>{foot}</p>
-    <nav aria-label="Pipgrove links"><a href="{blog}">Blog</a><a href="https://www.instagram.com/pipgrove" rel="me noopener">Instagram</a><a href="https://www.tiktok.com/@pipgrove" rel="me noopener">TikTok</a><a href="/support.html">Support</a><a href="/privacy.html">Privacy</a><a href="/health.html">Health note</a><span class="lang-switch">{other}</span></nav>
+    <nav aria-label="Pipgrove links"><a href="{blog}">Blog</a><a href="{about_url}">{about}</a><a href="https://www.instagram.com/pipgrove" rel="me noopener">Instagram</a><a href="https://www.tiktok.com/@pipgrove" rel="me noopener">TikTok</a><a href="/support.html">Support</a><a href="/privacy.html">Privacy</a><a href="/health.html">Health note</a><span class="lang-switch">{other}</span></nav>
     <p class="legal">{legal}</p>
   </div>
 </footer>
@@ -219,13 +259,52 @@ def nice_date(d, lang):
     return date(y, m, dd).strftime("%B %-d, %Y")
 
 
+AUTHOR = {"@type": "Person", "name": "Berkay Tuğrul", "jobTitle": "Founder of Pipgrove",
+          "sameAs": ["https://berkaytugrul.com/"]}
+ABOUT = {"en": "/about/", "pt": "/pt/about/", "tr": "/tr/about/", "de": "/de/about/", "ja": "/ja/about/"}
+SKIP_SRC = ("pipgrove.com", "apps.apple.com", "play.google.com")
+
+
+def sources(page_html):
+    """External links cited in the article, in order, without duplicates."""
+    seen, out = set(), []
+    for href, text in re.findall(r'<a href="(https?://[^"]+)"[^>]*>(.*?)</a>', page_html):
+        if any(x in href for x in SKIP_SRC) or href in seen:
+            continue
+        seen.add(href)
+        out.append((href, re.sub(r"<[^>]+>", "", text)))
+    return out
+
+
 def head(s, lang, **kw):
     return HEAD.format(lang=lang, locale=s["locale"], home=s["home"], blog=s["blog"], blog_label=s["blog_label"],
                        app=s["app"], play=s["play"], get=s["get"], SITE=SITE, **kw)
 
 
 def foot(s):
-    return FOOT.format(foot=s["foot"], blog=s["blog"], other=s["other"], legal=s["legal"])
+    lang = next(k for k, v in S.items() if v is s)
+    return FOOT.format(foot=s["foot"], blog=s["blog"], other=s["other"], legal=s["legal"], about=s["about"], about_url=ABOUT[lang])
+
+
+def about_page(lang):
+    s = S[lang]
+    url = SITE + ABOUT[lang]
+    ld = '<script type="application/ld+json">' + json.dumps({
+        "@context": "https://schema.org", "@type": "AboutPage", "url": url, "inLanguage": lang, "name": s["ab_title"],
+        "mainEntity": {"@type": "Organization", "name": "Pipgrove", "url": SITE + "/", "logo": SITE + "/assets/icon.png",
+                       "email": "hello@pipgrove.com", "founder": AUTHOR | {"@id": url + "#berkay"},
+                       "sameAs": ["https://apps.apple.com/app/id6831633288", "https://play.google.com/store/apps/details?id=com.berkaytugrul.pipgrove",
+                                  "https://www.instagram.com/pipgrove", "https://www.tiktok.com/@pipgrove"]}},
+        ensure_ascii=False) + "</script>"
+    out = head(s, lang, title=s["ab_title"], description=s["ab_desc"], url=url, ogtype="website", ogtitle=s["ab_title"], ld=ld, extra="")
+    out += f"""<main id="main" class="post">
+  <header class="post-head"><h1>{s['ab_h1']}</h1><p class="dek">{s['ab_desc']}</p></header>
+  <article class="prose">
+{s['ab_body']}
+  </article>
+</main>
+"""
+    return out + foot(s)
 
 
 def post_page(p, others):
@@ -236,7 +315,7 @@ def post_page(p, others):
         "@context": "https://schema.org", "@type": "BlogPosting", "inLanguage": lang,
         "headline": p["title"], "description": p["description"],
         "datePublished": p["date"], "dateModified": modified,
-        "author": {"@type": "Organization", "name": "Pipgrove", "url": SITE + "/"},
+        "author": AUTHOR | {"url": SITE + ABOUT[lang] + "#berkay"},
         "publisher": {"@type": "Organization", "name": "Pipgrove", "logo": {"@type": "ImageObject", "url": SITE + "/assets/icon.png"}},
         "image": SITE + p["image"], "mainEntityOfPage": url, "wordCount": p["words"],
     }
@@ -269,6 +348,14 @@ def post_page(p, others):
     minutes = max(1, round(p["words"] / 230)) if lang != "ja" else max(1, round(len(re.sub(r"<[^>]+>|\s", "", p["html"])) / 500))
     when = f'<time datetime="{p['date']}">{nice_date(p['date'], lang)}</time>'
     meta_line = f"{s['by']}・{when}・{minutes}{s['read']}" if lang == "ja" else f"{s['by']} {when}, {minutes} {s['read']}."
+    if p.get("updated") and p["updated"] != p["date"]:
+        meta_line += f" {s['upd']} <time datetime=\"{p['updated']}\">{nice_date(p['updated'], lang)}</time>."
+    src = sources(p["html"])
+    src_html = ""
+    if src:
+        src_html = (f'<section class="post-src" aria-labelledby="src-h"><h2 id="src-h">{s["src_h"]}</h2><p>{s["src_p"]}</p><ol>'
+                    + "".join(f'<li><a href="{h}" rel="noopener">{html.escape(t)}</a> <small>({html.escape(h.split("/")[2].removeprefix("www."))})</small></li>' for h, t in src)
+                    + "</ol></section>")
     out = head(s, lang, title=html.escape(p.get("seotitle", p["title"])), description=html.escape(p["description"]), url=url,
                ogtype="article", ogtitle=html.escape(p["title"]), ld=ld, extra=extra)
     out += f"""<main id="main" class="post">
@@ -282,6 +369,7 @@ def post_page(p, others):
 {p['html']}
   </article>
   {faq_html}
+  {src_html}
   <aside class="cta" aria-label="Pipgrove">
     <img src="/assets/art/pip_cheer.webp" alt="" width="120" height="120" loading="lazy" decoding="async">
     <div><p class="cta-h">{s['cta_h']}</p><p>{s['cta_p']}</p>
@@ -319,6 +407,9 @@ def main():
             d = ROOT / p["path"].strip("/")
             d.mkdir(parents=True, exist_ok=True)
             (d / "index.html").write_text(post_page(p, [o for o in mine if o is not p]), encoding="utf-8")
+        d = ROOT / ABOUT[lang].strip("/")
+        d.mkdir(parents=True, exist_ok=True)
+        (d / "index.html").write_text(about_page(lang), encoding="utf-8")
         if mine:
             d = ROOT / S[lang]["blog"].strip("/")
             d.mkdir(parents=True, exist_ok=True)
@@ -334,6 +425,7 @@ def main():
     urls = [("/", today, "1.0", alt), ("/pt/", today, "0.9", alt), ("/tr/", today, "0.9", alt), ("/de/", today, "0.9", alt), ("/ja/", today, "0.9", alt)]
     for lang in S:
         mine = [p for p in posts if p["lang"] == lang]
+        urls.append((ABOUT[lang], today, "0.5", ""))
         if mine:
             urls.append((S[lang]["blog"], today, "0.8", ""))
             urls += [(p["path"], p.get("updated", p["date"]), "0.7", "") for p in mine]

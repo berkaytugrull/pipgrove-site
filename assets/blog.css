@@ -50,6 +50,11 @@ h1, h2, h3 { font-weight: 400; text-wrap: balance; }
 .post-faq details:last-child { border-bottom: 1px solid var(--line); }
 .post-faq summary { cursor: pointer; padding: 16px 0; font-weight: 700; }
 .post-faq details p { margin: 0 0 18px; color: var(--muted); }
+.post-src { margin-top: 40px; font-size: .92rem; color: var(--muted); }
+.post-src h2 { font-family: var(--serif); font-size: 1.6rem; margin: 0 0 8px; color: inherit; }
+.post-src ol { padding-left: 1.2em; margin: 8px 0 0; }
+.post-src li { margin: 4px 0; overflow-wrap: anywhere; }
+.meta a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
 
 .cta { display: flex; gap: 22px; align-items: center; margin: 56px 0 0; padding: 26px; border-radius: 26px; border: 1px solid rgba(247,169,196,.35); background: radial-gradient(100% 90% at 100% 0%, rgba(247,169,196,.16), transparent 60%), linear-gradient(160deg, #15243f, #0d1830); }
 .cta img { width: 110px; flex: none; }
