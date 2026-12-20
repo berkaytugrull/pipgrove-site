@@ -1,6 +1,6 @@
 {
   "paywallXDelayMs": 1500,
-  "day3Paywall": false,
+  "day3Paywall": true,
   "lifetime": true,
   "giftOffer": true,
   "giftOfferTiming": "onboarding_dismiss",
