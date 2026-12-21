@@ -4,6 +4,7 @@ description: Die WHO empfiehlt höchstens 50 g freien Zucker am Tag, besser nur 
 slug: wie-viel-zucker-am-tag
 lang: de
 date: 2026-12-14
+updated: 2026-12-21
 keyword: wie viel zucker am tag
 image: /assets/art/pip_calm.webp
 faq: Wie viel Zucker am Tag ist gesund? | Die WHO empfiehlt, dass freier Zucker weniger als 10 % der täglichen Energie ausmacht. Bei 2.000 kcal sind das höchstens etwa 50 g am Tag. Noch besser sind unter 5 %, also rund 25 g oder etwa 6 Teelöffel.
@@ -19,7 +20,7 @@ Die kurze Antwort: **Die Weltgesundheitsorganisation (WHO) empfiehlt höchstens 
 
 ## Die Empfehlung in Zahlen
 
-Die WHO hat 2015 empfohlen, dass **freier Zucker weniger als 10 % der täglichen Energie** ausmachen soll. Als zusätzliches Ziel nennt sie **unter 5 %**. Die Deutsche Gesellschaft für Ernährung (DGE) schließt sich der 10-%-Grenze an.
+Die WHO hat 2015 in ihrer [Leitlinie zur Zuckerzufuhr](https://www.who.int/publications/i/item/9789241549028) empfohlen, dass **freier Zucker weniger als 10 % der täglichen Energie** ausmachen soll. Als zusätzliches Ziel nennt sie **unter 5 %**. Die Deutsche Gesellschaft für Ernährung (DGE) hat sich 2018 gemeinsam mit der Deutschen Adipositas-Gesellschaft und der Deutschen Diabetes Gesellschaft der 10-%-Grenze angeschlossen. In ihrem [Konsensuspapier zur Zuckerzufuhr](https://www.dge.de/wissenschaft/stellungnahmen-und-positionspapiere/stellungnahmen/quantitative-empfehlung-zur-zuckerzufuhr-in-deutschland/) rechnet sie das bei 2.000 kcal auf höchstens 50 g freien Zucker am Tag um.
 
 Für eine erwachsene Person mit rund 2.000 kcal am Tag heißt das:
 
@@ -60,7 +61,7 @@ Tippe ein Getränk an, um den Zucker in Teelöffeln zu sehen:
 
 ## So viel Zucker essen wir tatsächlich
 
-Laut Bundesanstalt für Landwirtschaft und Ernährung (BLE) liegt der Zuckerverbrauch in Deutschland bei rund 33 kg pro Kopf und Jahr. Das ist eine Verbrauchsstatistik, nicht genau das, was jeder Mensch isst, aber sie zeigt die Größenordnung: umgerechnet sind das etwa 90 g am Tag, also deutlich über der WHO-Obergrenze.
+Laut [Versorgungsbilanz Zucker der Bundesanstalt für Landwirtschaft und Ernährung (BLE)](https://www.ble.de/SharedDocs/Pressemitteilungen/DE/2026/260112_Zuckerbilanz.html) standen im Wirtschaftsjahr 2024/25 rechnerisch 33,2 kg Zucker pro Kopf zur Verfügung. Das ist eine Verbrauchsstatistik, nicht genau das, was jeder Mensch isst: Darin stecken auch Mengen, die nie gegessen werden, und der natürliche Zucker aus Obst fehlt. Sie zeigt aber die Größenordnung: umgerechnet sind das gut 90 g am Tag, also deutlich über der WHO-Obergrenze.
 
 Der größte Teil davon steckt nicht in der Zuckerdose zu Hause, sondern in fertigen Lebensmitteln und Getränken. Deshalb fällt er so wenig auf.
 
