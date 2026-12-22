@@ -4,6 +4,7 @@ seotitle: Adoçante Faz Mal? O Que a OMS e os Estudos Dizem
 description: Nas quantidades do dia a dia, adoçantes aprovados não são considerados perigosos, mas não são mágicos. O que a OMS disse em 2023 e o caso do aspartame.
 slug: adocante-faz-mal
 date: 2026-11-22
+updated: 2026-12-22
 keyword: adoçante faz mal
 image: /assets/art/pip_calm.webp
 faq: Adoçante faz mal à saúde? | Nas quantidades usadas no dia a dia, os adoçantes aprovados no Brasil são considerados seguros pelas agências reguladoras. Mas a OMS recomendou em 2023 não usá-los como estratégia para perder peso a longo prazo, porque os estudos não mostram benefício duradouro e alguns estudos observacionais associam o uso prolongado a mais risco de diabetes tipo 2 e doença cardiovascular.
@@ -29,7 +30,7 @@ Muitos adoçantes de mesa misturam dois ou mais desses tipos. Vale ler a lista d
 
 ## O que a OMS disse em 2023
 
-Em maio de 2023 a OMS publicou uma diretriz sobre adoçantes não açucarados. O ponto principal: ela **recomenda não usar adoçantes como forma de controlar o peso** ou de reduzir o risco de doenças crônicas.
+Em maio de 2023 a OMS publicou uma diretriz sobre adoçantes não açucarados ([OMS: diretriz sobre adoçantes (2023)](https://www.who.int/publications/i/item/9789240073616)). O ponto principal: ela **recomenda não usar adoçantes como forma de controlar o peso** ou de reduzir o risco de doenças crônicas ([OMS, maio de 2023](https://www.who.int/news/item/15-05-2023-who-advises-not-to-use-non-sugar-sweeteners-for-weight-control-in-newly-released-guideline)).
 
 Por quê? A revisão de estudos que embasou a diretriz encontrou:
 
@@ -45,11 +46,11 @@ Em julho de 2023 saíram duas avaliações no mesmo dia:
 - A **IARC**, agência de pesquisa em câncer da OMS, classificou o aspartame como "possivelmente cancerígeno para humanos" (grupo 2B). Esse grupo indica evidência limitada e inclui muitas coisas do cotidiano.
 - O **JECFA**, comitê de especialistas em aditivos da OMS e da FAO, revisou os dados e **manteve a ingestão diária aceitável de 40 mg por quilo de peso**.
 
-Na prática, segundo a própria OMS, um adulto de 70 kg precisaria tomar mais de 9 a 14 latas de refrigerante diet por dia para passar desse limite, considerando que não consuma aspartame de outras fontes. Ou seja: não é motivo de pânico, mas também não é um convite a tomar litros por dia.
+Na prática, segundo a própria OMS, um adulto de 70 kg precisaria tomar mais de 9 a 14 latas de refrigerante diet por dia para passar desse limite, considerando que não consuma aspartame de outras fontes ([OMS/IARC/JECFA: aspartame](https://www.who.int/news/item/14-07-2023-aspartame-hazard-and-risk-assessment-results-released)). Ou seja: não é motivo de pânico, mas também não é um convite a tomar litros por dia.
 
 ## Quem precisa de cuidado especial
 
-- **Fenilcetonúria (PKU):** quem tem essa condição genética não pode consumir aspartame, porque ele libera fenilalanina. Por isso, no Brasil, produtos com aspartame trazem o aviso "contém fenilalanina".
+- **Fenilcetonúria (PKU):** quem tem essa condição genética não pode consumir aspartame, porque ele libera fenilalanina. Por isso, no Brasil, produtos com aspartame trazem o aviso "contém fenilalanina" ([Anvisa: aditivos alimentares](https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/alimentos/perguntas-e-respostas-arquivos/perguntas-frequentes-aditivos.pdf/@@display-file/file)).
 - **Intestino sensível:** polióis como sorbitol, maltitol e xilitol podem causar gases, inchaço e diarreia em quantidades maiores. O eritritol costuma ser mais bem tolerado, mas também tem limite.
 - **Eritritol e coração:** um estudo publicado na *Nature Medicine* em 2023 associou níveis altos de eritritol no sangue a mais eventos cardiovasculares. É um estudo de associação e precisa de confirmação, mas é um motivo a mais para não exagerar.
 - **Gestantes e crianças:** converse com o médico ou pediatra antes de usar adoçantes com frequência.

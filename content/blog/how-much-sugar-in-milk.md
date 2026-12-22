@@ -3,6 +3,7 @@ seotitle: How Much Sugar Is in Milk? Whole, Skim, Oat and More
 description: A cup of plain milk has about 12 g of sugar, all lactose, none added. Whole, skim, lactose-free, chocolate and plant milks compared in grams and cubes.
 slug: how-much-sugar-in-milk
 date: 2026-11-22
+updated: 2026-12-22
 keyword: how much sugar in milk
 image: /assets/art/pip_happy.webp
 faq: How much sugar is in a glass of milk? | About 12 grams per 8 oz cup, whether it is whole, 2% or skim. That is roughly 3 sugar cubes. All of it is lactose, the sugar that is naturally in milk, so plain milk shows 0 g of added sugar on a US label.
@@ -18,7 +19,7 @@ Here is the short answer: a cup of plain milk has about 12 g of sugar, and none 
 
 ## How much sugar is in milk, per cup
 
-According to USDA FoodData Central, an 8 oz (244 g) cup of plain cow's milk has about 12 grams of sugar, and that barely changes with the fat level:
+According to USDA FoodData Central, an 8 oz (244 g) cup of plain cow's milk has about 12 grams of sugar, and that barely changes with the fat level ([USDA: whole milk](https://fdc.nal.usda.gov/food-details/171265/nutrients)):
 
 | Milk (1 cup) | Sugar | Added | Cubes |
 |---|---|---|---|
@@ -32,7 +33,7 @@ According to USDA FoodData Central, an 8 oz (244 g) cup of plain cow's milk has 
 | Almond, unsweetened | 0 g | 0 g | 0 |
 | Soy, unsweetened | ~1 g | 0 g | 0 |
 
-Cup = 8 oz. "Added" is added sugar. Plant milk values are typical US label numbers and change from brand to brand, so check the carton you actually buy. One sugar cube is about 4 grams.
+Cup = 8 oz. "Added" is added sugar. Plant milk values are typical US label numbers and change from brand to brand, so check the carton you actually buy. Here one cube means 4 g of sugar, about one teaspoon.
 
 <div class="tool" data-tool="drink-cubes" data-set="milk"></div>
 
@@ -46,9 +47,9 @@ In lactose-free milk, an enzyme called lactase is added to split lactose into gl
 
 No. Health guidelines draw a clear line here:
 
-- **The FDA** requires US labels to show "Includes Xg Added Sugars" under total sugars. For plain milk that line reads 0 g, because lactose is naturally present.
-- **The World Health Organization** recommends keeping *free sugars* under 10% of daily energy, and ideally under 5%. Free sugars include sugar added to foods plus the sugar in honey, syrups and fruit juice. The WHO definition specifically leaves out sugars naturally present in milk.
-- **The American Heart Association** suggests no more than about 25 g of added sugar a day for most women and 36 g for most men. Lactose in plain milk does not count toward this.
+- **The FDA** requires US labels to show "Includes Xg Added Sugars" under total sugars ([FDA: added sugars](https://www.fda.gov/food/nutrition-facts-label/added-sugars-nutrition-facts-label)). For plain milk that line reads 0 g, because lactose is naturally present.
+- **The World Health Organization** recommends keeping *free sugars* under 10% of daily energy, and ideally under 5%. Free sugars include sugar added to foods plus the sugar in honey, syrups and fruit juice. The WHO definition specifically leaves out sugars naturally present in milk ([WHO](https://www.who.int/news/item/04-03-2015-who-calls-on-countries-to-reduce-sugars-intake-among-adults-and-children)).
+- **The American Heart Association** suggests no more than about 25 g of added sugar a day for most women and 36 g for most men ([AHA](https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/sugar/added-sugars)). Lactose in plain milk does not count toward this.
 
 So if you drink plain milk, you are not "using up" your added sugar budget. If you want the bigger picture, see [added sugar vs. natural sugar](/blog/added-sugar-vs-natural-sugar/) and [how much sugar per day](/blog/how-much-sugar-per-day/).
 

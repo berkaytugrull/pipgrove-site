@@ -4,6 +4,7 @@ seotitle: Muzda Şeker Var mı? Orta Boy Muzda ~14 g Şeker
 description: Evet: orta boy bir muzda yaklaşık 14 g doğal şeker var, 3-4 küp. Küçük, orta ve büyük muz, yeşil ve olgun muz farkı, muz cipsi ve muzlu süt.
 slug: muzda-seker-var-mi
 date: 2026-12-01
+updated: 2026-12-22
 keyword: muzda şeker var mı
 image: /assets/art/pip_happy.webp
 faq: Muzda şeker var mı? | Evet. Muzun 100 gramında yaklaşık 12 g doğal şeker bulunur. Orta boy bir muz (kabuksuz yaklaşık 120 g) yaklaşık 14 g şeker eder, bu da 3-4 küp şekere denk gelir. Bu şeker meyvenin kendi lifi ve suyuyla birlikte gelir.
@@ -32,7 +33,7 @@ Yerli muzlar (Anamur, Alanya muzu) genellikle ithal muzlardan daha küçüktür 
 
 ## Küp şekerle gör
 
-Aşağıdan birini seç ve şekeri küp olarak gör. Bir küp yaklaşık 4 gram.
+Aşağıdan birini seç ve şekeri küp olarak gör. Burada 1 küp = 4 g şeker, yaklaşık 1 çay kaşığı.
 
 <div class="tool" data-tool="drink-cubes" data-set="muz" data-lang="tr"></div>
 

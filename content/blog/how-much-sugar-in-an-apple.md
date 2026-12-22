@@ -3,6 +3,7 @@ seotitle: How Much Sugar in an Apple? About 19 g in a Medium One
 description: A medium apple has about 19 g of sugar, all natural, with fiber. Sugar by apple size and variety, and how it compares with apple juice and applesauce.
 slug: how-much-sugar-in-an-apple
 date: 2026-11-29
+updated: 2026-12-22
 keyword: how much sugar in an apple
 image: /assets/art/pip_happy.webp
 faq: How much sugar is in a medium apple? | A medium apple of about 180 grams has roughly 19 grams of sugar, based on USDA FoodData Central values for raw apples with skin. It also has about 4 grams of fiber.
@@ -17,7 +18,7 @@ The short answer: **a medium apple has about 19 grams of sugar.** But that sugar
 
 ## How much sugar is in an apple? The numbers by size
 
-USDA FoodData Central lists raw apples with skin at roughly 10 grams of sugar per 100 grams. Using that, here is what typical sizes look like. Your apple will vary with size, variety and ripeness.
+USDA FoodData Central lists raw apples with skin at roughly 10 grams of sugar per 100 grams ([USDA: raw apple](https://fdc.nal.usda.gov/food-details/171688/nutrients)). Using that, here is what typical sizes look like. Your apple will vary with size, variety and ripeness.
 
 | Apple | Weight (about) | Sugar (about) | Cubes (4 g each) |
 |---|---|---|---|
@@ -42,8 +43,8 @@ In practice, **size matters more than variety.** A large sweet apple can easily 
 
 Not in the way health guidelines count it. This is the key idea:
 
-- **Added sugar** is sugar put into food during cooking or processing. The American Heart Association suggests keeping it under about 25 g a day for most women and 36 g for most men.
-- **Free sugar**, the WHO term, includes added sugar plus honey, syrups and fruit juice. WHO suggests keeping it under 10% of daily calories, ideally closer to 5%.
+- **Added sugar** is sugar put into food during cooking or processing. The American Heart Association suggests keeping it under about 25 g a day for most women and 36 g for most men ([AHA](https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/sugar/added-sugars)).
+- **Free sugar**, the WHO term, includes added sugar plus honey, syrups and fruit juice. WHO suggests keeping it under 10% of daily calories, ideally closer to 5% ([WHO](https://www.who.int/news/item/04-03-2015-who-calls-on-countries-to-reduce-sugars-intake-among-adults-and-children)).
 - **Sugar inside whole fruit** is not in either group. Both organizations encourage eating whole fruit.
 
 Your body still digests the sugar in an apple, so it is not "free" in the sense of having no effect. But the fiber slows how quickly it is absorbed, and it takes time to chew an apple, which makes it hard to overdo. We explain the difference in more depth in [added sugar vs. natural sugar](/blog/added-sugar-vs-natural-sugar/).
@@ -88,7 +89,7 @@ If you have diabetes, prediabetes or have been told to watch your carbohydrates,
 - A medium apple has about 19 g of sugar and 4 g of fiber.
 - Size matters more than variety; tart apples have only slightly less sugar.
 - Sugar in a whole apple is not added or free sugar under AHA or WHO guidance.
-- An 8 oz glass of apple juice has about 24 g of sugar and almost no fiber.
+- An 8 oz glass of apple juice has about 24 g of sugar and almost no fiber ([USDA: apple juice](https://fdc.nal.usda.gov/food-details/173933/nutrients)).
 - Pairing an apple with protein makes it a more filling swap for sweets.
 
 If you are trying to cut back on sweets and want help in the moment, [Pipgrove](/) gives you an SOS button for when a craving hits and a garden that grows with every sugar-free day.

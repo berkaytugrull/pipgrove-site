@@ -3,6 +3,7 @@ seotitle: Sugar in Coke: Can, 20 oz & 2-Liter in Sugar Cubes
 description: A 12 oz can of Coke has 39 g of sugar (about 10 cubes), a 20 oz bottle 65 g and a 2-liter bottle about 216 g, or 54 sugar cubes.
 slug: how-much-sugar-in-coke
 date: 2026-11-11
+updated: 2026-12-22
 keyword: how much sugar in coke
 image: /assets/art/pip_encourage.webp
 faq: How many sugar cubes are in a can of Coke? | A 12 oz can of Coca-Cola has 39 g of sugar. At about 4 g per cube, that is roughly 10 sugar cubes.
@@ -15,7 +16,7 @@ A 12 oz (355 ml) can of Coca-Cola has **39 grams of sugar**. That is about **10 
 
 ## See it in sugar cubes
 
-Pick a drink. Each cube is about 4 g of sugar. Red cubes go past a 25 g daily limit.
+Pick a drink. Each cube here is 4 g of sugar, about one teaspoon. Red cubes go past a 25 g daily limit.
 
 <div class="tool" data-tool="drink-cubes"></div>
 

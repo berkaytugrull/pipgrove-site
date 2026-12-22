@@ -4,6 +4,7 @@ seotitle: Café Sem Açúcar: Como Se Acostumar em 4 Semanas
 description: Dá para se acostumar com café sem açúcar. Como reduzir aos poucos, quanto açúcar vai no cafezinho do dia e truques de preparo que deixam o café menos amargo.
 slug: cafe-sem-acucar
 date: 2026-12-01
+updated: 2026-12-22
 keyword: café sem açúcar
 image: /assets/art/pip_proud.webp
 faq: Café sem açúcar faz bem? | Café puro, sem açúcar, tem pouquíssimas calorias e nenhum açúcar livre. Para quem toma vários cafezinhos adoçados por dia, tirar o açúcar costuma ser uma das trocas mais simples para chegar perto do limite da OMS. Os efeitos do café em si dependem da quantidade e da pessoa, principalmente por causa da cafeína.
@@ -34,7 +35,7 @@ Ou seja: quem toma quatro cafezinhos bem adoçados já passa do ideal da OMS **s
 
 ## Veja em cubos de açúcar
 
-Escolha um hábito. Cada cubo tem cerca de 4 g. Os vermelhos passam do ideal de 25 g por dia.
+Escolha um hábito. Aqui, cada cubo = 4 g de açúcar, cerca de uma colher de chá. Os vermelhos passam do ideal de 25 g por dia.
 
 <div class="tool" data-tool="drink-cubes" data-set="cafe" data-lang="pt"></div>
 

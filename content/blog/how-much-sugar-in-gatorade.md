@@ -3,6 +3,7 @@ seotitle: How Much Sugar in Gatorade? 34 g in a 20 oz Bottle
 description: A 20 oz bottle of Gatorade Thirst Quencher has about 34 g of sugar. Every bottle size, Gatorade Zero, and when a sports drink actually makes sense.
 slug: how-much-sugar-in-gatorade
 date: 2026-11-27
+updated: 2026-12-22
 keyword: how much sugar in gatorade
 image: /assets/art/pip_encourage.webp
 faq: How much sugar is in a 20 oz Gatorade? | A 20 fl oz bottle of Gatorade Thirst Quencher has about 34 grams of sugar, roughly 8 to 9 sugar cubes, according to the US label. A 12 oz serving has about 21 grams.
@@ -17,7 +18,7 @@ The short answer: **a 20 oz bottle of Gatorade Thirst Quencher has about 34 gram
 
 ## How much sugar is in Gatorade? The numbers by size
 
-The US label for the classic Gatorade Thirst Quencher lists 34 g of sugar in a 20 fl oz bottle. Other sizes scale from that.
+The US label for the classic Gatorade Thirst Quencher lists 34 g of sugar in a 20 fl oz bottle ([USDA: Gatorade 20 oz](https://fdc.nal.usda.gov/food-details/2653821/nutrients)). Other sizes scale from that.
 
 | Size | Sugar | Cubes (about 4 g each) |
 |---|---|---|
@@ -35,13 +36,13 @@ Tap a drink below to see it as sugar cubes:
 
 ## What kind of sugar is in Gatorade?
 
-The classic formula is sweetened mainly with **sucrose** (table sugar) and **dextrose** (a form of glucose). That is on purpose. During long exercise, muscles use glucose as fuel, and a drink with a moderate amount of sugar plus salt is absorbed quickly. Gatorade was built for that situation.
+The classic formula is sweetened mainly with **sucrose** (table sugar) and **dextrose** (a form of glucose) ([USDA: Gatorade ingredients](https://fdc.nal.usda.gov/food-details/2530347/nutrients)). That is on purpose. During long exercise, muscles use glucose as fuel, and a drink with a moderate amount of sugar plus salt is absorbed quickly. Gatorade was built for that situation.
 
 Gatorade's sugar concentration is lower than soda. Per ounce, it has a little over half the sugar of Coca-Cola. That is why the 20 oz bottle lands near a 12 oz can of Coke rather than far above it. If you want to compare with soda directly, our post on [how much sugar is in Coke](/blog/how-much-sugar-in-coke/) has the cans and bottles side by side.
 
 ## Gatorade and your daily sugar limit
 
-The sugar in Gatorade is **added sugar**, the kind that daily limits are about. The American Heart Association suggests at most about 25 g a day for most women and 36 g for most men. The World Health Organization suggests keeping free sugars under 10% of daily calories, and ideally closer to 5%.
+The sugar in Gatorade is **added sugar**, the kind that daily limits are about. The American Heart Association suggests at most about 25 g a day for most women and 36 g for most men ([AHA](https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/sugar/added-sugars)). The World Health Organization suggests keeping free sugars under 10% of daily calories, and ideally closer to 5% ([WHO](https://www.who.int/news/item/04-03-2015-who-calls-on-countries-to-reduce-sugars-intake-among-adults-and-children)).
 
 So:
 

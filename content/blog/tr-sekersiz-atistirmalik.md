@@ -4,6 +4,7 @@ seotitle: Şekersiz Atıştırmalık: 20 Pratik ve Doyurucu Fikir
 description: Eklenmiş şeker olmadan atıştırmalık fikirleri: tuzlu ve tatlı seçenekler, ofis çekmecesi ve çanta için hazırlık, paketli üründe etikete nasıl bakılır.
 slug: sekersiz-atistirmalik
 date: 2026-11-21
+updated: 2026-12-22
 keyword: şekersiz atıştırmalık
 image: /assets/art/pip_cheer.webp
 faq: Şekersiz atıştırmalık olarak ne yenir? | Meyve, sade yoğurt, leblebi, çiğ kuruyemiş, haşlanmış yumurta, peynir ve tam tahıllı kraker, havuç ve salatalık, humus ve fıstık ezmesi gibi eklenmiş şeker içermeyen seçenekler iyi birer atıştırmalıktır.
@@ -43,7 +44,7 @@ Sadece karbonhidrattan oluşan bir atıştırmalık (örneğin tek başına piri
 
 ## Tuzlu sevenler için 10 şekersiz atıştırmalık
 
-11. **Leblebi.** Ucuz, taşıması kolay, protein ve lif içeriyor. Sade ya da tuzsuz olanı tercih edebilirsin.
+11. **Leblebi.** Ucuz, taşıması kolay, protein ve lif içeriyor ([TürKomp: Çorum leblebisi](https://turkomp.tarimorman.gov.tr/food-corum-leblebisi-499)). Sade ya da tuzsuz olanı tercih edebilirsin.
 12. **Haşlanmış yumurta.** Haftada bir kez birkaç tane haşlayıp buzdolabında tut.
 13. **Peynir ve salatalık ya da domates.**
 14. **Havuç, salatalık, biber çubukları ve humus.**
@@ -77,7 +78,7 @@ Gün içinde ne kadar eklenmiş şeker aldığını merak ediyorsan hızlıca he
 
 <div class="tool" data-tool="sugar-calc" data-lang="tr"></div>
 
-Dünya Sağlık Örgütü, eklenmiş ve serbest şekerin günlük enerjinin %10'unun altında, mümkünse %5'in altında kalmasını öneriyor. Ayrıntılar [günlük şeker ihtiyacı](/tr/blog/gunluk-seker-ihtiyaci/) yazısında.
+Dünya Sağlık Örgütü, eklenmiş ve serbest şekerin günlük enerjinin %10'unun altında, mümkünse %5'in altında kalmasını öneriyor ([DSÖ](https://www.who.int/news/item/04-03-2015-who-calls-on-countries-to-reduce-sugars-intake-among-adults-and-children)). Ayrıntılar [günlük şeker ihtiyacı](/tr/blog/gunluk-seker-ihtiyaci/) yazısında.
 
 ## Atıştırmalık mı, öğün mü?
 

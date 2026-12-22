@@ -4,6 +4,7 @@ seotitle: Mel é Melhor que Açúcar? A Comparação Honesta
 description: Mel é um pouco diferente do açúcar, não muito melhor: para o corpo, os dois são açúcar. Calorias e doçura por colher e o que a OMS diz.
 slug: mel-e-melhor-que-acucar
 date: 2026-11-24
+updated: 2026-12-22
 keyword: mel é melhor que açúcar
 image: /assets/art/pip_calm.webp
 faq: Mel é melhor que açúcar? | Só um pouco diferente, não muito melhor. O mel tem pequenas quantidades de antioxidantes e minerais que o açúcar refinado não tem, mas nas colheres que a gente usa isso é muito pouco. A Organização Mundial da Saúde conta o mel como açúcar livre, no mesmo limite diário do açúcar comum.
@@ -27,7 +28,7 @@ Valores aproximados, com base em tabelas de composição de alimentos. Os númer
 | Açúcar | cerca de 17 g | cerca de 12,5 g |
 | Água | cerca de 17% | quase 0% |
 
-O mel é denso, então uma colher de mel pesa mais que uma colher de açúcar. Por isso, **colher por colher, o mel tem mais açúcar e mais calorias**. Grama por grama ele tem um pouco menos, porque parte dele é água.
+O mel é denso, então uma colher de mel pesa mais que uma colher de açúcar ([USDA: mel](https://fdc.nal.usda.gov/food-details/169640/nutrients)). Por isso, **colher por colher, o mel tem mais açúcar e mais calorias**. Grama por grama ele tem um pouco menos, porque parte dele é água ([USDA: açúcar refinado](https://fdc.nal.usda.gov/food-details/169655/nutrients)).
 
 E a doçura? O mel é formado principalmente por frutose e glicose, e a frutose é mais doce que o açúcar comum. Muitas pessoas conseguem usar um pouco menos de mel para o mesmo sabor. Essa é a principal vantagem prática, e ela só funciona se você realmente usar menos.
 
@@ -39,9 +40,9 @@ O problema é a quantidade. Uma ou duas colheres de chá de mel no chá trazem u
 
 ## Como a OMS trata o mel
 
-A Organização Mundial da Saúde recomenda que os açúcares livres fiquem abaixo de 10% das calorias do dia, e idealmente abaixo de 5%, o que dá por volta de 25 g para um adulto. E o mel entra nessa conta: a OMS define açúcares livres como os açúcares adicionados aos alimentos e bebidas **mais o açúcar presente no mel, em xaropes e em sucos de fruta**.
+A Organização Mundial da Saúde recomenda que os açúcares livres fiquem abaixo de 10% das calorias do dia, e idealmente abaixo de 5%, o que dá por volta de 25 g para um adulto. E o mel entra nessa conta: a OMS define açúcares livres como os açúcares adicionados aos alimentos e bebidas **mais o açúcar presente no mel, em xaropes e em sucos de fruta** ([OMS](https://www.who.int/news/item/04-03-2015-who-calls-on-countries-to-reduce-sugars-intake-among-adults-and-children)).
 
-No Brasil, a nova rotulagem nutricional também mostra a linha de **açúcares adicionados** na tabela, e o mel usado como ingrediente conta ali. Então um biscoito "adoçado com mel" ou uma granola "com mel" não está livre de açúcar adicionado. Veja quanto cabe no seu dia em [quantas gramas de açúcar por dia](/pt/blog/quantas-gramas-de-acucar-por-dia/).
+No Brasil, a nova rotulagem nutricional também mostra a linha de **açúcares adicionados** na tabela, e o mel usado como ingrediente conta ali ([Anvisa](https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2020/aprovada-norma-sobre-rotulagem-nutricional)). Então um biscoito "adoçado com mel" ou uma granola "com mel" não está livre de açúcar adicionado. Veja quanto cabe no seu dia em [quantas gramas de açúcar por dia](/pt/blog/quantas-gramas-de-acucar-por-dia/).
 
 ## E o índice glicêmico?
 

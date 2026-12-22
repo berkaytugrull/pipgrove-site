@@ -3,6 +3,7 @@ seotitle: How Much Sugar in Wine? About 1 g per Glass if Dry
 description: A 5 oz glass of dry red or white wine has about 1 g of sugar; moscato and port can have 10 g or more. How to read brut and extra dry labels.
 slug: how-much-sugar-in-wine
 date: 2026-11-25
+updated: 2026-12-22
 keyword: how much sugar in wine
 image: /assets/art/pip_calm.webp
 faq: How much sugar is in a glass of wine? | A 5 oz (148 ml) glass of dry red or dry white wine usually has about 1 gram of sugar, often less. Off-dry wines can have around 3 to 6 grams per glass, and sweet styles such as moscato often have 10 grams or more.
@@ -32,7 +33,7 @@ Here are typical values per glass. A standard US glass is 5 oz (148 ml); dessert
 | Port, 3 oz pour | ~7 to 10 g | ~2 |
 | For comparison: Coca-Cola, 12 oz can | 39 g | ~10 |
 
-One sugar cube is about 4 grams. The dry wine values come from USDA FoodData Central, which lists red table wine at about 0.6 g of sugar per 100 g and white table wine at about 1 g. Sweet wines vary a lot from bottle to bottle, so treat those rows as rough ranges.
+Here one cube means 4 g of sugar, about one teaspoon. The dry wine values come from USDA FoodData Central, which lists red table wine at about 0.6 g of sugar per 100 g and white table wine at about 1 g ([USDA: red table wine](https://fdc.nal.usda.gov/food-details/173190/nutrients)) ([USDA: white table wine](https://fdc.nal.usda.gov/food-details/174837/nutrients)). Sweet wines vary a lot from bottle to bottle, so treat those rows as rough ranges.
 
 Compare your options here:
 
@@ -44,7 +45,7 @@ US wine bottles rarely list sugar. But there are a few clues.
 
 ### Sparkling wine words
 
-Sparkling wine is the one place where the label tells you a lot, because the sweetness terms are defined in EU wine rules and widely used on bottles sold in the US. Per liter:
+Sparkling wine is the one place where the label tells you a lot, because the sweetness terms are defined in EU wine rules and widely used on bottles sold in the US ([EU Regulation 2019/33](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019R0033)). Per liter:
 
 - **Brut nature:** under 3 g
 - **Extra brut:** 0 to 6 g
@@ -63,7 +64,7 @@ The confusing part is that "extra dry" and "dry" are sweeter than "brut." A lot 
 - **Alcohol percentage.** It is a rough hint, not a rule. A wine at 13 to 15% alcohol has usually had most of its sugar fermented away; a moscato at 5 to 7% alcohol usually has a lot left.
 - **The winery's tech sheet.** Many wineries publish a "technical sheet" online with residual sugar in grams per liter. Divide by about 7 to get grams per 5 oz glass.
 
-If you buy wine in the EU, bottles made from December 2023 onward must give a nutrition declaration, though it can sit behind a QR code on the label.
+If you buy wine in the EU, bottles made from December 2023 onward must give a nutrition declaration, though it can sit behind a QR code on the label ([EU Regulation 2021/2117](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32021R2117)).
 
 ## Sugar is not the main story in wine
 

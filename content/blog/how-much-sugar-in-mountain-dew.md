@@ -3,6 +3,7 @@ seotitle: How Much Sugar in Mountain Dew? 46 g in a 12 oz Can
 description: Mountain Dew has 46 g of sugar in a 12 oz can and 77 g in a 20 oz bottle. See every size in sugar cubes, how it compares with Coke and ways to cut back.
 slug: how-much-sugar-in-mountain-dew
 date: 2026-12-09
+updated: 2026-12-22
 keyword: how much sugar in mountain dew
 image: /assets/art/pip_proud.webp
 faq: How much sugar is in a can of Mountain Dew? | A 12 fl oz can of Mountain Dew has 46 grams of sugar in the US, according to the label. That is about 11 to 12 sugar cubes, and more than the 36 grams a day the American Heart Association suggests for most men.
@@ -17,7 +18,7 @@ The short answer: **a 12 oz can of Mountain Dew has 46 grams of sugar.** That is
 
 ## How much sugar is in Mountain Dew? The numbers by size
 
-The US label lists 46 g of sugar in a 12 fl oz (355 ml) can and 77 g in a 20 fl oz (591 ml) bottle. The other sizes below are scaled from the can, so treat them as close estimates and check your own bottle.
+The US label lists 46 g of sugar in a 12 fl oz (355 ml) can and 77 g in a 20 fl oz (591 ml) bottle ([USDA: Mtn Dew 12 oz](https://fdc.nal.usda.gov/food-details/1591308/nutrients)). The other sizes below are scaled from the can, so treat them as close estimates and check your own bottle.
 
 | Size | Sugar | Cubes (about 4 g each) |
 |---|---|---|
@@ -44,19 +45,19 @@ Mountain Dew is one of the sweetest mainstream sodas. Per 12 oz can, using typic
 
 That 7 to 8 gram gap does not sound like much, but it adds up. Someone who drinks one 20 oz Dew a day instead of a 20 oz Coke takes in about 12 extra grams of sugar daily, which is more than 4 kilograms over a year.
 
-Mountain Dew also has more caffeine than cola: about 54 mg per 12 oz can and about 91 mg per 20 oz bottle, compared with about 34 mg in a 12 oz Coke. That still sits well under the 400 mg a day the US FDA says is generally fine for healthy adults, but it matters if you are sensitive to caffeine, pregnant, or drinking it late in the day.
+Mountain Dew also has more caffeine than cola: about 54 mg per 12 oz can and about 91 mg per 20 oz bottle, compared with about 34 mg in a 12 oz Coke. That still sits well under the 400 mg a day the US FDA says is generally fine for healthy adults, but it matters if you are sensitive to caffeine, pregnant, or drinking it late in the day ([FDA: caffeine](https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much)).
 
 For the cola and lemon-lime numbers in full, see [how much sugar is in Coke](/blog/how-much-sugar-in-coke/), [how much sugar is in Dr Pepper](/blog/how-much-sugar-in-dr-pepper/) and [how much sugar is in Sprite](/blog/how-much-sugar-in-sprite/).
 
 ## What kind of sugar is in Mountain Dew?
 
-In the US, Mountain Dew is sweetened mainly with **high fructose corn syrup**, with a little concentrated orange juice in the recipe. That juice does not make it a fruit drink; it is there for flavor, and nearly all of the sugar counts as **added sugar**.
+In the US, Mountain Dew is sweetened mainly with **high fructose corn syrup**, with a little concentrated orange juice in the recipe ([USDA: Mountain Dew ingredients](https://fdc.nal.usda.gov/food-details/1627784/nutrients)). That juice does not make it a fruit drink; it is there for flavor, and nearly all of the sugar counts as **added sugar**.
 
 High fructose corn syrup and table sugar are both roughly half glucose and half fructose. For daily limits, the type matters much less than the amount. Flavors like Code Red, Baja Blast or Voltage have their own recipes, and many are in a similar range, so read the label on the one you actually buy.
 
 ## Mountain Dew and your daily sugar limit
 
-The American Heart Association suggests at most about 25 g of added sugar a day for most women and 36 g for most men. The World Health Organization suggests keeping free sugars under 10% of daily calories, and ideally closer to 5%.
+The American Heart Association suggests at most about 25 g of added sugar a day for most women and 36 g for most men ([AHA](https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/sugar/added-sugars)). The World Health Organization suggests keeping free sugars under 10% of daily calories, and ideally closer to 5%.
 
 So:
 

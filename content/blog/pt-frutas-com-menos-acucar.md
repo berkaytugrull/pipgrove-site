@@ -4,6 +4,7 @@ seotitle: Frutas com Menos Açúcar: Lista com Gramas por Porção
 description: Abacate, limão, morango, amora e framboesa estão entre as frutas com menos açúcar. Tabela em gramas por 100 g e por porção, e fruta vs suco.
 slug: frutas-com-menos-acucar
 date: 2026-11-29
+updated: 2026-12-22
 keyword: frutas com menos açúcar
 image: /assets/art/pip_calm.webp
 faq: Quais frutas têm menos açúcar? | Entre as frutas comuns no Brasil, abacate, limão, morango, amora e framboesa estão entre as que têm menos açúcar, com menos de 5 g por 100 g. Melancia, mamão, melão e pêssego também ficam abaixo de 9 g por 100 g.
@@ -42,7 +43,7 @@ Valores aproximados por 100 g de fruta crua, calculados a partir do USDA FoodDat
 | Manga | 14 g |
 | Uva | 15 a 16 g |
 
-Note que a melancia parece muito doce, mas tem relativamente pouco açúcar, porque é quase toda água. Já a uva e a manga, que comemos com facilidade em grande quantidade, ficam no topo.
+Note que a melancia parece muito doce, mas tem relativamente pouco açúcar, porque é quase toda água ([USDA: melancia](https://fdc.nal.usda.gov/food-details/167765/nutrients)). Já a uva e a manga, que comemos com facilidade em grande quantidade, ficam no topo.
 
 ## Por porção, a conta muda
 
@@ -50,7 +51,7 @@ Ninguém come 100 g exatos. Veja quanto açúcar tem uma porção comum de cada 
 
 <div class="tool" data-tool="drink-cubes" data-set="frutas" data-lang="pt"></div>
 
-Uma xícara de morangos tem cerca de 7 g de açúcar, enquanto uma xícara de uvas ou de manga em cubos chega perto de 23 g. As duas são boas escolhas; só é útil saber que **porção e tipo de fruta** fazem diferença se você está acompanhando o açúcar mais de perto.
+Uma xícara de morangos tem cerca de 7 g de açúcar, enquanto uma xícara de uvas ou de manga em cubos chega perto de 23 g ([USDA: morango](https://fdc.nal.usda.gov/food-details/167762/nutrients)) ([USDA: uva](https://fdc.nal.usda.gov/food-details/174683/nutrients)). As duas são boas escolhas; só é útil saber que **porção e tipo de fruta** fazem diferença se você está acompanhando o açúcar mais de perto.
 
 ## O açúcar da fruta é igual ao açúcar comum?
 
@@ -58,7 +59,7 @@ Quimicamente, a fruta tem os mesmos tipos de açúcar: frutose, glicose e sacaro
 
 - **Fibra e água.** A fruta inteira vem com fibra e muita água, o que deixa a digestão mais lenta e ajuda a dar saciedade.
 - **Tempo de mastigação.** É difícil comer quatro laranjas de uma vez. Beber o suco de quatro laranjas é fácil.
-- **Como as diretrizes contam.** A Organização Mundial da Saúde recomenda limitar os **açúcares livres** a menos de 10% das calorias do dia, de preferência perto de 5% (cerca de 25 g para um adulto médio). Açúcares livres são o açúcar adicionado, o mel, os xaropes e os sucos de fruta. **O açúcar da fruta inteira não entra nessa conta.**
+- **Como as diretrizes contam.** A Organização Mundial da Saúde recomenda limitar os **açúcares livres** a menos de 10% das calorias do dia, de preferência perto de 5% (cerca de 25 g para um adulto médio) ([OMS](https://www.who.int/news/item/04-03-2015-who-calls-on-countries-to-reduce-sugars-intake-among-adults-and-children)). Açúcares livres são o açúcar adicionado, o mel, os xaropes e os sucos de fruta. **O açúcar da fruta inteira não entra nessa conta.**
 
 Por isso, a recomendação geral é comer fruta e reduzir os açúcares livres. O Guia Alimentar para a População Brasileira também coloca as frutas entre os alimentos que devem ser a base da alimentação. Se quiser ver a sua meta diária, use a calculadora em [quantas gramas de açúcar por dia](/pt/blog/quantas-gramas-de-acucar-por-dia/).
 
@@ -66,7 +67,7 @@ Por isso, a recomendação geral é comer fruta e reduzir os açúcares livres. 
 
 Algumas formas de consumir fruta concentram bem mais açúcar:
 
-- **Suco, mesmo integral.** Um copo de 200 ml de suco de laranja integral tem cerca de 17 g de açúcar e quase nada de fibra. Para a OMS, esse açúcar é livre. Veja os detalhes em [suco de caixinha faz mal?](/pt/blog/suco-de-caixinha-faz-mal/).
+- **Suco, mesmo integral.** Um copo de 200 ml de suco de laranja integral tem cerca de 17 g de açúcar e quase nada de fibra ([USDA: suco de laranja](https://fdc.nal.usda.gov/food-details/169098/nutrients)). Para a OMS, esse açúcar é livre. Veja os detalhes em [suco de caixinha faz mal?](/pt/blog/suco-de-caixinha-faz-mal/).
 - **Frutas secas.** Sem a água, o açúcar fica concentrado. Tâmara, uva-passa e damasco seco têm várias vezes mais açúcar por 100 g do que a fruta fresca.
 - **Fruta em calda e doces de fruta.** Pêssego em calda, goiabada e doce de banana levam açúcar adicionado, e esse conta como açúcar livre.
 - **Açaí na tigela.** A polpa pura sem açúcar é pouco doce, mas o açaí de tigela costuma vir com xarope, leite condensado ou granola adoçada.

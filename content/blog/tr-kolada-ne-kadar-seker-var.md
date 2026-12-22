@@ -2,7 +2,7 @@ lang: tr
 title: Kolada ne kadar şeker var? Kutu, şişe ve litre için küp şeker hesabı
 seotitle: Kolada Kaç Küp Şeker Var? 1 Bardak, Kutu ve 1 Litre Tablosu
 description: 330 ml kutu kolada yaklaşık 35 g şeker (9 küp), 1 su bardağında 21 g (5 küp), 1 litrede 106 g (27 küp) var. Bardak bardak tablo ve küp çevirisi.
-updated: 2026-12-08
+updated: 2026-12-22
 slug: kolada-ne-kadar-seker-var
 date: 2026-11-18
 keyword: kolada ne kadar şeker var
@@ -62,7 +62,7 @@ Kendi şişeni hesaplamak için: etiketteki 100 ml'deki şekeri, içtiğin mikta
 
 ## Küplerle gör
 
-Bir içecek seç. Her küp yaklaşık 4 g şeker. Kırmızı küpler 25 g'ı aşan kısım.
+Bir içecek seç. Her küp 4 g şeker, yaklaşık 1 çay kaşığı. Kırmızı küpler 25 g'ı aşan kısım.
 
 <div class="tool" data-tool="drink-cubes" data-lang="tr"></div>
 

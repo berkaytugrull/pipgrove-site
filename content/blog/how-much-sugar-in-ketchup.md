@@ -3,6 +3,7 @@ seotitle: How Much Sugar in Ketchup? About 4 g per Tablespoon
 description: Regular ketchup has about 4 g of sugar per tablespoon, roughly one sugar cube, mostly added. Per packet and bottle, vs BBQ sauce, and lower-sugar picks.
 slug: how-much-sugar-in-ketchup
 date: 2026-11-24
+updated: 2026-12-22
 keyword: how much sugar in ketchup
 image: /assets/art/pip_encourage.webp
 faq: How much sugar is in ketchup? | Regular ketchup has about 4 grams of sugar per tablespoon (17 g), which is roughly one sugar cube. Most of that is added sugar, often from sugar or corn syrup. Per 100 grams, ketchup is around 20 to 25 percent sugar.
@@ -17,7 +18,7 @@ The short answer: **regular ketchup has about 4 grams of sugar per tablespoon, r
 
 ## How much sugar is in ketchup?
 
-A US nutrition label for regular tomato ketchup usually lists a serving as 1 tablespoon (17 g), with about 4 g of total sugars and about 4 g of added sugars. That makes ketchup roughly 20 to 25 percent sugar by weight.
+A US nutrition label for regular tomato ketchup usually lists a serving as 1 tablespoon (17 g), with about 4 g of total sugars and about 4 g of added sugars ([USDA: Heinz ketchup](https://fdc.nal.usda.gov/food-details/2560353/nutrients)). That makes ketchup roughly 20 to 25 percent sugar by weight ([USDA: catsup](https://fdc.nal.usda.gov/food-details/168556/nutrients)).
 
 | Amount | Sugar | Cubes |
 |---|---|---|
@@ -27,7 +28,7 @@ A US nutrition label for regular tomato ketchup usually lists a serving as 1 tab
 | 100 g | ~22 g | ~5 |
 | Whole 20 oz bottle | ~150 g | ~37 |
 
-One sugar cube is about 4 grams. Brands differ, so your bottle may be a little higher or lower.
+Here one cube means 4 g of sugar, about one teaspoon. Brands differ, so your bottle may be a little higher or lower.
 
 <div class="tool" data-tool="drink-cubes" data-set="sauces"></div>
 
@@ -53,7 +54,7 @@ Note the serving sizes. BBQ and sweet chili labels use 2 tablespoons, ketchup us
 
 ## Does ketchup sugar matter?
 
-It depends on how much you use. The American Heart Association suggests keeping added sugar to about 25 grams a day for most women and 36 grams for most men. The World Health Organization recommends keeping free sugars under 10 percent of daily energy, and ideally under 5 percent.
+It depends on how much you use. The American Heart Association suggests keeping added sugar to about 25 grams a day for most women and 36 grams for most men ([AHA](https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/sugar/added-sugars)). The World Health Organization recommends keeping free sugars under 10 percent of daily energy, and ideally under 5 percent ([WHO](https://www.who.int/news/item/04-03-2015-who-calls-on-countries-to-reduce-sugars-intake-among-adults-and-children)).
 
 A tablespoon of ketchup is about 4 g, a small slice of that. But a meal with three tablespoons of ketchup and a couple of spoons of BBQ sauce can reach 20 g or more, close to a full day's suggested limit for some people, before any drink or dessert. If you want to see where your day lands, our guide to [how much sugar per day](/blog/how-much-sugar-per-day/) has a quick calculator.
 

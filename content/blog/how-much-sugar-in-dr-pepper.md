@@ -3,6 +3,7 @@ seotitle: How Much Sugar in Dr Pepper? 39 g in a 12 oz Can
 description: Dr Pepper has 39 g of sugar in a 12 oz can and 65 g in a 20 oz bottle. See each size in sugar cubes, how it compares with Coke and Pepsi, and easy swaps.
 slug: how-much-sugar-in-dr-pepper
 date: 2026-12-14
+updated: 2026-12-22
 keyword: how much sugar in dr pepper
 image: /assets/art/pip_calm.webp
 faq: How much sugar is in a can of Dr Pepper? | A 12 fl oz can of regular Dr Pepper has 39 grams of sugar in the US, all of it added sugar. That is about 10 sugar cubes, and more than the 36 grams a day the American Heart Association suggests for most men.
@@ -14,7 +15,7 @@ faq: Does Dr Pepper Zero Sugar have sugar? | Dr Pepper Zero Sugar and Diet Dr Pe
 
 Dr Pepper has a loyal following. People who like it tend to really like it: the cherry-vanilla-spice taste, the cold can with lunch, the 20 oz bottle on the drive home. Because it does not taste like a plain cola, it is also easy to forget it is a full-sugar soda.
 
-The short answer: **a 12 oz can of Dr Pepper has 39 grams of sugar.** That is about 10 sugar cubes, the same as a can of Coke, and more than a full day's suggested added sugar for most adults.
+The short answer: **a 12 oz can of Dr Pepper has 39 grams of sugar ([Dr Pepper nutrition facts](https://www.drpepper.com/products/dr-pepper-MCE62ZP44BHFESBCN6OM3IK3CKKQ)).** That is about 10 sugar cubes, the same as a can of Coke, and more than a full day's suggested added sugar for most adults.
 
 ## How much sugar is in Dr Pepper? The numbers by size
 
@@ -49,7 +50,7 @@ Dr Pepper is often described as "not a cola", but on sugar it lands right next t
 
 So switching from Coke to Dr Pepper, or the other way round, does not change much. The bigger difference is the size you buy. A 20 oz bottle of any of these holds 60 g or more.
 
-On caffeine, Dr Pepper sits between Coke and Mountain Dew: about 41 mg per 12 oz can, compared with about 34 mg in Coke and about 54 mg in Mountain Dew. That is well below the 400 mg a day the US FDA says is generally fine for healthy adults, but it matters if you are sensitive to caffeine, pregnant, or drinking it in the evening.
+On caffeine, Dr Pepper sits between Coke and Mountain Dew: about 41 mg per 12 oz can, compared with about 34 mg in Coke and about 54 mg in Mountain Dew. That is well below the 400 mg a day the US FDA says is generally fine for healthy adults, but it matters if you are sensitive to caffeine, pregnant, or drinking it in the evening ([FDA: caffeine](https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much)).
 
 For the full numbers on the others, see [how much sugar is in Coke](/blog/how-much-sugar-in-coke/) and [how much sugar is in Mountain Dew](/blog/how-much-sugar-in-mountain-dew/).
 
@@ -57,13 +58,13 @@ For the full numbers on the others, see [how much sugar is in Coke](/blog/how-mu
 
 Regular Dr Pepper in the US is sweetened with **high fructose corn syrup**. **Dr Pepper Made with Real Sugar** uses cane sugar instead.
 
-People sometimes pick the cane sugar version thinking it is the lighter option. It is not: a 12 oz can still has about 39 g of sugar and about 150 calories, the same as the regular can. High fructose corn syrup and table sugar are both roughly half glucose and half fructose, so for daily limits the amount matters far more than the type.
+People sometimes pick the cane sugar version thinking it is the lighter option. It is not: a 12 oz can still has about 39 g of sugar and about 150 calories, the same as the regular can ([Dr Pepper Made with Real Sugar](https://www.drpepper.com/products/dr-pepper-made-with-real-sugar-MCFQDYO6M3ZBFUXHSKO4F72QXXQY)). High fructose corn syrup and table sugar are both roughly half glucose and half fructose, so for daily limits the amount matters far more than the type.
 
 Flavors such as Cherry, Cream Soda or Strawberries & Cream have their own recipes. Many are in a similar range, but check the label on the one you actually drink.
 
 ## Dr Pepper and your daily sugar limit
 
-The American Heart Association suggests at most about 25 g of added sugar a day for most women and 36 g for most men. The World Health Organization suggests keeping free sugars under 10% of daily calories, and ideally closer to 5%.
+The American Heart Association suggests at most about 25 g of added sugar a day for most women and 36 g for most men ([AHA](https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/sugar/added-sugars)). The World Health Organization suggests keeping free sugars under 10% of daily calories, and ideally closer to 5%.
 
 Put next to those numbers:
 

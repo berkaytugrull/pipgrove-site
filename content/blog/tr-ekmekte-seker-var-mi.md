@@ -4,6 +4,7 @@ seotitle: Ekmekte Şeker Var mı? Etikette Nereye Bakmalı
 description: Ekmekte az şeker var: bir dilimde genellikle 1-2 gramı geçmez. Asıl karbonhidrat nişasta, sindirimde glikoza döner. Tost ekmeği, tam buğday ve simit.
 slug: ekmekte-seker-var-mi
 date: 2026-11-24
+updated: 2026-12-22
 keyword: ekmekte şeker var mı
 image: /assets/art/pip_happy.webp
 faq: Ekmekte şeker var mı? | Biraz. Fırın ekmeğinde 100 gramda genellikle birkaç gram şeker olur, bir dilimde 1 gramdan az ile 1-2 gram arası. Paketli tost ekmeklerine ve sandviç ekmeklerine çoğu zaman şeker ya da glikoz şurubu eklenir, bu yüzden onlarda biraz daha fazla olabilir.
@@ -45,7 +46,7 @@ Türkiye'de etiketlerde genellikle sadece "şekerler" satırı var, eklenmiş ş
 
 Teknik olarak hayır. Nişasta, uzun glikoz zincirlerinden oluşan bir karbonhidrattır. Sindirim sırasında bu zincirler parçalanır ve glikoz olarak kana geçer. Beyaz unla yapılan ekmekte lif az olduğu için bu süreç hızlıdır, bu yüzden beyaz ekmek kan şekerini oldukça hızlı yükseltir.
 
-Ama Dünya Sağlık Örgütü'nün günlük şeker sınırı nişastayı kapsamaz. DSÖ, serbest şekerleri (yiyecek ve içeceklere eklenen şekerler ile bal, şurup ve meyve suyundaki şekerler) günlük enerjinin %10'unun altında, mümkünse %5'in altında tutmayı öneriyor; bu da bir yetişkin için yaklaşık 25 gram demek. Ekmeğin nişastası bu hesaba girmez. Kendi günlük sınırını [günlük şeker ihtiyacı](/tr/blog/gunluk-seker-ihtiyaci/) yazısındaki hesaplayıcıyla görebilirsin.
+Ama Dünya Sağlık Örgütü'nün günlük şeker sınırı nişastayı kapsamaz. DSÖ, serbest şekerleri (yiyecek ve içeceklere eklenen şekerler ile bal, şurup ve meyve suyundaki şekerler) günlük enerjinin %10'unun altında, mümkünse %5'in altında tutmayı öneriyor; bu da bir yetişkin için yaklaşık 25 gram demek ([DSÖ](https://www.who.int/news/item/04-03-2015-who-calls-on-countries-to-reduce-sugars-intake-among-adults-and-children)). Ekmeğin nişastası bu hesaba girmez. Kendi günlük sınırını [günlük şeker ihtiyacı](/tr/blog/gunluk-seker-ihtiyaci/) yazısındaki hesaplayıcıyla görebilirsin.
 
 Yani "ekmek şekerdir" cümlesi yarı doğru: ekmek kan şekerini etkiler, ama kola ya da tatlı gibi bir eklenmiş şeker kaynağı değildir. Şekeri azaltırken ekmeği tamamen bırakman gerekmiyor.
 
@@ -70,7 +71,7 @@ Diyabetin, gebelik diyabetin ya da insülin direncin varsa ekmeğin türünü ve
 
 - Ekmekte az şeker var: bir dilimde genellikle 1-2 gramdan az.
 - Paketli tost ve hamburger ekmeklerine çoğu zaman şeker eklenir; içindekilere bak.
-- Ekmeğin asıl karbonhidratı nişasta. Kan şekerini yükseltir ama eklenmiş şeker sayılmaz.
+- Ekmeğin asıl karbonhidratı nişasta ([TürKomp: beyaz ekmek](https://turkomp.tarimorman.gov.tr/food-ekmek-beyaz-126)). Kan şekerini yükseltir ama eklenmiş şeker sayılmaz.
 - Tam tahıl seç, yanına protein koy, reçel ve balı ölç.
 
 Şekeri neden azaltmak isteyebileceğini merak ediyorsan [şekerin zararları](/tr/blog/sekerin-zararlari/) yazısına göz at. Tatlı isteği geldiğinde yanında olacak bir yardımcı istersen [Pipgrove](/tr/) bir SOS düğmesi ve her şekersiz günde büyüyen bir bahçe sunuyor.

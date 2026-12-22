@@ -3,6 +3,7 @@ seotitle: What to Eat When Craving Sugar: 20 Healthy Snacks
 description: Snacks and fruits that satisfy a sugar craving with little or no added sugar, sorted by what you really want: sweet, chocolate, crunchy or creamy.
 slug: what-to-eat-when-craving-sugar
 date: 2026-11-11
+updated: 2026-12-22
 keyword: what to eat when craving sugar
 image: /assets/art/pip_happy.webp
 faq: What fruit is best for sugar cravings? | Berries, apples, pears, oranges, grapes (frozen are great), mango and dates. Whole fruit brings fibre and water with its sugar, so it fills you up more than candy.
@@ -52,7 +53,7 @@ Ask yourself: would a plate of eggs sound good right now? If yes, you are hungry
 
 ## Why fruit works better than candy
 
-Whole fruit has natural sugar, but it comes with fibre and water, which slow you down and fill you up. Fruit sugar is not counted toward the daily added sugar limits from the American Heart Association. Fruit juice and dried fruit are more concentrated, so keep those smaller.
+Whole fruit has natural sugar, but it comes with fibre and water, which slow you down and fill you up ([WHO](https://www.who.int/news/item/04-03-2015-who-calls-on-countries-to-reduce-sugars-intake-among-adults-and-children)). Fruit sugar is not counted toward the daily added sugar limits from the American Heart Association ([AHA](https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/sugar/added-sugars)). Fruit juice and dried fruit are more concentrated, so keep those smaller.
 
 ## Make the good option the easy option
 
