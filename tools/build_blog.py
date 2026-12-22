@@ -256,7 +256,41 @@ def nice_date(d, lang):
         return f"{dd}. {MONTHS_DE[m - 1]} {y}"
     if lang == "ja":
         return f"{y}年{m}月{dd}日"
-    return date(y, m, dd).strftime("%B %-d, %Y")
+    return f"{date(y, m, dd).strftime('%B')} {dd}, {y}"
+
+
+# UX strings: table of contents on long posts, topic filters and app card on the blog index
+UX = {
+    "en": dict(toc="In this article", all="All", drinks="Drinks", foods="Foods", basics="Sugar basics", habits="Cravings & habits",
+               idx_app_h="Craving right now?", idx_app_p="Pipgrove's SOS walks you through a craving in 2 minutes. Free for your first week."),
+    "pt": dict(toc="Neste artigo", all="Todos", drinks="Bebidas", foods="Alimentos", basics="O básico do açúcar", habits="Vontade e hábitos",
+               idx_app_h="Bateu a vontade de doce?", idx_app_p="O SOS do Pipgrove te acompanha na vontade em 2 minutos. Grátis na primeira semana."),
+    "tr": dict(toc="Bu yazıda", all="Tümü", drinks="İçecekler", foods="Yiyecekler", basics="Temel bilgiler", habits="Tatlı krizi ve alışkanlık",
+               idx_app_h="Tatlı krizi mi geldi?", idx_app_p="Pipgrove'un SOS'u krizi 2 dakikada atlatmana yardım eder. İlk hafta ücretsiz."),
+    "de": dict(toc="In diesem Artikel", all="Alle", drinks="Getränke", foods="Lebensmittel", basics="Grundlagen", habits="Heißhunger & Gewohnheiten",
+               idx_app_h="Gerade Heißhunger?", idx_app_p="Der SOS in Pipgrove begleitet dich in 2 Minuten durch den Heißhunger. Die erste Woche gratis."),
+    "ja": dict(toc="目次", all="すべて", drinks="飲み物", foods="食べ物", basics="砂糖の基本", habits="欲求と習慣",
+               idx_app_h="今、甘いものが欲しい？", idx_app_p="PipgroveのSOSが2分間、欲求の波に寄り添います。最初の1週間は無料。"),
+}
+CATS = (  # first match wins; anything else counts as cravings & habits
+    ("drinks", r"coke|pepsi|sprite|dr-pepper|mountain-dew|red-bull|monster|gatorade|juice|beer|wine|milk|cerveja|suco|leite|refrigerante|cafe-sem|kolada|sutte|sekersiz-cay|cola"),
+    ("foods", r"apple|ketchup|yogurt|breakfast|honey|brown-sugar|fruit|what-to-eat|pao-|tapioca|iogurte|frutas|mel-e|mascavo|sobremesa|ekmek|muzda|bitter|hurma|pekmez|balda|esmer|yogurtta|atistirmalik|sekersiz-tatli"),
+    ("basics", r"per-day|added-sugar|gramas|gunluk|wie-viel|adocante|tatlandirici|sekerin-zararlari|escondido|meyve-sekeri"),
+)
+
+
+def category(slug):
+    return next((c for c, rx in CATS if re.search(rx, slug)), "habits")
+
+
+def toc_html(page_html, words, lang):
+    """Collapsible table of contents for long posts (5+ sections)."""
+    hs = re.findall(r'<h2 id="([^"]+)">(.*?)</h2>', page_html)
+    long_enough = words >= 900 if lang != "ja" else len(re.sub(r"<[^>]+>|\s", "", page_html)) >= 2500
+    if len(hs) < 5 or not long_enough:
+        return ""
+    items = "".join(f'<li><a href="#{i}">{re.sub(r"<[^>]+>", "", t)}</a></li>' for i, t in hs)
+    return f'<details class="toc"><summary>{UX[lang]["toc"]}</summary><ol>{items}</ol></details>'
 
 
 AUTHOR = {"@type": "Person", "name": "Berkay Tuğrul", "alternateName": "Berkay Tugrul", "jobTitle": "Founder of Pipgrove",
@@ -380,6 +414,7 @@ def post_page(p, others):
     <p class="dek">{html.escape(p['description'])}</p>
     <p class="meta">{meta_line}</p>
   </header>
+  {toc_html(p['html'], p['words'], lang)}
   <article class="prose">
 {p['html']}
   </article>
@@ -406,12 +441,32 @@ def index_page(posts, lang, blogs):
         ensure_ascii=False) + "</script>"
     out = head(s, lang, title=s["idx_title"], description=s["idx_desc"], url=url, ogtype="website", ogtitle=s["idx_og"], ld=ld,
                extra=alt_links(blogs) if len(blogs) > 1 else "")
-    cards = "".join(f"""<li class="card"><a href="{p['path']}"><img src="{p['image']}" alt="" width="96" height="96" loading="lazy" decoding="async"><span><b>{html.escape(p['title'])}</b><small>{html.escape(p['description'])}</small></span></a></li>""" for p in posts)
+    u = UX[lang]
+    card_list = [f"""<li class="card" data-cat="{category(p['slug'])}"><a href="{p['path']}"><img src="{p['image']}" alt="" width="96" height="96" loading="lazy" decoding="async"><span><b>{html.escape(p['title'])}</b><small>{html.escape(p['description'])}</small></span></a></li>""" for p in posts]
+    if len(posts) >= 8:
+        # One app card after the sixth post; ct=idx-... keeps these taps apart in App Store Connect
+        app_card = (f'<li class="app-card"><div><p class="tip-h">{u["idx_app_h"]}</p><p>{u["idx_app_p"]}</p>'
+                    f'<div class="badges"><a class="badge" href="{s["app"].replace("ct=", "ct=idx-")}" data-loc="idx-card">{s["badge"]}</a>'
+                    f'<a class="badge play" href="{s["play"].replace("utm_medium=", "utm_medium=idx-")}" data-loc="idx-card">{s["play_badge"]}</a></div></div></li>')
+        card_list.insert(6, app_card)
+    cards = "".join(card_list)
+    used = {category(p["slug"]) for p in posts}
+    filters = ""
+    if len(posts) >= 8 and len(used) > 1:
+        chips = f'<button type="button" aria-pressed="true" data-f="all">{u["all"]}</button>' + "".join(
+            f'<button type="button" aria-pressed="false" data-f="{c}">{u[c]}</button>' for c in ("drinks", "foods", "basics", "habits") if c in used)
+        filters = (f'<div class="filters" role="group" aria-label="Topics" hidden>{chips}</div>'
+                   '<script>(function(){var g=document.querySelector(".filters");if(!g)return;g.hidden=false;'
+                   'g.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;var f=b.dataset.f;'
+                   'g.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===b?"true":"false")});'
+                   'document.querySelectorAll(".cards > li").forEach(function(c){c.hidden=f!=="all"&&(c.classList.contains("app-card")||c.dataset.cat!==f)})})})();</script>')
     out += f"""<main id="main" class="blog-index">
   <header class="post-head"><h1>{s['idx_h1']}</h1><p class="dek">{s['idx_dek']}</p></header>
   <ul class="cards">{cards}</ul>
 </main>
 """
+    if filters:
+        out = out.replace('<ul class="cards">', filters + '\n  <ul class="cards">', 1)
     return out + foot(s)
 
 
