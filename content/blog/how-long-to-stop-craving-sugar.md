@@ -1,6 +1,6 @@
 title: How Long Does It Take to Stop Craving Sugar? A Realistic Timeline
 seotitle: How Long Does It Take to Stop Craving Sugar?
-description: A realistic look at how long sugar cravings last after you cut back: minutes for a single craving, days for the hardest stretch, and weeks to months for taste and habits to shift.
+description: A single sugar craving passes in minutes; the hardest stretch after cutting back lasts days, and taste and habits shift over weeks. What to expect.
 slug: how-long-to-stop-craving-sugar
 date: 2026-11-16
 keyword: how long does it take to stop craving sugar

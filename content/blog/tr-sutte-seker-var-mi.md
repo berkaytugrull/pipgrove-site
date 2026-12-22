@@ -1,9 +1,10 @@
 lang: tr
 title: Sütte şeker var mı? Laktoz, kakaolu süt ve bitki sütleri
 seotitle: Sütte Şeker Var mı? Bir Bardak Sütte Kaç Gram Şeker
-description: Sütte şeker var mı, varsa ne kadar? Bir bardak sütteki laktoz, kakaolu süt, ayran, kefir ve yulaf sütü karşılaştırması, etikette eklenmiş şekeri bulma ve kolay değişiklikler.
+description: Evet, ama eklenmiş değil: sade sütte 100 ml'de yaklaşık 4,7 g laktoz var. Kakaolu süt, ayran, kefir ve yulaf sütü karşılaştırması ve etiket okuma.
 slug: sutte-seker-var-mi
 date: 2026-11-22
+updated: 2026-12-22
 keyword: sütte şeker var mı
 image: /assets/art/pip_happy.webp
 faq: Sütte şeker var mı? | Evet. Sütün doğal şekeri laktozdur. 200 ml'lik bir su bardağı sade sütte yaklaşık 9-10 gram laktoz bulunur. Bu şeker sonradan eklenmez, sütün kendisinde vardır ve Dünya Sağlık Örgütü'nün serbest şeker tanımına girmez.
@@ -19,7 +20,7 @@ Kısa cevap: evet, sütte şeker var, ama bu **eklenmiş şeker değil**. Sütü
 
 ## Bir bardak sütte kaç gram şeker var?
 
-Sade inek sütünde 100 ml başına yaklaşık 4,5-5 gram laktoz bulunur. 200 ml'lik bir su bardağı için tipik değerler şöyle:
+Sade inek sütünde 100 ml başına yaklaşık 4-5 gram laktoz bulunur ([USDA: tam yağlı süt](https://fdc.nal.usda.gov/food-details/746782/nutrients)) ([TürKomp: inek sütü](https://turkomp.tarimorman.gov.tr/food-sut-inek-17)). 200 ml'lik bir su bardağı için tipik değerler şöyle:
 
 | İçecek (200 ml) | Şeker | Eklenmiş | Küp |
 |---|---|---|---|
@@ -31,7 +32,7 @@ Sade inek sütünde 100 ml başına yaklaşık 4,5-5 gram laktoz bulunur. 200 ml
 | Yulaf sütü | ~7 g | değişir | ~2 |
 | Şekersiz badem sütü | ~0 g | 0 g | 0 |
 
-Değerler markaya göre değişir. En doğru bilgi elindeki ürünün etiketinde. Bir küp şeker yaklaşık 4 gram.
+Değerler markaya göre değişir. En doğru bilgi elindeki ürünün etiketinde. Burada 1 küp = 4 g şeker, yaklaşık 1 çay kaşığı.
 
 <div class="tool" data-tool="drink-cubes" data-set="sut"></div>
 
@@ -45,7 +46,7 @@ Laktozsuz sütte ise laktaz enzimi eklenir ve laktoz önceden glikoz ve galaktoz
 
 ## Sütteki şeker eklenmiş şeker sayılır mı?
 
-Hayır. Dünya Sağlık Örgütü (DSÖ), serbest şekerin günlük enerjinin %10'undan az, mümkünse %5'inden az olmasını öneriyor. Serbest şeker; yiyeceklere eklenen şeker ile bal, şurup ve meyve suyundaki şekeri kapsıyor. **Sütün içinde doğal olarak bulunan şeker bu tanımın dışında.**
+Hayır. Dünya Sağlık Örgütü (DSÖ), serbest şekerin günlük enerjinin %10'undan az, mümkünse %5'inden az olmasını öneriyor. Serbest şeker; yiyeceklere eklenen şeker ile bal, şurup ve meyve suyundaki şekeri kapsıyor. **Sütün içinde doğal olarak bulunan şeker bu tanımın dışında ([DSÖ](https://www.who.int/news/item/04-03-2015-who-calls-on-countries-to-reduce-sugars-intake-among-adults-and-children)).**
 
 Yani sade süt içtiğinde günlük eklenmiş şeker hakkını harcamış olmuyorsun. Günlük sınırın ne kadar olduğunu [günlük şeker ihtiyacı](/tr/blog/gunluk-seker-ihtiyaci/) yazısında, meyvedeki şekerle farkını da [meyve şekeri zararlı mı](/tr/blog/meyve-sekeri-zararli-mi/) yazısında anlattık.
 

@@ -1,7 +1,7 @@
 lang: tr
 title: Meyve şekeri zararlı mı? Meyve, meyve suyu ve fruktoz şurubu farkı
 seotitle: Meyve Şekeri Zararlı mı? Meyve, Meyve Suyu, Fruktoz
-description: Meyvedeki şeker ile meyve suyundaki ve fruktoz şurubundaki şeker neden aynı sayılmaz? Ne kadar meyve makul, kimler dikkat etmeli ve etikette neye bakmalı.
+description: Bütün meyve, sınırlanması önerilen şekerle aynı kefede değil. Meyve suyu ve fruktoz şurubu neden farklı sayılır, ne kadar meyve makul?
 slug: meyve-sekeri-zararli-mi
 date: 2026-11-17
 keyword: meyve şekeri zararlı mı

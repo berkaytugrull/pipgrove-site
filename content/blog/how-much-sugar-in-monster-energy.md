@@ -3,6 +3,7 @@ seotitle: How Much Sugar Is in Monster? 54 g per 16 oz Can
 description: A 16 oz can of Monster Energy has 54 g of sugar, about 13 sugar cubes. See every can size, Monster Zero Ultra, the caffeine, and easy ways to cut back.
 slug: how-much-sugar-in-monster-energy
 date: 2026-11-30
+updated: 2026-12-22
 keyword: how much sugar in monster energy
 image: /assets/art/pip_encourage.webp
 faq: How much sugar is in a can of Monster? | A standard 16 oz (473 ml) can of original Monster Energy has 54 g of sugar. At about 4 g per cube, that is roughly 13 to 14 sugar cubes.
@@ -32,7 +33,7 @@ Only the 16 oz figure comes straight from the US label. The others are worked ou
 
 ## See it in sugar cubes
 
-Pick a can. Each cube is about 4 g of sugar. Red cubes go past a 25 g daily limit.
+Pick a can. Each cube here is 4 g of sugar, about one teaspoon. Red cubes go past a 25 g daily limit.
 
 <div class="tool" data-tool="drink-cubes" data-set="monster" data-lang="en"></div>
 

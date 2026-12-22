@@ -4,6 +4,7 @@ seotitle: Pão Francês Tem Açúcar? Cerca de 1 g; de Forma, 2 a 4 g
 description: Pão francês tem açúcar? Cerca de 1 g por unidade. Veja se ele leva açúcar na receita e quanto açúcar têm o pão de forma, o integral e o panetone.
 slug: pao-tem-acucar
 date: 2026-11-27
+updated: 2026-12-22
 keyword: pão tem açúcar
 image: /assets/art/pip_calm.webp
 faq: Pão tem açúcar? | Depende do pão. O pão francês costuma ter muito pouco, perto de 1 g por unidade. Pães de forma, integrais e bisnaguinhas muitas vezes levam açúcar na receita, em geral de 2 a 5 g por porção. Pães doces e panetone têm bem mais.
@@ -24,7 +25,7 @@ O pão francês de padaria é feito, na receita tradicional, com **farinha de tr
 
 Na prática, algumas padarias colocam uma pitada de açúcar ou usam um **melhorador de farinha** (um pó que deixa a massa mais leve e a casca mais dourada) que pode conter um pouco de açúcar. Mesmo assim, a quantidade é pequena: um pão francês de 50 g costuma ter **perto de 1 g de açúcar**, menos de um quarto de cubo.
 
-O que ele tem bastante é **carboidrato**, perto de 28 g por unidade, quase tudo na forma de amido. É por isso que o pão francês aparece nas buscas como "doce" ou "que vira açúcar". Explicamos a diferença [mais abaixo](#acucar-e-amido).
+O que ele tem bastante é **carboidrato**, perto de 28 g por unidade, quase tudo na forma de amido ([TBCA: pão francês](https://www.tbca.net.br/base-dados/composicao_alimentos.php?cod=BRC0002A)). É por isso que o pão francês aparece nas buscas como "doce" ou "que vira açúcar". Explicamos a diferença [mais abaixo](#acucar-e-amido).
 
 Se quiser ter certeza no pão que você compra, pergunte na padaria se a massa leva açúcar ou melhorador. No pão francês congelado ou embalado, a lista de ingredientes mostra tudo.
 
@@ -42,7 +43,7 @@ Valores típicos de rótulos no Brasil. Mudam de marca para marca, então use co
 | Panetone | 1 fatia (80 g) | ~15 a 25 g |
 | Tapioca (só a goma) | 1 disco | ~0 g |
 
-Um cubo de açúcar tem cerca de 4 g. Toque em um pão para ver em cubos:
+Aqui, um cubo = 4 g de açúcar, cerca de uma colher de chá. Toque em um pão para ver em cubos:
 
 <div class="tool" data-tool="drink-cubes" data-set="pao" data-lang="pt"></div>
 
@@ -63,7 +64,7 @@ Por isso o pão de forma industrializado quase sempre tem açúcar na lista, enq
 
 Aqui está a origem da confusão. O pão tem bastante **carboidrato**, e quase todo ele é **amido**. Durante a digestão, o corpo quebra o amido em glicose. Por isso pão branco pode subir a glicemia rápido, principalmente sozinho.
 
-Mas quando a Organização Mundial da Saúde (OMS) recomenda limitar o açúcar, ela fala dos **açúcares livres**: açúcar adicionado aos alimentos e o açúcar natural de mel, xaropes e sucos. O amido do pão não entra nessa conta. A recomendação da OMS é manter os açúcares livres abaixo de 10% das calorias do dia, e de preferência perto de 5%, cerca de 25 g para um adulto. Veja o seu número em [quantas gramas de açúcar por dia](/pt/blog/quantas-gramas-de-acucar-por-dia/).
+Mas quando a Organização Mundial da Saúde (OMS) recomenda limitar o açúcar, ela fala dos **açúcares livres**: açúcar adicionado aos alimentos e o açúcar natural de mel, xaropes e sucos. O amido do pão não entra nessa conta. A recomendação da OMS é manter os açúcares livres abaixo de 10% das calorias do dia, e de preferência perto de 5%, cerca de 25 g para um adulto ([WHO](https://www.who.int/news/item/04-03-2015-who-calls-on-countries-to-reduce-sugars-intake-among-adults-and-children)). Veja o seu número em [quantas gramas de açúcar por dia](/pt/blog/quantas-gramas-de-acucar-por-dia/).
 
 Então "pão vira açúcar" é meio verdade e meio exagero. O pão fornece glicose, como arroz, batata e macarrão. Mas um pão francês não é a mesma coisa que uma colher de açúcar.
 
@@ -74,7 +75,7 @@ Não necessariamente. Muitos pães de forma "integrais" levam açúcar, mel, aç
 Dois pontos para olhar:
 
 1. **O primeiro ingrediente.** Em um pão de fato integral, a farinha integral vem primeiro. Se o primeiro ingrediente é "farinha de trigo enriquecida", o pão é majoritariamente branco.
-2. **A linha "açúcares adicionados"** da tabela nutricional. Desde a nova rotulagem (RDC 429/2020 da Anvisa), ela aparece separada dos açúcares totais.
+2. **A linha "açúcares adicionados"** da tabela nutricional. Desde a nova rotulagem (RDC 429/2020 da Anvisa), ela aparece separada dos açúcares totais ([Anvisa](https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2020/aprovada-norma-sobre-rotulagem-nutricional)).
 
 A vantagem real do integral costuma estar nas fibras, que deixam a refeição mais saciante. Isso pode ajudar com a vontade de doce mais tarde, mas não faz do pão um alimento sem açúcar.
 

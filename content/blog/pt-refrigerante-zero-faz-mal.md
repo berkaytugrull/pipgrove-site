@@ -1,9 +1,10 @@
 lang: pt
 title: Refrigerante zero faz mal? O que se sabe sobre adoçante, acidez e cafeína
 seotitle: Refrigerante Zero Faz Mal? O Que os Estudos Dizem
-description: Refrigerante zero faz mal? Veja quanto açúcar ele evita, o que a OMS diz sobre adoçantes, o efeito da acidez nos dentes, a cafeína e como usar o zero como ponte para beber menos refrigerante.
+description: Refrigerante zero faz mal? Quanto açúcar ele evita, o que a OMS diz sobre adoçantes, a acidez nos dentes e como usá-lo como ponte para beber menos.
 slug: refrigerante-zero-faz-mal
 date: 2026-11-30
+updated: 2026-12-22
 keyword: refrigerante zero faz mal
 image: /assets/art/pip_calm.webp
 faq: Refrigerante zero faz mal? | Nas quantidades comuns, os adoçantes usados no refrigerante zero são considerados seguros pelas agências reguladoras, e trocar o comum pelo zero corta cerca de 37 g de açúcar por lata. Mas o zero não é uma bebida neutra: continua ácido para os dentes, muitas vezes tem cafeína, e a OMS não recomenda adoçantes como estratégia de longo prazo para controlar o peso.
@@ -32,7 +33,7 @@ A OMS recomenda que o açúcar livre fique abaixo de 10% das calorias do dia, e 
 
 ## Veja em cubos de açúcar
 
-Escolha uma bebida. Cada cubo tem cerca de 4 g de açúcar. Os cubos vermelhos passam do limite ideal de 25 g por dia.
+Escolha uma bebida. Aqui, cada cubo = 4 g de açúcar, cerca de uma colher de chá. Os cubos vermelhos passam do limite ideal de 25 g por dia.
 
 <div class="tool" data-tool="drink-cubes" data-set="zero" data-lang="pt"></div>
 

@@ -1,9 +1,10 @@
 lang: pt
 title: Suco de caixinha faz mal? Integral, néctar e refresco comparados
 seotitle: Suco de caixinha faz mal? Integral, néctar e açúcar
-description: Suco de caixinha faz mal? Veja a diferença entre suco integral, néctar, refresco e suco em pó, quanto açúcar tem em cada copo, como ler o rótulo e a lupa e quanto suco faz sentido no dia a dia.
+description: Um copo de 200 ml de suco de caixinha costuma ter 4 a 6 cubos de açúcar. Integral, néctar, refresco e suco em pó comparados, e como ler o rótulo.
 slug: suco-de-caixinha-faz-mal
 date: 2026-11-25
+updated: 2026-12-22
 keyword: suco de caixinha faz mal
 image: /assets/art/pip_encourage.webp
 faq: Suco de caixinha faz mal? | Um copo de vez em quando não é um problema. O ponto é a frequência e o tipo. Néctares e refrescos costumam ter açúcar adicionado, e até o suco integral, sem açúcar adicionado, conta como açúcar livre para a OMS. Tomar suco de caixinha todo dia, em copos grandes, soma bastante açúcar.
@@ -20,7 +21,7 @@ A resposta curta: **não é veneno, mas também não é como comer fruta. A maio
 
 No Brasil, a legislação de bebidas separa os produtos de fruta em categorias. Na prática, no mercado você vai encontrar estes:
 
-- **Suco integral:** 100% suco da fruta, sem água e sem açúcar adicionado. É o mais próximo de espremer a fruta em casa.
+- **Suco integral:** 100% suco da fruta, sem água e sem açúcar adicionado. É o mais próximo de espremer a fruta em casa ([Decreto nº 6.871/2009](https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/decreto/d6871.htm)).
 - **Suco (reconstituído):** feito a partir de suco concentrado com água, voltando à concentração original. Se tiver açúcar adicionado, o rótulo precisa dizer "suco adoçado".
 - **Néctar:** suco diluído em água com uma porcentagem mínima de fruta, que depende da fruta e fica bem abaixo de 100%. Quase sempre leva açúcar ou adoçante.
 - **Refresco ou bebida de fruta:** ainda menos fruta, mais água e açúcar.
@@ -34,15 +35,15 @@ Valores típicos para um copo de 200 ml. Mudam de marca para marca, então confi
 
 | Bebida (200 ml) | Açúcar | Cubos |
 |---|---|---|
-| Suco de laranja integral | ~16 a 18 g | ~4 |
+| Suco de laranja integral ([USDA: suco de laranja](https://fdc.nal.usda.gov/food-details/169098/nutrients)) | ~16 a 18 g | ~4 |
 | Suco de uva integral | ~28 a 32 g | ~7 a 8 |
 | Néctar de fruta | ~18 a 26 g | ~5 a 6 |
 | Refresco em pó com açúcar | ~15 a 20 g | ~4 a 5 |
-| Água de coco | ~10 g | ~2 a 3 |
-| Refrigerante de cola | ~21 g | ~5 |
+| Água de coco ([USDA: água de coco](https://fdc.nal.usda.gov/food-details/170174/nutrients)) | ~5 g | ~1 |
+| Refrigerante de cola ([USDA: refrigerante de cola](https://fdc.nal.usda.gov/food-details/174852/nutrients)) | ~21 g | ~5 |
 | Laranja inteira média (para comparar) | ~12 g | ~3 |
 
-Um cubo de açúcar tem cerca de 4 g. Repare que o suco de uva integral, mesmo sem nenhum açúcar adicionado, tem mais açúcar que o mesmo volume de refrigerante. A uva é muito doce, e o suco concentra várias porções da fruta em um copo.
+Aqui, um cubo = 4 g de açúcar, cerca de uma colher de chá. Repare que o suco de uva integral, mesmo sem nenhum açúcar adicionado, tem mais açúcar que o mesmo volume de refrigerante. A uva é muito doce, e o suco concentra várias porções da fruta em um copo.
 
 Veja em cubos:
 
@@ -50,7 +51,7 @@ Veja em cubos:
 
 ## Por que suco não é o mesmo que fruta
 
-A Organização Mundial da Saúde recomenda manter os **açúcares livres** abaixo de 10% das calorias do dia, e de preferência abaixo de 5%, o que dá cerca de 25 g para um adulto. Açúcares livres são os adicionados aos alimentos e bebidas mais os que estão no mel, nos xaropes e **nos sucos de fruta**, inclusive os 100% naturais. O açúcar da fruta inteira não entra nessa conta.
+A Organização Mundial da Saúde recomenda manter os **açúcares livres** abaixo de 10% das calorias do dia, e de preferência abaixo de 5%, o que dá cerca de 25 g para um adulto. Açúcares livres são os adicionados aos alimentos e bebidas mais os que estão no mel, nos xaropes e **nos sucos de fruta**, inclusive os 100% naturais ([OMS](https://www.who.int/news/item/04-03-2015-who-calls-on-countries-to-reduce-sugars-intake-among-adults-and-children)). O açúcar da fruta inteira não entra nessa conta.
 
 A diferença vem de três coisas:
 
@@ -64,7 +65,7 @@ O Guia Alimentar para a População Brasileira, do Ministério da Saúde, vai na
 
 1. **Olhe o nome do produto.** "Suco integral" é uma coisa, "néctar" e "refresco" são outras.
 2. **Procure a lupa.** Desde 2022, a Anvisa exige a lupa preta de "ALTO EM AÇÚCAR ADICIONADO" em bebidas com 7,5 g ou mais de açúcar adicionado por 100 ml. Muitos néctares têm. A gente explica a lupa em [açúcar escondido nos alimentos](/pt/blog/acucar-escondido-nos-alimentos/).
-3. **Veja a tabela nutricional.** A tabela nova mostra "açúcares totais" e "açúcares adicionados" separados. No suco integral, o adicionado deve ser zero.
+3. **Veja a tabela nutricional.** A tabela nova mostra "açúcares totais" e "açúcares adicionados" separados ([Anvisa](https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2020/aprovada-norma-sobre-rotulagem-nutricional)). No suco integral, o adicionado deve ser zero.
 4. **Leia a lista de ingredientes.** Açúcar, xarope de glicose, açúcar invertido ou suco concentrado de outra fruta (geralmente maçã ou uva, que adoça) indicam açúcar a mais.
 5. **Confira a porção.** Muitas tabelas usam 200 ml, mas a garrafa de 1 litro some rápido em uma família.
 

@@ -3,6 +3,7 @@ seotitle: How Much Sugar Is in Red Bull? (Every Can Size)
 description: An 8.4 oz can of Red Bull has 27 g of sugar, about 7 sugar cubes. See every can size, how it compares with soda, and what the caffeine adds.
 slug: how-much-sugar-in-red-bull
 date: 2026-11-17
+updated: 2026-12-22
 keyword: how much sugar in red bull
 image: /assets/art/pip_encourage.webp
 faq: How much sugar is in a small can of Red Bull? | The original 8.4 oz (250 ml) can of Red Bull has 27 g of sugar. At about 4 g per cube, that is roughly 7 sugar cubes.
@@ -31,7 +32,7 @@ The 8.4 oz figure is from the US label. The larger sizes are worked out from the
 
 ## See it in sugar cubes
 
-Pick a drink. Each cube is about 4 g of sugar. Red cubes go past a 25 g daily limit.
+Pick a drink. Each cube here is 4 g of sugar, about one teaspoon. Red cubes go past a 25 g daily limit.
 
 <div class="tool" data-tool="drink-cubes"></div>
 

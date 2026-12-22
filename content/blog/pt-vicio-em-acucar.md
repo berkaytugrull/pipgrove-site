@@ -1,7 +1,7 @@
 lang: pt
 title: Vício em açúcar existe? O que a ciência diz e como se libertar
 seotitle: Vício em Açúcar Existe? O Que a Ciência Diz
-description: O açúcar vicia mesmo? Veja o que os estudos mostram sobre vício em açúcar e em doce, os sinais de que o doce está mandando em você e passos simples para retomar o controle.
+description: O açúcar vicia? Ainda não se sabe com certeza. O que os estudos mostram, sinais de que o doce está mandando em você e passos para retomar o controle.
 slug: vicio-em-acucar
 date: 2026-11-13
 keyword: vício em açúcar

@@ -1,12 +1,13 @@
 lang: tr
 title: Pekmezde şeker var mı? Bir kaşık pekmezde kaç gram şeker olduğu
 seotitle: Pekmezde Şeker Var mı? 1 Yemek Kaşığında ~13 g
-description: Pekmezde şeker var mı, bir çay kaşığı ve bir yemek kaşığı pekmezde kaç gram şeker bulunur, şekerden farkı ne, kan şekerini yükseltir mi ve günlük şeker sınırına nasıl girer?
+description: Evet, pekmezin büyük kısmı şekerdir: bir yemek kaşığında yaklaşık 13 g şeker var. Şekerden farkı ne, kan şekerini yükseltir mi, günde ne kadar?
 slug: pekmezde-seker-var-mi
 date: 2026-11-27
+updated: 2026-12-22
 keyword: pekmezde şeker var mı
 image: /assets/art/pip_proud.webp
-faq: Pekmezde şeker var mı? | Evet. Pekmez, meyve şırasının kaynatılıp koyulaştırılmasıyla elde edilir ve ağırlığının büyük kısmı şekerdir. Üzüm pekmezinde bu oran tipik olarak üçte iki civarındadır. Bir yemek kaşığı (yaklaşık 20 g) pekmez yaklaşık 13 gram şeker, yani 3 küp şeker eder.
+faq: Pekmezde şeker var mı? | Evet. Pekmez, meyve şırasının kaynatılıp koyulaştırılmasıyla elde edilir ve ağırlığının büyük kısmı şekerdir. Üzüm pekmezinde bu oran tipik olarak yaklaşık %60'tır (beşte üç). Bir yemek kaşığı (yaklaşık 20 g) pekmez yaklaşık 13 gram şeker, yani 3 küp şeker eder.
 faq: Pekmez şekerden daha sağlıklı mı? | Pekmez meyveden gelir ve eser miktarda mineral içerir, ama Dünya Sağlık Örgütü pekmezi de bal ve şurup gibi serbest şeker sayar. Gram gram bakıldığında vücuda verdiği şeker toz şekere yakındır. Asıl fark yarattığı şey miktardır.
 faq: Pekmez kan şekerini yükseltir mi? | Evet. Pekmezdeki şeker çoğunlukla glikoz ve fruktozdur ve kan şekerini yükseltir. Diyabeti olanlar pekmezi şeker gibi saymalı ve miktarı doktoru ya da diyetisyeniyle konuşmalıdır.
 faq: Tahin-pekmezde ne kadar şeker var? | Tahin şekersizdir, şeker pekmezden gelir. Yarı yarıya karıştırılmış bir yemek kaşığı tahin-pekmez tipik olarak 6-7 gram şeker içerir. Tahin oranı arttıkça şeker azalır.
@@ -14,7 +15,7 @@ faq: Tahin-pekmezde ne kadar şeker var? | Tahin şekersizdir, şeker pekmezden 
 
 Pekmez çoğu evde "doğal" ve "şifalı" bir kahvaltılık olarak görülür. Meyveden yapıldığı için şeker gibi düşünülmez. Şekeri azaltmaya başlayınca en çok sorulan sorulardan biri de bu: pekmezde şeker var mı?
 
-Kısa cevap: **evet, pekmezin büyük kısmı şekerdir.** Üzüm pekmezinde ağırlığın tipik olarak üçte ikisi kadarı şeker. **Bir yemek kaşığı pekmez yaklaşık 13 gram şeker**, yani 3 küp şekerden biraz fazlası eder.
+Kısa cevap: **evet, pekmezin büyük kısmı şekerdir.** Üzüm pekmezinde ağırlığın tipik olarak yaklaşık %60'ı şeker ([TürKomp: üzüm pekmezi](https://turkomp.tarimorman.gov.tr/food-pekmez-uzum-cal-denizli-528)). **Bir yemek kaşığı pekmez yaklaşık 13 gram şeker**, yani 3 küp şekerden biraz fazlası eder.
 
 ## Pekmez nasıl yapılır, şeker nereden gelir?
 
@@ -44,7 +45,7 @@ Balla karşılaştırmayı merak edersen [balda şeker var mı](/tr/blog/balda-s
 
 Burada dürüst olmak gerekiyor. Pekmez toz şekerden biraz farklıdır: meyveden gelir, rengini ve aromasını veren bazı bitki bileşenleri ve eser miktarda mineral taşır. Ama şeker açısından fark küçüktür.
 
-Dünya Sağlık Örgütü (DSÖ) **serbest şeker** tanımına toz şekerin yanında bal, şuruplar ve meyve suyu konsantrelerini de koyar. Pekmez de bu gruptadır. DSÖ yetişkinler için serbest şekerin günlük kalorinin %10'unun altında, tercihen %5 civarında kalmasını önerir; bu ortalama bir yetişkin için yaklaşık 25 gram demek.
+Dünya Sağlık Örgütü (DSÖ) **serbest şeker** tanımına toz şekerin yanında bal, şuruplar ve meyve suyu konsantrelerini de koyar. Pekmez de bu gruptadır. DSÖ yetişkinler için serbest şekerin günlük kalorinin %10'unun altında, tercihen %5 civarında kalmasını önerir; bu ortalama bir yetişkin için yaklaşık 25 gram demek ([DSÖ](https://www.who.int/news/item/04-03-2015-who-calls-on-countries-to-reduce-sugars-intake-among-adults-and-children)).
 
 Buna göre:
 
@@ -104,7 +105,7 @@ Diyabetin, gebelik diyabetin ya da insülin direncin varsa, pekmezi şeker gibi 
 
 ## Özet
 
-- Pekmezde şeker var: üzüm pekmezinin tipik olarak üçte ikisi şeker.
+- Pekmezde şeker var: üzüm pekmezinin tipik olarak yaklaşık %60'ı şeker.
 - 1 yemek kaşığı pekmez yaklaşık 13 g şeker, 3 küp şekerden biraz fazla.
 - DSÖ pekmezi de bal ve şurup gibi serbest şeker sayar.
 - Tahin oranını artırmak, şekeri azaltmanın en kolay yolu.

@@ -1,9 +1,10 @@
 lang: tr
 title: Bitter çikolatada şeker var mı? Kakao oranına göre kaç gram şeker
 seotitle: Bitter Çikolatada Şeker Var mı? %70'te 100 g'da ~24 g
-description: Bitter çikolatada şeker var mı, kakao oranı arttıkça şeker nasıl azalır, birkaç karede kaç gram şeker bulunur ve etikette neye bakmalısın? Sütlü ve beyaz çikolatayla karşılaştırma.
+description: Evet: %70-85 kakaolu bitterin 100 gramında yaklaşık 24 g şeker var, sütlüde 50 g'ın üzerinde. Birkaç karede kaç gram, etikette neye bakmalı?
 slug: bitter-cikolatada-seker-var-mi
 date: 2026-11-30
+updated: 2026-12-22
 keyword: bitter çikolatada şeker var mı
 image: /assets/art/pip_happy.webp
 faq: Bitter çikolatada şeker var mı? | Evet, çoğu bitter çikolatada şeker vardır. Miktar kakao oranına bağlıdır: %70-85 kakaolu bitter çikolatada 100 gramda yaklaşık 24 g şeker bulunur. Sütlü çikolatada bu değer 50 g'ın üzerine çıkar. Kakao oranı arttıkça şeker azalır.
@@ -35,7 +36,7 @@ Markadan markaya fark olur. %85 ve %90'lık çikolatalarda şeker genellikle 100
 
 ## Birkaç karede kaç gram şeker var?
 
-Çoğu kişi 100 gram yemez; birkaç kare yer. Aşağıdan bir porsiyon seç ve küp şeker olarak gör. Bir küp yaklaşık 4 gram.
+Çoğu kişi 100 gram yemez; birkaç kare yer. Aşağıdan bir porsiyon seç ve küp şeker olarak gör. Burada 1 küp = 4 g şeker, yaklaşık 1 çay kaşığı.
 
 <div class="tool" data-tool="drink-cubes" data-set="bitter" data-lang="tr"></div>
 

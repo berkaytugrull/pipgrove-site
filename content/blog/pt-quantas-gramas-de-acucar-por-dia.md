@@ -1,7 +1,7 @@
 lang: pt
 title: Quantas gramas de açúcar por dia? O limite da OMS explicado (com calculadora)
 seotitle: Quantas Gramas de Açúcar Por Dia? Limite da OMS
-description: Quanto de açúcar por dia é recomendado para adultos e crianças, o que conta e o que não conta, quanto açúcar tem em alimentos comuns e uma calculadora para ver o seu dia.
+description: A OMS recomenda menos de 10% das calorias em açúcares livres, cerca de 50 g por dia, e idealmente abaixo de 5% (25 g). O que conta e uma calculadora.
 slug: quantas-gramas-de-acucar-por-dia
 date: 2026-11-15
 keyword: quantas gramas de açúcar por dia

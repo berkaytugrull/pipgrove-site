@@ -1,13 +1,14 @@
 lang: tr
 title: Tatlandırıcı zararlı mı? Aspartam, sukraloz, stevia ve diğerleri
 seotitle: Tatlandırıcı Zararlı mı? Bilimin Söyledikleri, Sade Dille
-description: Tatlandırıcı zararlı mı? DSÖ'nün 2023 önerisi, aspartam kararı, stevia ve şeker alkolleri hakkında bilinenler ve tatlandırıcıyı şekeri bırakırken nasıl kullanabileceğin.
+description: Tatlandırıcı zararlı mı? DSÖ'nün 2023 önerisi, aspartam kararı, stevia ve şeker alkolleri hakkında bilinenler ve şekeri bırakırken nasıl kullanılır.
 slug: tatlandirici-zararli-mi
 date: 2026-11-19
+updated: 2026-12-22
 keyword: tatlandırıcı zararlı mı
 image: /assets/art/pip_calm.webp
 faq: Tatlandırıcı zararlı mı? | Onaylı tatlandırıcılar, belirlenen günlük sınırlar içinde güvenli kabul ediliyor. Ama Dünya Sağlık Örgütü 2023'te tatlandırıcıların kilo kontrolü için uzun vadede kullanılmamasını önerdi, çünkü çalışmalarda kalıcı bir fayda görülmedi. Kısacası ara sıra kullanmak sorun değil, ana çözüm olarak görmemek daha doğru.
-faq: Aspartam kanser yapar mı? | Uluslararası Kanser Araştırma Ajansı (IARC) 2023'te aspartamı "insanlarda muhtemelen kanserojen" grubuna (2B) koydu; bu, kanıtın sınırlı olduğu anlamına gelir. Aynı dönemde FAO/DSÖ uzman komitesi (JECFA) günlük kabul edilebilir alım miktarını değiştirmedi: vücut ağırlığının kilosu başına 40 mg. Bu sınıra ulaşmak için günde çok sayıda kutu diyet içecek gerekir.
+faq: Aspartam kanser yapar mı? | Uluslararası Kanser Araştırma Ajansı (IARC) 2023'te aspartamı "insanlarda olası kanserojen" grubuna (2B) koydu; bu, kanıtın sınırlı olduğu anlamına gelir. Aynı dönemde FAO/DSÖ uzman komitesi (JECFA) günlük kabul edilebilir alım miktarını değiştirmedi: vücut ağırlığının kilosu başına 40 mg. Bu sınıra ulaşmak için günde çok sayıda kutu diyet içecek gerekir.
 faq: Stevia zararlı mı? | Stevia bitkisinden elde edilen saflaştırılmış steviol glikozitleri onaylı bir tatlandırıcıdır ve sınırlar içinde güvenli kabul edilir. Yine de DSÖ'nün 2023 önerisi stevia dahil tüm şeker dışı tatlandırıcıları kapsar.
 faq: Diyabet hastaları tatlandırıcı kullanabilir mi? | DSÖ'nün 2023 önerisi daha önceden diyabeti olan kişileri kapsamaz. Diyabetin varsa tatlandırıcı kullanımını doktorunla ya da diyetisyeninle konuşman en doğrusu.
 ---
@@ -33,7 +34,7 @@ Türkiye'de ve Avrupa'da bu maddeler gıda katkı maddesi olarak onaylanır ve h
 
 ## Dünya Sağlık Örgütü ne diyor?
 
-Dünya Sağlık Örgütü (DSÖ) Mayıs 2023'te şeker dışı tatlandırıcılarla ilgili bir rehber yayımladı. Ana mesajı şuydu: **tatlandırıcıları kilo kontrolü ya da bulaşıcı olmayan hastalık riskini azaltmak için kullanmayın.**
+Dünya Sağlık Örgütü (DSÖ) Mayıs 2023'te şeker dışı tatlandırıcılarla ilgili bir rehber yayımladı ([DSÖ: tatlandırıcı rehberi (2023)](https://www.who.int/publications/i/item/9789240073616)). Ana mesajı şuydu: **tatlandırıcıları kilo kontrolü ya da bulaşıcı olmayan hastalık riskini azaltmak için kullanmayın ([DSÖ, Mayıs 2023](https://www.who.int/news/item/15-05-2023-who-advises-not-to-use-non-sugar-sweeteners-for-weight-control-in-newly-released-guideline)).**
 
 Sebep, çalışmaların toplu değerlendirmesinde tatlandırıcıların yetişkinlerde ve çocuklarda uzun vadede kalıcı bir kilo faydası göstermemesiydi. Uzun süreli gözlemsel çalışmalarda ise yüksek tatlandırıcı kullanımı ile tip 2 diyabet ve kalp-damar hastalıkları arasında bazı ilişkiler görüldü. Bu tür çalışmalar sebep-sonuç kanıtlamaz; zaten daha riskli durumdaki kişiler daha çok tatlandırıcı kullanıyor olabilir. DSÖ de bu öneriyi "koşullu" olarak niteledi.
 
@@ -46,8 +47,8 @@ Sebep, çalışmaların toplu değerlendirmesinde tatlandırıcıların yetişki
 
 Temmuz 2023'te iki ayrı karar aynı gün açıklandı:
 
-- **IARC** (Uluslararası Kanser Araştırma Ajansı) aspartamı "insanlarda muhtemelen kanserojen" grubuna, yani **2B** grubuna koydu. Bu grup, kanıtın sınırlı olduğu maddeleri içerir. IARC bir maddenin *ne kadar* riskli olduğunu değil, risk olup olamayacağına dair kanıtın gücünü değerlendirir.
-- **JECFA** (FAO ve DSÖ'nün ortak uzman komitesi) günlük kabul edilebilir alımı değiştirmedi: **vücut ağırlığının kilosu başına 40 mg.** 70 kiloluk bir yetişkin için bu sınıra ulaşmak, günde 9-14 kutu diyet içecek gerektirir (içeceğin aspartam miktarına göre).
+- **IARC** (Uluslararası Kanser Araştırma Ajansı) aspartamı "insanlarda olası kanserojen" grubuna, yani **2B** grubuna koydu. Bu grup, kanıtın sınırlı olduğu maddeleri içerir. IARC bir maddenin *ne kadar* riskli olduğunu değil, risk olup olamayacağına dair kanıtın gücünü değerlendirir.
+- **JECFA** (FAO ve DSÖ'nün ortak uzman komitesi) günlük kabul edilebilir alımı değiştirmedi: **vücut ağırlığının kilosu başına 40 mg.** 70 kiloluk bir yetişkin için bu sınıra ulaşmak, günde 9-14 kutu diyet içecek gerektirir (içeceğin aspartam miktarına göre) ([DSÖ/IARC/JECFA: aspartam](https://www.who.int/news/item/14-07-2023-aspartame-hazard-and-risk-assessment-results-released)).
 
 Yani normal miktarda diyet içecek içen biri için yeni bir alarm yok. Ama araştırmalar sürüyor.
 

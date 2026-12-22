@@ -1,6 +1,6 @@
 title: Is Honey Better Than Sugar? An Honest, Numbers-First Answer
 seotitle: Is Honey Better Than Sugar? What the Numbers Say
-description: Is honey healthier than sugar? A plain comparison of calories, sugar, sweetness and nutrients per spoon, what health bodies say about honey, and when it makes sense to use it.
+description: Spoon for spoon, honey has more sugar and calories than table sugar, and only tiny amounts of nutrients. A plain comparison, and when honey makes sense.
 slug: is-honey-better-than-sugar
 date: 2026-11-20
 keyword: is honey better than sugar

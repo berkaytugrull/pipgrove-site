@@ -1,7 +1,7 @@
 lang: pt
 title: Como substituir o açúcar: trocas práticas para o café, o bolo e a sobremesa
 seotitle: Como Substituir o Açúcar: 12 Trocas Práticas no Dia a Dia
-description: Como substituir o açúcar no café, no suco, nas receitas e na sobremesa com fruta, especiarias e ajuste do paladar. E o que dizer de mel, mascavo e adoçantes.
+description: Como substituir o açúcar no café, no suco e nas receitas com fruta, especiarias e ajuste do paladar. E o que dizer de mel, mascavo e adoçantes.
 slug: como-substituir-o-acucar
 date: 2026-11-19
 keyword: como substituir o açúcar
