@@ -1,7 +1,7 @@
 lang: pt
 title: Refrigerante zero faz mal? O que se sabe sobre adoçante, acidez e cafeína
 seotitle: Refrigerante Zero Faz Mal? O Que os Estudos Dizem
-description: Refrigerante zero faz mal? Veja quanto açúcar ele evita, o que a OMS diz sobre adoçantes, o efeito da acidez nos dentes, a cafeína e como usar o zero como ponte para beber menos refrigerante.
+description: Refrigerante zero faz mal? Quanto açúcar ele evita, o que a OMS diz sobre adoçantes, a acidez nos dentes e como usá-lo como ponte para beber menos.
 slug: refrigerante-zero-faz-mal
 date: 2026-11-30
 keyword: refrigerante zero faz mal

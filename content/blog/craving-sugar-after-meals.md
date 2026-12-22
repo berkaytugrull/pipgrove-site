@@ -1,6 +1,6 @@
 title: Craving Sugar After Meals? Why It Happens and 9 Things That Help
 seotitle: Craving Sugar After Meals: Why It Happens and What Helps
-description: Full but still want something sweet? The common reasons people crave sugar after meals, and 9 calm, practical ways to make the after-dinner sweet tooth quieter.
+description: Full but still want something sweet? Why sugar cravings hit after meals, and 9 calm, practical ways to make the after-dinner sweet tooth quieter.
 slug: craving-sugar-after-meals
 date: 2026-11-15
 keyword: craving sugar after meals

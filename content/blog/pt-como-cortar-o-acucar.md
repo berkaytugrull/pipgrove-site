@@ -1,7 +1,7 @@
 lang: pt
 title: Como cortar o açúcar sem sofrer: um plano em 4 semanas
 seotitle: Como Cortar o Açúcar: Plano Simples em 4 Semanas
-description: Como cortar ou diminuir o açúcar aos poucos, começando pelas bebidas, com trocas fáceis para o café, o lanche e a sobremesa. Sem dieta radical e sem culpa.
+description: Como cortar o açúcar aos poucos, começando pelas bebidas, com trocas fáceis para o café, o lanche e a sobremesa. Sem dieta radical e sem culpa.
 slug: como-cortar-o-acucar
 date: 2026-11-18
 keyword: como cortar o açúcar

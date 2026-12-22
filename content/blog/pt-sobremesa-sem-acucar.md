@@ -1,7 +1,7 @@
 lang: pt
 title: Sobremesa sem açúcar: 12 ideias fáceis com fruta, cacau e iogurte
 seotitle: Sobremesa sem Açúcar: 12 Ideias Fáceis e Gostosas
-description: Ideias de sobremesa sem açúcar adicionado para o dia a dia: fruta assada, sorvete de banana, mousse de cacau, pudim de chia e mais, com dicas para o paladar se acostumar.
+description: Sobremesas sem açúcar adicionado para o dia a dia: fruta assada, sorvete de banana, mousse de cacau e pudim de chia, com dicas para o paladar.
 slug: sobremesa-sem-acucar
 date: 2026-11-20
 keyword: sobremesa sem açúcar

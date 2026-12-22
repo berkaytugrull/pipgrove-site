@@ -1,7 +1,7 @@
 lang: pt
 title: Frutas com menos açúcar: lista prática e quanto açúcar tem cada uma
 seotitle: Frutas com Menos Açúcar: Lista com Gramas por Porção
-description: Quais frutas têm menos açúcar, com uma tabela de gramas por 100 g e por porção, o que muda entre fruta inteira, suco e fruta seca, e como usar a fruta quando bate a vontade de doce.
+description: Abacate, limão, morango, amora e framboesa estão entre as frutas com menos açúcar. Tabela em gramas por 100 g e por porção, e fruta vs suco.
 slug: frutas-com-menos-acucar
 date: 2026-11-29
 keyword: frutas com menos açúcar

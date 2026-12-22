@@ -1,7 +1,7 @@
 lang: tr
 title: Şekersiz çay: Çaya şeker atmayı adım adım bırakmanın yolu
 seotitle: Şekersiz Çay: Çaya Şekeri Adım Adım Bırakma Rehberi
-description: Çaya atılan küp şekerler günde ne kadar ediyor, şekersiz çaya geçmek için adım adım plan, damak alışması ne kadar sürer, tatlandırıcı ve demleme ipuçları.
+description: Günde 6 bardak çayı ikişer küp şekerle içmek yaklaşık 36 g şeker eder. Şekersiz çaya adım adım geçiş planı ve damağın ne kadar sürede alıştığı.
 slug: sekersiz-cay
 date: 2026-11-29
 keyword: şekersiz çay

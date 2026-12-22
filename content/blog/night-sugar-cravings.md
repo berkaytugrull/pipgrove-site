@@ -1,6 +1,6 @@
 title: Night Sugar Cravings: Why They Happen and How to Stop Them
 seotitle: Night Sugar Cravings: Why They Happen and What Helps
-description: Why sugar cravings get stronger in the evening, from tiredness and stress to the after-dinner dessert habit, and a simple evening routine that makes them quieter.
+description: Evening sugar cravings come from tiredness, stress and the after-dinner dessert habit. Why they get stronger at night and a simple routine to quiet them.
 slug: night-sugar-cravings
 date: 2026-11-11
 keyword: night sugar cravings

@@ -1,6 +1,6 @@
 title: How Much Sugar Is in Wine? Red, White, Sparkling and Sweet Wines Compared
 seotitle: How Much Sugar in Wine? About 1 g per Glass if Dry
-description: How much sugar is in a glass of wine, from dry red and white to prosecco, moscato and port, how to read brut and extra dry labels, and why most of the calories in wine come from alcohol, not sugar.
+description: A 5 oz glass of dry red or white wine has about 1 g of sugar; moscato and port can have 10 g or more. How to read brut and extra dry labels.
 slug: how-much-sugar-in-wine
 date: 2026-11-25
 keyword: how much sugar in wine

@@ -1,6 +1,6 @@
 title: How Much Sugar Is in Sprite? Cans and Bottles, in Grams and Cubes
 seotitle: How Much Sugar in Sprite? 38 g in a 12 oz Can
-description: How much sugar is in Sprite by can and bottle size, how it compares with Coke, what is in Sprite Zero, and simple ways to drink less of it without feeling deprived.
+description: A 12 oz can of Sprite has 38 g of sugar, about 10 cubes. Every can and bottle size, how it compares with Coke, and what is in Sprite Zero.
 slug: how-much-sugar-in-sprite
 date: 2026-11-28
 keyword: how much sugar in sprite

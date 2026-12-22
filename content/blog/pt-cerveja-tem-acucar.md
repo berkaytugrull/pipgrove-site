@@ -1,7 +1,7 @@
 lang: pt
 title: Cerveja tem açúcar? Pilsen, sem álcool, drinks prontos e sidra comparados
 seotitle: Cerveja tem açúcar? Quase nada, mas veja as exceções
-description: Cerveja tem açúcar? Veja quanto açúcar tem a cerveja comum, a puro malte e a sem álcool, por que ela tem carboidrato mas quase nenhum açúcar, e quais bebidas da geladeira são as mais doces.
+description: Uma lata de 350 ml de cerveja comum tem, em geral, de 0 a 1 g de açúcar. Puro malte e sem álcool comparadas, e por que ela tem carboidrato.
 slug: cerveja-tem-acucar
 date: 2026-11-26
 keyword: cerveja tem açúcar

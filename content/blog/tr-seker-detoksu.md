@@ -1,7 +1,7 @@
 lang: tr
 title: Şeker detoksu nasıl yapılır? 7 günlük sade plan (kontrol listesiyle)
 seotitle: Şeker Detoksu Nasıl Yapılır? 7 Günlük Sade Plan
-description: Şeker detoksu ne demek, gerçekten işe yarar mı, ilk günlerde neler hissedilir? Her gün tek küçük adımla 7 günlük şeker detoksu planı ve işaretleyebileceğin kontrol listesi.
+description: Şeker detoksu ne demek, işe yarar mı, ilk günlerde neler hissedilir? Her gün tek küçük adımla 7 günlük plan ve işaretleyebileceğin kontrol listesi.
 slug: seker-detoksu
 date: 2026-11-13
 keyword: şeker detoksu

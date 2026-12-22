@@ -1,6 +1,6 @@
 title: Brown Sugar vs White Sugar: Is Brown Sugar Actually Healthier?
 seotitle: Brown Sugar vs White Sugar: Is One Healthier?
-description: Brown sugar vs white sugar, compared honestly: how each is made, calories and minerals per teaspoon, blood sugar, baking differences, and whether raw sugars like turbinado or muscovado are any better.
+description: Brown sugar is white sugar with a little molasses: nearly the same calories, only traces of minerals. Side by side per teaspoon, plus raw sugars.
 slug: brown-sugar-vs-white-sugar
 date: 2026-11-21
 keyword: brown sugar vs white sugar

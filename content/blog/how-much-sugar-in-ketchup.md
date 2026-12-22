@@ -1,6 +1,6 @@
 title: How Much Sugar Is in Ketchup? Plus BBQ Sauce and Other Condiments
 seotitle: How Much Sugar in Ketchup? About 4 g per Tablespoon
-description: How much sugar is in ketchup per tablespoon, per packet and per bottle, how it compares with BBQ sauce, sweet chili and other condiments, and how to find a lower sugar ketchup on the label.
+description: Regular ketchup has about 4 g of sugar per tablespoon, roughly one sugar cube, mostly added. Per packet and bottle, vs BBQ sauce, and lower-sugar picks.
 slug: how-much-sugar-in-ketchup
 date: 2026-11-24
 keyword: how much sugar in ketchup

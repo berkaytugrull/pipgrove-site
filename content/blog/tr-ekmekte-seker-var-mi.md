@@ -1,7 +1,7 @@
 lang: tr
 title: Ekmekte şeker var mı? Beyaz ekmek, tost ekmeği ve tam buğday karşılaştırması
 seotitle: Ekmekte Şeker Var mı? Etikette Nereye Bakmalı
-description: Ekmekte şeker var mı, varsa ne kadar? Somun, tost ekmeği, tam buğday ve simitteki şeker; nişastanın vücutta neye dönüştüğü, etikette eklenmiş şekeri bulma ve ekmeği daha dengeli yemenin yolları.
+description: Ekmekte az şeker var: bir dilimde genellikle 1-2 gramı geçmez. Asıl karbonhidrat nişasta, sindirimde glikoza döner. Tost ekmeği, tam buğday ve simit.
 slug: ekmekte-seker-var-mi
 date: 2026-11-24
 keyword: ekmekte şeker var mı

@@ -1,7 +1,7 @@
 lang: pt
 title: Iogurte sem açúcar: quanto açúcar tem o iogurte e como escolher no mercado
 seotitle: Iogurte Sem Açúcar: Como Escolher no Mercado
-description: Iogurte natural tem açúcar? Veja quanto açúcar têm o iogurte natural, o grego e os de fruta, a diferença entre iogurte e bebida láctea e como achar um iogurte sem açúcar adicionado no rótulo.
+description: Iogurte natural tem cerca de 4 a 6 g de açúcar por 100 g, todo lactose; os de fruta costumam ter o dobro. Como achar iogurte sem açúcar no rótulo.
 slug: iogurte-sem-acucar
 date: 2026-11-23
 keyword: iogurte sem açúcar

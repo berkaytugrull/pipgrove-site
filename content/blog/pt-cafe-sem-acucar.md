@@ -1,7 +1,7 @@
 lang: pt
 title: Café sem açúcar: como se acostumar em 4 semanas (sem sofrer)
 seotitle: Café Sem Açúcar: Como Se Acostumar em 4 Semanas
-description: Como começar a tomar café sem açúcar aos poucos, quanto açúcar vai no cafezinho ao longo do dia, por que o paladar muda e truques de preparo que deixam o café menos amargo.
+description: Dá para se acostumar com café sem açúcar. Como reduzir aos poucos, quanto açúcar vai no cafezinho do dia e truques de preparo que deixam o café menos amargo.
 slug: cafe-sem-acucar
 date: 2026-12-01
 keyword: café sem açúcar

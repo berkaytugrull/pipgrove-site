@@ -1,7 +1,7 @@
 lang: pt
 title: Adoçante faz mal? O que a ciência diz sobre aspartame, sucralose e estévia
 seotitle: Adoçante Faz Mal? O Que a OMS e os Estudos Dizem
-description: Adoçante faz mal? Veja os tipos de adoçante, o que a OMS recomendou em 2023, o caso do aspartame, quem precisa de cuidado e como usar o adoçante como ponte para menos doce.
+description: Nas quantidades do dia a dia, adoçantes aprovados não são considerados perigosos, mas não são mágicos. O que a OMS disse em 2023 e o caso do aspartame.
 slug: adocante-faz-mal
 date: 2026-11-22
 keyword: adoçante faz mal

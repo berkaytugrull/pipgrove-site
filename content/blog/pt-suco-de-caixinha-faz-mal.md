@@ -1,7 +1,7 @@
 lang: pt
 title: Suco de caixinha faz mal? Integral, néctar e refresco comparados
 seotitle: Suco de caixinha faz mal? Integral, néctar e açúcar
-description: Suco de caixinha faz mal? Veja a diferença entre suco integral, néctar, refresco e suco em pó, quanto açúcar tem em cada copo, como ler o rótulo e a lupa e quanto suco faz sentido no dia a dia.
+description: Um copo de 200 ml de suco de caixinha costuma ter 4 a 6 cubos de açúcar. Integral, néctar, refresco e suco em pó comparados, e como ler o rótulo.
 slug: suco-de-caixinha-faz-mal
 date: 2026-11-25
 keyword: suco de caixinha faz mal

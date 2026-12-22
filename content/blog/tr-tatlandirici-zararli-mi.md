@@ -1,7 +1,7 @@
 lang: tr
 title: Tatlandırıcı zararlı mı? Aspartam, sukraloz, stevia ve diğerleri
 seotitle: Tatlandırıcı Zararlı mı? Bilimin Söyledikleri, Sade Dille
-description: Tatlandırıcı zararlı mı? DSÖ'nün 2023 önerisi, aspartam kararı, stevia ve şeker alkolleri hakkında bilinenler ve tatlandırıcıyı şekeri bırakırken nasıl kullanabileceğin.
+description: Tatlandırıcı zararlı mı? DSÖ'nün 2023 önerisi, aspartam kararı, stevia ve şeker alkolleri hakkında bilinenler ve şekeri bırakırken nasıl kullanılır.
 slug: tatlandirici-zararli-mi
 date: 2026-11-19
 keyword: tatlandırıcı zararlı mı

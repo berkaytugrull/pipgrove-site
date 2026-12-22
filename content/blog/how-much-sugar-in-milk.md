@@ -1,6 +1,6 @@
 title: How Much Sugar Is in Milk? Dairy, Chocolate and Plant Milks Compared
 seotitle: How Much Sugar Is in Milk? Whole, Skim, Oat and More
-description: How much sugar is in milk, per cup: whole, skim, lactose-free, chocolate milk and plant milks, in grams and sugar cubes. Plus what lactose is and whether milk sugar counts as added sugar.
+description: A cup of plain milk has about 12 g of sugar, all lactose, none added. Whole, skim, lactose-free, chocolate and plant milks compared in grams and cubes.
 slug: how-much-sugar-in-milk
 date: 2026-11-22
 keyword: how much sugar in milk
