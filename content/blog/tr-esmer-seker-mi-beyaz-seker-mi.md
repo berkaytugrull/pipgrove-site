@@ -1,7 +1,7 @@
 lang: tr
 title: Esmer şeker mi beyaz şeker mi? Farkları, kalorisi ve hangisi daha iyi
 seotitle: Esmer Şeker mi Beyaz Şeker mi? Gerçek Fark Ne?
-description: Esmer şeker mi beyaz şeker mi daha sağlıklı? Nasıl üretildikleri, bir çay kaşığında kalori ve mineral farkı, esmer şekerin zararları, etiketteki ipuçları ve şekeri azaltmak için gerçekten işe yarayan yollar.
+description: Esmer ve beyaz şeker arasındaki fark çok küçük: ikisi de neredeyse tamamen sakarozdur, kalorileri hemen hemen aynıdır. Çay kaşığı başına karşılaştırma.
 slug: esmer-seker-mi-beyaz-seker-mi
 date: 2026-11-25
 keyword: esmer şeker mi beyaz şeker mi

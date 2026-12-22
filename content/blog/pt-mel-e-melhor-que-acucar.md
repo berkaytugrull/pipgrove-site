@@ -1,7 +1,7 @@
 lang: pt
 title: Mel é melhor que açúcar? Uma comparação honesta, colher por colher
 seotitle: Mel é Melhor que Açúcar? A Comparação Honesta
-description: Mel ou açúcar: qual é melhor? Compare calorias, açúcar e doçura por colher, veja como a OMS trata o mel, quando trocar faz sentido e por que bebês com menos de 1 ano não devem comer mel.
+description: Mel é um pouco diferente do açúcar, não muito melhor: para o corpo, os dois são açúcar. Calorias e doçura por colher e o que a OMS diz.
 slug: mel-e-melhor-que-acucar
 date: 2026-11-24
 keyword: mel é melhor que açúcar

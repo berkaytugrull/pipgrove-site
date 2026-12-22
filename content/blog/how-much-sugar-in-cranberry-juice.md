@@ -1,6 +1,6 @@
 title: How Much Sugar Is in Cranberry Juice? Cocktail, 100% and Pure Compared
 seotitle: How Much Sugar Is in Cranberry Juice? ~28 g per Glass
-description: A typical 8 oz glass of cranberry juice cocktail has about 28 g of sugar, roughly 7 cubes. See how cocktail, 100% juice blends, light and pure cranberry juice compare.
+description: An 8 oz glass of cranberry juice cocktail has about 28 g of sugar, roughly 7 cubes. Cocktail, 100% juice blends, light and pure juice compared.
 slug: how-much-sugar-in-cranberry-juice
 date: 2026-12-01
 keyword: how much sugar in cranberry juice

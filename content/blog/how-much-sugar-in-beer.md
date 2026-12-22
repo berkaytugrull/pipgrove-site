@@ -1,6 +1,6 @@
 title: How Much Sugar Is in Beer? Regular, Light, Non-Alcoholic and Hard Seltzer
 seotitle: How Much Sugar in Beer? Usually 0 to 1 g per Can
-description: Does beer have sugar? How much sugar is in regular, light and non-alcoholic beer, why beer still has carbs, and how hard cider, hard lemonade and seltzer compare, in grams and sugar cubes.
+description: A 12 oz can of regular or light beer usually has 0 to 1 g of sugar. Carbs, non-alcoholic beer, hard cider and seltzer compared in grams and sugar cubes.
 slug: how-much-sugar-in-beer
 date: 2026-11-26
 keyword: how much sugar in beer

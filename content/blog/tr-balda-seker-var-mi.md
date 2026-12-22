@@ -1,7 +1,7 @@
 lang: tr
 title: Balda şeker var mı? Bir kaşık balda kaç gram şeker olduğu ve bilmen gerekenler
 seotitle: Balda Şeker Var mı? 1 Yemek Kaşığında ~17 g
-description: Balda şeker var mı, bir çay kaşığı ve bir yemek kaşığı balda kaç gram şeker bulunur, bal şekerden daha mı sağlıklı, kan şekerini yükseltir mi ve günlük şeker sınırına nasıl girer?
+description: Evet: balın yaklaşık beşte dördü şekerdir. Bir yemek kaşığı balda yaklaşık 17 g şeker, yani 4 küp var. Bal şekerden sağlıklı mı, kan şekerini yükseltir mi?
 slug: balda-seker-var-mi
 date: 2026-11-26
 keyword: balda şeker var mı

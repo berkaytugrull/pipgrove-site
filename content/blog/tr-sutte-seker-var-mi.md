@@ -1,7 +1,7 @@
 lang: tr
 title: Sütte şeker var mı? Laktoz, kakaolu süt ve bitki sütleri
 seotitle: Sütte Şeker Var mı? Bir Bardak Sütte Kaç Gram Şeker
-description: Sütte şeker var mı, varsa ne kadar? Bir bardak sütteki laktoz, kakaolu süt, ayran, kefir ve yulaf sütü karşılaştırması, etikette eklenmiş şekeri bulma ve kolay değişiklikler.
+description: Evet, ama eklenmiş değil: sade sütte 100 ml'de yaklaşık 4,7 g laktoz var. Kakaolu süt, ayran, kefir ve yulaf sütü karşılaştırması ve etiket okuma.
 slug: sutte-seker-var-mi
 date: 2026-11-22
 keyword: sütte şeker var mı

@@ -1,6 +1,6 @@
 title: How Much Sugar Is in an Apple? By Size, Variety and vs. Apple Juice
 seotitle: How Much Sugar in an Apple? About 19 g in a Medium One
-description: How much sugar is in an apple by size and variety, why apple sugar is not the same as added sugar, how an apple compares with apple juice and applesauce, and when to pay closer attention.
+description: A medium apple has about 19 g of sugar, all natural, with fiber. Sugar by apple size and variety, and how it compares with apple juice and applesauce.
 slug: how-much-sugar-in-an-apple
 date: 2026-11-29
 keyword: how much sugar in an apple

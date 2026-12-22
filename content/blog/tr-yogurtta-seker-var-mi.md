@@ -1,7 +1,7 @@
 lang: tr
 title: Yoğurtta şeker var mı? Sade, süzme ve meyveli yoğurt karşılaştırması
 seotitle: Yoğurtta Şeker Var mı? Sade ve Meyveli Yoğurt
-description: Yoğurtta şeker var mı, varsa ne kadar? Sade yoğurt, süzme yoğurt, meyveli yoğurt, ayran ve kefirdeki şeker; etikette eklenmiş şekeri bulma ve sade yoğurdu tatlandırmanın kolay yolları.
+description: Sade yoğurtta 100 gramda 3-5 g şeker var, sütten gelen laktoz. Meyveli yoğurtta iki üç katı, çoğu eklenmiş. Süzme, ayran, kefir ve etiket okuma.
 slug: yogurtta-seker-var-mi
 date: 2026-11-23
 keyword: yoğurtta şeker var mı

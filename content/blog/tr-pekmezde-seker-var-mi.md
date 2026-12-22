@@ -1,7 +1,7 @@
 lang: tr
 title: Pekmezde şeker var mı? Bir kaşık pekmezde kaç gram şeker olduğu
 seotitle: Pekmezde Şeker Var mı? 1 Yemek Kaşığında ~13 g
-description: Pekmezde şeker var mı, bir çay kaşığı ve bir yemek kaşığı pekmezde kaç gram şeker bulunur, şekerden farkı ne, kan şekerini yükseltir mi ve günlük şeker sınırına nasıl girer?
+description: Evet, pekmezin büyük kısmı şekerdir: bir yemek kaşığında yaklaşık 13 g şeker var. Şekerden farkı ne, kan şekerini yükseltir mi, günde ne kadar?
 slug: pekmezde-seker-var-mi
 date: 2026-11-27
 keyword: pekmezde şeker var mı

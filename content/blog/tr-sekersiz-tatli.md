@@ -1,7 +1,7 @@
 lang: tr
 title: Şekersiz tatlı: meyveyle, kakaoyla ve yoğurtla 12 kolay fikir
 seotitle: Şekersiz Tatlı: 12 Kolay ve Gerçekten Lezzetli Fikir
-description: Eklenmiş şeker olmadan yapılan şekersiz tatlı fikirleri: fırında ayva, muzlu dondurma, kakaolu muhallebi, chia puding ve daha fazlası. Damak zevkini yavaş yavaş alıştırma ipuçlarıyla.
+description: Eklenmiş şeker olmadan şekersiz tatlı fikirleri: fırında ayva, muzlu dondurma, kakaolu muhallebi, chia puding. Damağı yavaş yavaş alıştırma ipuçları.
 slug: sekersiz-tatli
 date: 2026-11-20
 keyword: şekersiz tatlı

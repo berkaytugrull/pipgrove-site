@@ -1,7 +1,7 @@
 lang: tr
 title: Şeker nasıl bırakılır? Kendini zorlamadan 4 aşamada şekeri azaltmak
 seotitle: Şeker Nasıl Bırakılır? 4 Aşamada Adım Adım Rehber
-description: Şekeri bırakmak için yasak listesi değil, aşama aşama bir yol: önce kaynakları bul, sonra içecekleri değiştir, öğünleri düzenle ve kriz anlarını planla. Hesaplayıcıyla birlikte.
+description: Şekeri bırakmak için yasak listesi değil, aşama aşama yol: kaynakları bul, içecekleri değiştir, öğünleri düzenle, kriz anlarını planla. Hesaplayıcıyla.
 slug: seker-nasil-birakilir
 date: 2026-11-16
 keyword: şeker nasıl bırakılır

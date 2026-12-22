@@ -1,7 +1,7 @@
 lang: tr
 title: Yemekten sonra tatlı isteği: neden olur, nasıl azalır?
 seotitle: Yemekten Sonra Tatlı İsteği: Neden Olur, Nasıl Azalır?
-description: Doyduğun halde yemekten sonra neden tatlı canın çeker? Yemek sonrası tatlı isteğinin yaygın sebepleri ve suçluluk duymadan uygulayabileceğin 8 basit öneri.
+description: Doyduğun halde yemekten sonra neden tatlı canın çeker? Yaygın sebepler ve suçluluk duymadan uygulayabileceğin 8 basit öneri.
 slug: yemekten-sonra-tatli-istegi
 date: 2026-11-14
 keyword: yemekten sonra tatlı isteği

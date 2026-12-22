@@ -1,6 +1,6 @@
 title: What to Eat When You Crave Sugar: 20 Healthy Snacks and Fruits
 seotitle: What to Eat When Craving Sugar: 20 Healthy Snacks
-description: Healthy snacks and fruits that satisfy a sugar craving with little or no added sugar, sorted by what you are really craving: sweet, chocolate, crunchy or creamy.
+description: Snacks and fruits that satisfy a sugar craving with little or no added sugar, sorted by what you really want: sweet, chocolate, crunchy or creamy.
 slug: what-to-eat-when-craving-sugar
 date: 2026-11-11
 keyword: what to eat when craving sugar

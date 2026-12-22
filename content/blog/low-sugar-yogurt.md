@@ -1,6 +1,6 @@
 title: Low Sugar Yogurt: How Much Sugar Is in Yogurt and How to Pick One
 seotitle: Low Sugar Yogurt: How Much Sugar Is in Yogurt?
-description: How much sugar is in yogurt, from plain and Greek to fruit-flavored cups, in grams and sugar cubes. How to read the label, what counts as low sugar yogurt, and easy ways to sweeten plain yogurt.
+description: Plain yogurt has about 4 to 12 g of sugar per cup, all lactose; flavored cups often have 12 to 25 g. How to read the label and pick a low sugar yogurt.
 slug: low-sugar-yogurt
 date: 2026-11-23
 keyword: low sugar yogurt

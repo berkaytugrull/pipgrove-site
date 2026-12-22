@@ -1,7 +1,7 @@
 lang: pt
 title: Açúcar mascavo faz mal? Mascavo, demerara e refinado comparados
 seotitle: Açúcar mascavo faz mal? Comparado ao demerara e branco
-description: Açúcar mascavo faz mal ou é mais saudável? Veja como mascavo, demerara, cristal e refinado são feitos, o que muda em calorias e minerais por colher e quanto cabe no limite diário da OMS.
+description: Açúcar mascavo não é vilão nem saudável: é açúcar com um pouco de melaço. Mascavo, demerara, cristal e refinado comparados em calorias e minerais.
 slug: acucar-mascavo-faz-mal
 date: 2026-11-21
 keyword: açúcar mascavo faz mal

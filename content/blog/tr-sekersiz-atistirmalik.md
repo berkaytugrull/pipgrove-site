@@ -1,7 +1,7 @@
 lang: tr
 title: Şekersiz atıştırmalık: evde, işte ve yolda 20 pratik fikir
 seotitle: Şekersiz Atıştırmalık: 20 Pratik ve Doyurucu Fikir
-description: Eklenmiş şeker olmadan şekersiz atıştırmalık fikirleri: tuzlu ve tatlı seçenekler, ofis çekmecesi ve çanta için hazırlıklar, hazır paketli ürünlerde etikete nasıl bakılır.
+description: Eklenmiş şeker olmadan atıştırmalık fikirleri: tuzlu ve tatlı seçenekler, ofis çekmecesi ve çanta için hazırlık, paketli üründe etikete nasıl bakılır.
 slug: sekersiz-atistirmalik
 date: 2026-11-21
 keyword: şekersiz atıştırmalık

@@ -1,7 +1,7 @@
 lang: tr
 title: Hurma şekeri yükseltir mi? Bir tane hurmada kaç gram şeker var
 seotitle: Hurma Şekeri Yükseltir mi? 1 İri Hurmada ~16 g Şeker
-description: Hurma kan şekerini yükseltir mi, bir tane küçük ve iri hurmada kaç gram şeker var, glisemik indeksi ne, günde kaç tane yenir ve hurmayı daha dengeli yemenin yolları.
+description: Evet, hurma kan şekerini yükseltir: iri bir Medjool hurmada yaklaşık 16 g şeker var. Glisemik indeksi, günde kaç tane yenir ve dengeli yeme yolları.
 slug: hurma-sekeri-yukseltir-mi
 date: 2026-11-28
 keyword: hurma şekeri yükseltir mi
