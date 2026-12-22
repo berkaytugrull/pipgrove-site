@@ -3,6 +3,7 @@ seotitle: How Much Sugar in Pepsi? 41 g in a 12 oz Can
 description: Pepsi has 41 g of sugar in a 12 oz can and 69 g in a 20 oz bottle. See every size in sugar cubes, Pepsi vs Coke, Pepsi Zero Sugar and easy ways to cut back.
 slug: how-much-sugar-in-pepsi
 date: 2026-12-16
+updated: 2026-12-22
 keyword: how much sugar in pepsi
 image: /assets/art/pip_encourage.webp
 faq: How much sugar is in a can of Pepsi? | A 12 fl oz can of regular Pepsi has 41 grams of sugar on its US label, all of it added sugar. That is about 10 sugar cubes, and more than the 36 grams a day the American Heart Association suggests for most men.
@@ -14,7 +15,7 @@ faq: Does Pepsi Zero Sugar have sugar? | Pepsi Zero Sugar and Diet Pepsi have 0 
 
 Pepsi is one of those drinks that rarely feels like a big decision. It comes with the pizza, it is in the office fridge, it is the default at a lot of restaurants and stadiums. That is exactly why it helps to know what is in the can.
 
-The short answer: **a 12 oz can of Pepsi has 41 grams of sugar.** That is about 10 sugar cubes, a little more than a can of Coke, and more than a full day's suggested added sugar for most adults.
+The short answer: **a 12 oz can of Pepsi has 41 grams of sugar ([USDA: Pepsi 12 oz](https://fdc.nal.usda.gov/food-details/2653655/nutrients)).** That is about 10 sugar cubes, a little more than a can of Coke, and more than a full day's suggested added sugar for most adults.
 
 ## How much sugar is in Pepsi? The numbers by size
 
@@ -52,7 +53,7 @@ Other popular sodas land in the same range per 12 oz can: Dr Pepper 39 g, Sprite
 
 ## What kind of sugar is in Pepsi?
 
-Regular Pepsi in the US is sweetened with **high fructose corn syrup**. Pepsi has also sold versions made with cane sugar, such as the bottles labeled "made with real sugar", and in many other countries Pepsi uses sugar or a mix of sweeteners.
+Regular Pepsi in the US is sweetened with **high fructose corn syrup** ([USDA: Pepsi ingredients](https://fdc.nal.usda.gov/food-details/2653783/nutrients)). Pepsi has also sold versions made with cane sugar, such as the bottles labeled "made with real sugar", and in many other countries Pepsi uses sugar or a mix of sweeteners.
 
 A cane sugar version is not a lower-sugar option. The grams per can stay in the same range, because the recipe swaps one sweetener for another rather than using less. High fructose corn syrup and table sugar are both roughly half glucose and half fructose, so for daily limits the amount matters far more than the type.
 
@@ -60,7 +61,7 @@ Flavors such as Wild Cherry, Vanilla or seasonal editions have their own recipes
 
 ## Pepsi and your daily sugar limit
 
-The American Heart Association suggests at most about 25 g of added sugar a day for most women and 36 g for most men. The World Health Organization suggests keeping free sugars under 10% of daily calories, and ideally closer to 5%. For a typical adult that is roughly 25 to 50 g a day.
+The American Heart Association suggests at most about 25 g of added sugar a day for most women and 36 g for most men ([AHA](https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/sugar/added-sugars)). The World Health Organization suggests keeping free sugars under 10% of daily calories, and ideally closer to 5% ([WHO](https://www.who.int/news/item/04-03-2015-who-calls-on-countries-to-reduce-sugars-intake-among-adults-and-children)). For a typical adult that is roughly 25 to 50 g a day.
 
 Put next to those numbers:
 

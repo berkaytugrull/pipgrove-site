@@ -4,6 +4,7 @@ seotitle: Şekersiz Çay: Çaya Şekeri Adım Adım Bırakma Rehberi
 description: Günde 6 bardak çayı ikişer küp şekerle içmek yaklaşık 36 g şeker eder. Şekersiz çaya adım adım geçiş planı ve damağın ne kadar sürede alıştığı.
 slug: sekersiz-cay
 date: 2026-11-29
+updated: 2026-12-22
 keyword: şekersiz çay
 image: /assets/art/pip_encourage.webp
 faq: Çaya atılan şeker günde ne kadar eder? | Bir küp şeker markaya göre yaklaşık 2,5 ile 4 gram arasındadır. Günde 6 bardak çayı ikişer küple içen biri yaklaşık 36 gram şeker alır; bu, Dünya Sağlık Örgütü'nün ideal günlük 25 gram serbest şeker sınırının üzerindedir.
@@ -32,7 +33,7 @@ Aşağıdan kendi alışkanlığına en yakın olanı seç, küplerle gör:
 
 <div class="tool" data-tool="drink-cubes" data-set="cay" data-lang="tr"></div>
 
-DSÖ, serbest şekerin (eklenen şeker, bal, şurup ve meyve suları) günlük enerjinin %10'undan az olmasını, mümkünse %5'e yaklaşmasını öneriyor. Ortalama bir yetişkin için %5 yaklaşık 25 gram demek. Yani çaydaki şeker, gün içinde yediğin tatlı, kek, meyve suyu ve gazlı içecek hiç hesaba katılmadan bu sınırı doldurabiliyor. Kendi günlük hedefini görmek istersen [günlük şeker ihtiyacı](/tr/blog/gunluk-seker-ihtiyaci/) yazımızdaki hesaplayıcıya bakabilirsin.
+DSÖ, serbest şekerin (eklenen şeker, bal, şurup ve meyve suları) günlük enerjinin %10'undan az olmasını, mümkünse %5'e yaklaşmasını öneriyor. Ortalama bir yetişkin için %5 yaklaşık 25 gram demek ([DSÖ](https://www.who.int/news/item/04-03-2015-who-calls-on-countries-to-reduce-sugars-intake-among-adults-and-children)). Yani çaydaki şeker, gün içinde yediğin tatlı, kek, meyve suyu ve gazlı içecek hiç hesaba katılmadan bu sınırı doldurabiliyor. Kendi günlük hedefini görmek istersen [günlük şeker ihtiyacı](/tr/blog/gunluk-seker-ihtiyaci/) yazımızdaki hesaplayıcıya bakabilirsin.
 
 ## Neden çaydaki şekeri bırakmak zor gelir?
 
@@ -72,7 +73,7 @@ Pratikte bu şu demek: Şekersiz çaya alıştıktan sonra eskisi gibi iki küpl
 
 ## Tatlandırıcı iyi bir ara adım mı?
 
-Bazı kişiler şekerden tatlandırıcıya, oradan sade çaya geçer. Onaylı tatlandırıcılar belirlenen miktarlarda güvenli kabul ediliyor. Ancak DSÖ 2023'te yayımladığı rehberde, şeker içermeyen tatlandırıcıların kilo kontrolü için kullanılmasını önermediğini açıkladı. Ayrıca tatlandırıcı damağın tatlıya alışkanlığını olduğu gibi bırakır.
+Bazı kişiler şekerden tatlandırıcıya, oradan sade çaya geçer. Onaylı tatlandırıcılar belirlenen miktarlarda güvenli kabul ediliyor. Ancak DSÖ 2023'te yayımladığı rehberde, şeker içermeyen tatlandırıcıların kilo kontrolü için kullanılmasını önermediğini açıkladı ([DSÖ, Mayıs 2023](https://www.who.int/news/item/15-05-2023-who-advises-not-to-use-non-sugar-sweeteners-for-weight-control-in-newly-released-guideline)). Ayrıca tatlandırıcı damağın tatlıya alışkanlığını olduğu gibi bırakır.
 
 Bu yüzden tatlandırıcı, kısa bir köprü olarak işine yarayabilir ama hedef çoğu kişi için sade çaya alışmak olmalı. Ayrıntılar için [tatlandırıcı zararlı mı](/tr/blog/tatlandirici-zararli-mi/) yazımıza bakabilirsin.
 

@@ -4,6 +4,7 @@ seotitle: Balda Şeker Var mı? 1 Yemek Kaşığında ~17 g
 description: Evet: balın yaklaşık beşte dördü şekerdir. Bir yemek kaşığı balda yaklaşık 17 g şeker, yani 4 küp var. Bal şekerden sağlıklı mı, kan şekerini yükseltir mi?
 slug: balda-seker-var-mi
 date: 2026-11-26
+updated: 2026-12-22
 keyword: balda şeker var mı
 image: /assets/art/pip_happy.webp
 faq: Balda şeker var mı? | Evet. Balın yaklaşık beşte dördü şekerdir, çoğu fruktoz ve glikoz. ABD Tarım Bakanlığı verilerine göre 100 gram balda yaklaşık 82 gram şeker var. Bir yemek kaşığı bal (yaklaşık 21 g) yaklaşık 17 gram şeker, yani 4 küp şeker eder.
@@ -18,7 +19,7 @@ Kısa cevap: **evet, balın yaklaşık beşte dördü şekerdir. Bir yemek kaş�
 
 ## Balda ne kadar şeker var?
 
-ABD Tarım Bakanlığı'nın besin veri tabanı (USDA FoodData Central), 100 gram bal için yaklaşık 82 gram şeker veriyor. Geri kalanın büyük kısmı su. Bal, toz şeker gibi sakaroz değil; ağırlıklı olarak **fruktoz ve glikozdan** oluşuyor. Türk Gıda Kodeksi Bal Tebliği de çiçek balında fruktoz ve glikoz toplamının 100 gramda en az 60 gram olmasını şart koşuyor.
+ABD Tarım Bakanlığı'nın besin veri tabanı (USDA FoodData Central), 100 gram bal için yaklaşık 82 gram şeker veriyor ([USDA: bal](https://fdc.nal.usda.gov/food-details/169640/nutrients)). Geri kalanın büyük kısmı su. Bal, toz şeker gibi sakaroz değil; ağırlıklı olarak **fruktoz ve glikozdan** oluşuyor. Türk Gıda Kodeksi Bal Tebliği de çiçek balında fruktoz ve glikoz toplamının 100 gramda en az 60 gram olmasını şart koşuyor ([Türk Gıda Kodeksi Bal Tebliği](https://www.resmigazete.gov.tr/eskiler/2020/04/20200422-13-1.pdf)).
 
 Ölçülere göre yaklaşık değerler:
 
@@ -29,7 +30,7 @@ ABD Tarım Bakanlığı'nın besin veri tabanı (USDA FoodData Central), 100 gra
 | 1 yemek kaşığı | ~21 g | ~17 g | ~4 |
 | Karşılaştırma: 1 çay kaşığı toz şeker | ~4 g | ~4 g | 1 |
 
-Bir küp şeker yaklaşık 4 gram. Kaşıklar evden eve değişir, ağzına kadar dolu bir kaşık bu değerleri kolayca aşar.
+Burada 1 küp = 4 g şeker, yaklaşık 1 çay kaşığı. Kaşıklar evden eve değişir, ağzına kadar dolu bir kaşık bu değerleri kolayca aşar.
 
 Kahvaltı tatlandırıcılarını karşılaştır:
 
@@ -39,7 +40,7 @@ Kahvaltı tatlandırıcılarını karşılaştır:
 
 Bal, toz şekerden farklı olarak eser miktarda bazı bitki bileşikleri, enzimler ve mineraller içerir. Ama bunların miktarı küçüktür ve birkaç kaşık balla anlamlı bir fayda sağlamak için çok fazla bal yemek gerekir, bu da çok fazla şeker demektir.
 
-Dünya Sağlık Örgütü, yiyecek ve içeceklere eklenen şekerlerle birlikte **bal, şurup ve meyve suyundaki şekeri de serbest şeker** olarak tanımlıyor. Serbest şekerin günlük enerjinin yüzde 10'undan az, mümkünse yüzde 5'ine yakın tutulmasını öneriyor. Bir yetişkin için bu yaklaşık 25 gram demek. Yani:
+Dünya Sağlık Örgütü, yiyecek ve içeceklere eklenen şekerlerle birlikte **bal, şurup ve meyve suyundaki şekeri de serbest şeker** olarak tanımlıyor. Serbest şekerin günlük enerjinin yüzde 10'undan az, mümkünse yüzde 5'ine yakın tutulmasını öneriyor ([DSÖ](https://www.who.int/news/item/04-03-2015-who-calls-on-countries-to-reduce-sugars-intake-among-adults-and-children)). Bir yetişkin için bu yaklaşık 25 gram demek. Yani:
 
 - Bir yemek kaşığı bal, bu 25 gramın üçte ikisine yakın.
 - Çaya her bardakta bir çay kaşığı bal koyan biri, beş bardakta yaklaşık 30 grama ulaşır.

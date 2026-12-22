@@ -3,6 +3,7 @@ seotitle: Sugar Detox: A Simple 7-Day Plan (With Checklist)
 description: A realistic 7-day sugar detox with one small step a day, what to expect as your body adjusts, and a checklist you can tick off as you go.
 slug: sugar-detox-plan
 date: 2026-11-11
+updated: 2026-12-22
 keyword: sugar detox
 image: /assets/art/pip_proud.webp
 faq: How long does a sugar detox take? | Most people notice cravings getting weaker within one to three weeks of cutting back on added sugar. A 7-day plan is a good start, and the habits you build in that week are what keep it going.
@@ -25,9 +26,9 @@ Big overnight changes fail because they ask for willpower at every meal. Small s
 
 ## The plan, day by day
 
-**Day 1: find your sources.** Read the labels of five things you eat often and look at the *Added Sugars* line. Divide by 4 to get sugar cubes. Our [daily sugar calculator](/blog/how-much-sugar-per-day/) does the maths for a whole day.
+**Day 1: find your sources.** Read the labels of five things you eat often and look at the *Added Sugars* line ([FDA: added sugars](https://www.fda.gov/food/nutrition-facts-label/added-sugars-nutrition-facts-label)). Divide by 4 to get sugar cubes. Our [daily sugar calculator](/blog/how-much-sugar-per-day/) does the maths for a whole day.
 
-**Day 2: swap your drink.** Sweet drinks are usually the biggest single source. Replace one with water, sparkling water or unsweetened tea. A can of soda alone has about [10 sugar cubes](/blog/how-much-sugar-in-coke/).
+**Day 2: swap your drink.** Sweet drinks are usually the biggest single source. Replace one with water, sparkling water or unsweetened tea. A can of soda alone has about [10 sugar cubes](/blog/how-much-sugar-in-coke/) ([Coca-Cola US](https://www.coca-cola.com/us/en/brands/coca-cola/products/original/original-taste)).
 
 **Day 3: protein breakfast.** Eggs, Greek yogurt, beans, nuts or leftovers. A breakfast with protein and fibre keeps you full longer than cereal or pastries.
 

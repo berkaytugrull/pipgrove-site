@@ -4,6 +4,7 @@ seotitle: Esmer Şeker mi Beyaz Şeker mi? Gerçek Fark Ne?
 description: Esmer ve beyaz şeker arasındaki fark çok küçük: ikisi de neredeyse tamamen sakarozdur, kalorileri hemen hemen aynıdır. Çay kaşığı başına karşılaştırma.
 slug: esmer-seker-mi-beyaz-seker-mi
 date: 2026-11-25
+updated: 2026-12-22
 keyword: esmer şeker mi beyaz şeker mi
 image: /assets/art/pip_proud.webp
 faq: Esmer şeker mi beyaz şeker mi daha sağlıklı? | Aralarındaki fark çok küçük. İkisi de neredeyse tamamen sakarozdur ve bir çay kaşığında kalorileri hemen hemen aynıdır. Esmer şekerdeki melas eser miktarda mineral getirir ama normal kullanımda bu miktarlar fark yaratmaz. Sağlık açısından önemli olan türü değil, toplam miktardır.
@@ -24,7 +25,7 @@ Kısa cevap: **esmer şeker ile beyaz şeker arasındaki fark çok küçük. İk
 - **Marketteki esmer şekerin çoğu:** Beyaz şekerin üzerine bir miktar kamış melası eklenerek yapılır. Rengi ve hafif nemli dokusu bu melastan gelir.
 - **Daha az işlenmiş kamış şekerleri:** Demerara ya da muscovado gibi şekerler, melasın bir kısmını üretim sırasında üzerinde tutar. Muscovado en koyu ve en yoğun aromalı olanıdır.
 
-Hangisi olursa olsun, ana bileşen aynı molekül: sakaroz. Esmer şeker yaklaşık yüzde 95-97 şekerdir, beyaz şeker ise yüzde 100'e yakın.
+Hangisi olursa olsun, ana bileşen aynı molekül: sakaroz. Esmer şeker yaklaşık yüzde 95-97 şekerdir, beyaz şeker ise yüzde 100'e yakın ([USDA: esmer şeker](https://fdc.nal.usda.gov/food-details/168833/nutrients)) ([USDA: toz şeker](https://fdc.nal.usda.gov/food-details/169655/nutrients)).
 
 ## Esmer şeker mi beyaz şeker mi: rakamlarla
 
@@ -44,7 +45,7 @@ Kalori farkı da pratikte yok sayılabilir. Çayına günde dört kaşık esmer 
 
 ## Esmer şeker zararlı mı?
 
-Esmer şeker, beyaz şekerden daha zararlı değil. Ama daha zararsız da değil. Dünya Sağlık Örgütü, yiyecek ve içeceklere eklenen bütün şekerleri (beyaz, esmer, kamış şekeri, bal, şurup fark etmeksizin) **serbest şeker** olarak tanımlıyor ve bunu günlük enerjinin yüzde 10'unun altında, mümkünse yüzde 5'inin altında tutmayı öneriyor. Bir yetişkin için bu yaklaşık 25 gram, yani 6 çay kaşığı demek.
+Esmer şeker, beyaz şekerden daha zararlı değil. Ama daha zararsız da değil. Dünya Sağlık Örgütü, yiyecek ve içeceklere eklenen bütün şekerleri (beyaz, esmer, kamış şekeri, bal, şurup fark etmeksizin) **serbest şeker** olarak tanımlıyor ve bunu günlük enerjinin yüzde 10'unun altında, mümkünse yüzde 5'inin altında tutmayı öneriyor. Bir yetişkin için bu yaklaşık 25 gram, yani 6 çay kaşığı demek ([DSÖ](https://www.who.int/news/item/04-03-2015-who-calls-on-countries-to-reduce-sugars-intake-among-adults-and-children)).
 
 Kendi gününe bakmak istersen şu hesaplayıcıyı kullan:
 

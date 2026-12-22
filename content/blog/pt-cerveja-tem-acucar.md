@@ -4,6 +4,7 @@ seotitle: Cerveja tem açúcar? Quase nada, mas veja as exceções
 description: Uma lata de 350 ml de cerveja comum tem, em geral, de 0 a 1 g de açúcar. Puro malte e sem álcool comparadas, e por que ela tem carboidrato.
 slug: cerveja-tem-acucar
 date: 2026-11-26
+updated: 2026-12-22
 keyword: cerveja tem açúcar
 image: /assets/art/pip_cheer.webp
 faq: Cerveja tem açúcar? | Muito pouco. Na cerveja comum, a levedura transforma quase todo o açúcar do malte em álcool durante a fermentação. Uma lata de 350 ml costuma ter de 0 a 1 g de açúcar. A cerveja tem carboidratos, mas eles são principalmente dextrinas, que não são açúcar.
@@ -27,9 +28,9 @@ Valores típicos por lata de 350 ml:
 | Cerveja sem álcool | ~2 a 15 g | até ~4 |
 | Drink pronto gaseificado (tipo ice) | ~20 g ou mais | ~5 ou mais |
 | Sidra, 350 ml | ~20 a 30 g | ~5 a 7 |
-| Para comparar: refrigerante de cola | ~37 g | ~9 |
+| Para comparar: refrigerante de cola ([USDA: refrigerante de cola](https://fdc.nal.usda.gov/food-details/174852/nutrients)) | ~37 g | ~9 |
 
-Um cubo de açúcar tem cerca de 4 g. Os valores da cerveja comum seguem a base de dados do Departamento de Agricultura dos EUA (USDA FoodData Central), que lista a cerveja comum com praticamente 0 g de açúcar. As outras linhas são valores típicos de rótulos e mudam bastante de marca para marca.
+Aqui, um cubo = 4 g de açúcar, cerca de uma colher de chá. Os valores da cerveja comum seguem a base de dados do Departamento de Agricultura dos EUA (USDA FoodData Central), que lista a cerveja comum com praticamente 0 g de açúcar ([USDA: cerveja comum](https://fdc.nal.usda.gov/food-details/168746/nutrients)). As outras linhas são valores típicos de rótulos e mudam bastante de marca para marca.
 
 Escolha uma bebida para ver os cubos:
 
@@ -59,7 +60,7 @@ Se você quer entender onde o açúcar costuma se esconder em outros produtos, o
 - **Drinks prontos gaseificados (tipo ice, coquetéis em lata).** Costumam ser os mais doces, muitas vezes perto de um refrigerante.
 - **Sidra.** É feita a partir de suco de maçã e geralmente adoçada, então costuma ter bastante açúcar.
 
-Para a OMS, o ideal é manter os açúcares livres abaixo de 10% das calorias do dia, e de preferência perto de 5%, o que dá cerca de 25 g para um adulto. A cerveja comum quase não entra nessa conta. Uma lata de drink pronto pode ocupar boa parte dela. Para ver o seu limite, use a calculadora em [quantas gramas de açúcar por dia](/pt/blog/quantas-gramas-de-acucar-por-dia/). E se o seu ponto fraco são bebidas doces em geral, veja também [suco de caixinha faz mal?](/pt/blog/suco-de-caixinha-faz-mal/).
+Para a OMS, o ideal é manter os açúcares livres abaixo de 10% das calorias do dia, e de preferência perto de 5%, o que dá cerca de 25 g para um adulto ([OMS](https://www.who.int/news/item/04-03-2015-who-calls-on-countries-to-reduce-sugars-intake-among-adults-and-children)). A cerveja comum quase não entra nessa conta. Uma lata de drink pronto pode ocupar boa parte dela. Para ver o seu limite, use a calculadora em [quantas gramas de açúcar por dia](/pt/blog/quantas-gramas-de-acucar-por-dia/). E se o seu ponto fraco são bebidas doces em geral, veja também [suco de caixinha faz mal?](/pt/blog/suco-de-caixinha-faz-mal/).
 
 ## Onde a cerveja e o doce se encontram
 
@@ -69,7 +70,7 @@ Mesmo com pouco açúcar, a cerveja pode fazer parte do hábito do doce:
 - **Os petiscos.** Molhos doces, como barbecue e ketchup, e sobremesas de fim de noite somam mais açúcar que a cerveja em si.
 - **O sono.** O álcool pode deixar o sono mais leve na segunda metade da noite, e dormir mal é um gatilho comum para a vontade de doce no dia seguinte. Falamos disso em [vontade de comer doce à noite](/pt/blog/vontade-de-comer-doce-a-noite/).
 
-Nada disso torna a cerveja uma escolha saudável. A OMS afirma que não existe nível de consumo de álcool seguro para a saúde. Mas, se a sua meta é reduzir o açúcar, a cerveja comum não é onde ele costuma estar.
+Nada disso torna a cerveja uma escolha saudável. A OMS afirma que não existe nível de consumo de álcool seguro para a saúde ([OMS Europa](https://www.who.int/europe/news/item/04-01-2023-no-level-of-alcohol-consumption-is-safe-for-our-health)). Mas, se a sua meta é reduzir o açúcar, a cerveja comum não é onde ele costuma estar.
 
 ## Escolhas simples com menos açúcar
 

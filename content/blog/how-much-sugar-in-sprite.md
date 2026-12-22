@@ -3,6 +3,7 @@ seotitle: How Much Sugar in Sprite? 38 g in a 12 oz Can
 description: A 12 oz can of Sprite has 38 g of sugar, about 10 cubes. Every can and bottle size, how it compares with Coke, and what is in Sprite Zero.
 slug: how-much-sugar-in-sprite
 date: 2026-11-28
+updated: 2026-12-22
 keyword: how much sugar in sprite
 image: /assets/art/pip_calm.webp
 faq: How much sugar is in a can of Sprite? | A 12 fl oz can of Sprite has 38 grams of sugar in the US, according to the label. That is about 9 to 10 sugar cubes, and more than the 25 grams a day the American Heart Association suggests for most women.
@@ -17,7 +18,7 @@ The short answer: **a 12 oz can of Sprite has 38 grams of sugar.** That is about
 
 ## How much sugar is in Sprite? The numbers by size
 
-The US label lists 38 g of sugar in a 12 fl oz (355 ml) can. Other sizes scale from that, so the numbers below are close estimates. Check your own bottle, because sizes and recipes vary.
+The US label lists 38 g of sugar in a 12 fl oz (355 ml) can ([USDA: Sprite 12 oz](https://fdc.nal.usda.gov/food-details/1627891/nutrients)). Other sizes scale from that, so the numbers below are close estimates. Check your own bottle, because sizes and recipes vary.
 
 | Size | Sugar | Cubes (about 4 g each) |
 |---|---|---|
@@ -46,13 +47,13 @@ The real differences between Sprite and Coke are caffeine (Sprite has none) and 
 
 ## What kind of sugar is in Sprite?
 
-In the US, Sprite is sweetened with **high fructose corn syrup**. In many other countries it is made with cane or beet sugar, and in some places, such as the UK, the recipe was changed to use less sugar plus low-calorie sweeteners after sugar taxes came in. That is why the same brand can show very different numbers on labels around the world.
+In the US, Sprite is sweetened with **high fructose corn syrup** ([USDA: Sprite 20 oz](https://fdc.nal.usda.gov/food-details/1630095/nutrients)). In many other countries it is made with cane or beet sugar, and in some places, such as the UK, the recipe was changed to use less sugar plus low-calorie sweeteners after sugar taxes came in. That is why the same brand can show very different numbers on labels around the world.
 
 For your body, the type matters less than the amount. High fructose corn syrup and table sugar are both roughly half glucose and half fructose, and both count as **added sugar** in the limits health groups use.
 
 ## Sprite and your daily sugar limit
 
-The American Heart Association suggests at most about 25 g of added sugar a day for most women and 36 g for most men. The World Health Organization suggests keeping free sugars under 10% of daily calories, ideally closer to 5%.
+The American Heart Association suggests at most about 25 g of added sugar a day for most women and 36 g for most men ([AHA](https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/sugar/added-sugars)). The World Health Organization suggests keeping free sugars under 10% of daily calories, ideally closer to 5% ([WHO](https://www.who.int/news/item/04-03-2015-who-calls-on-countries-to-reduce-sugars-intake-among-adults-and-children)).
 
 So:
 
