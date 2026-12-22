@@ -237,7 +237,7 @@ HEAD = """<!doctype html>
 FOOT = """<footer class="foot">
   <div class="inner">
     <p>{foot}</p>
-    <nav aria-label="Pipgrove links"><a href="{blog}">Blog</a><a href="{about_url}">{about}</a><a href="https://www.instagram.com/pipgrove" rel="me noopener">Instagram</a><a href="https://www.tiktok.com/@pipgrove" rel="me noopener">TikTok</a><a href="/support.html">Support</a><a href="/privacy.html">Privacy</a><a href="/health.html">Health note</a><span class="lang-switch">{other}</span></nav>
+    <nav aria-label="Pipgrove links"><a href="{blog}">Blog</a><a href="{about_url}">{about}</a><a href="https://www.instagram.com/pipgrove" rel="me noopener">Instagram</a><a href="https://www.tiktok.com/@pipgrove" rel="me noopener">TikTok</a>{legal_links}<span class="lang-switch">{other}</span></nav>
     <p class="legal">{legal}</p>
   </div>
 </footer>
@@ -259,23 +259,25 @@ def nice_date(d, lang):
     return f"{date(y, m, dd).strftime('%B')} {dd}, {y}"
 
 
+APPLE_SVG = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>'
+PLAY_SVG = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg>'
+
 # UX strings: table of contents on long posts, topic filters and app card on the blog index
 UX = {
-    "en": dict(toc="In this article", all="All", drinks="Drinks", foods="Foods", basics="Sugar basics", habits="Cravings & habits",
-               idx_app_h="Craving right now?", idx_app_p="Pipgrove's SOS walks you through a craving in 2 minutes. Free for your first week."),
-    "pt": dict(toc="Neste artigo", all="Todos", drinks="Bebidas", foods="Alimentos", basics="O básico do açúcar", habits="Vontade e hábitos",
-               idx_app_h="Bateu a vontade de doce?", idx_app_p="O SOS do Pipgrove te acompanha na vontade em 2 minutos. Grátis na primeira semana."),
-    "tr": dict(toc="Bu yazıda", all="Tümü", drinks="İçecekler", foods="Yiyecekler", basics="Temel bilgiler", habits="Tatlı krizi ve alışkanlık",
-               idx_app_h="Tatlı krizi mi geldi?", idx_app_p="Pipgrove'un SOS'u krizi 2 dakikada atlatmana yardım eder. İlk hafta ücretsiz."),
-    "de": dict(toc="In diesem Artikel", all="Alle", drinks="Getränke", foods="Lebensmittel", basics="Grundlagen", habits="Heißhunger & Gewohnheiten",
-               idx_app_h="Gerade Heißhunger?", idx_app_p="Der SOS in Pipgrove begleitet dich in 2 Minuten durch den Heißhunger. Die erste Woche gratis."),
-    "ja": dict(toc="目次", all="すべて", drinks="飲み物", foods="食べ物", basics="砂糖の基本", habits="欲求と習慣",
-               idx_app_h="今、甘いものが欲しい？", idx_app_p="PipgroveのSOSが2分間、欲求の波に寄り添います。最初の1週間は無料。"),
+    "en": dict(toc="In this article", all="All", drinks="Drinks", foods="Foods", habits="Habits & basics", topics="Topics", tool_a="See your own drink: scan it in Pipgrove",
+               idx_app_h="Craving right now?", idx_app_p="Pipgrove's SOS walks you through a craving in 2 minutes. SOS is always free."),
+    "pt": dict(toc="Neste artigo", all="Todos", drinks="Bebidas", foods="Alimentos", habits="Hábitos e básico", topics="Temas", tool_a="Veja a sua bebida: escaneie no Pipgrove",
+               idx_app_h="Bateu a vontade de doce?", idx_app_p="O SOS do Pipgrove te acompanha na vontade em 2 minutos. O SOS é sempre grátis."),
+    "tr": dict(toc="Bu yazıda", all="Tümü", drinks="İçecekler", foods="Yiyecekler", habits="Alışkanlık ve temel", topics="Konular", tool_a="Kendi içeceğine bak: Pipgrove ile tara",
+               idx_app_h="Tatlı krizi mi geldi?", idx_app_p="Pipgrove'un SOS'u krizi 2 dakikada atlatmana yardım eder. SOS her zaman ücretsiz."),
+    "de": dict(toc="In diesem Artikel", all="Alle", drinks="Getränke", foods="Lebensmittel", habits="Gewohnheiten & Basics", topics="Themen", tool_a="Dein eigenes Getränk: in Pipgrove scannen",
+               idx_app_h="Gerade Heißhunger?", idx_app_p="Der SOS in Pipgrove begleitet dich in 2 Minuten durch den Heißhunger. SOS ist immer kostenlos."),
+    "ja": dict(toc="目次", all="すべて", drinks="飲み物", foods="食べ物", habits="習慣と基本", topics="トピック", tool_a="自分の飲み物をPipgroveでスキャン",
+               idx_app_h="今、甘いものが欲しい？", idx_app_p="PipgroveのSOSが2分間、欲求の波に寄り添います。SOSはいつでも無料。"),
 }
-CATS = (  # first match wins; anything else counts as cravings & habits
+CATS = (  # first match wins; anything else counts as habits & basics
     ("drinks", r"coke|pepsi|sprite|dr-pepper|mountain-dew|red-bull|monster|gatorade|juice|beer|wine|milk|cerveja|suco|leite|refrigerante|cafe-sem|kolada|sutte|sekersiz-cay|cola"),
     ("foods", r"apple|ketchup|yogurt|breakfast|honey|brown-sugar|fruit|what-to-eat|pao-|tapioca|iogurte|frutas|mel-e|mascavo|sobremesa|ekmek|muzda|bitter|hurma|pekmez|balda|esmer|yogurtta|atistirmalik|sekersiz-tatli"),
-    ("basics", r"per-day|added-sugar|gramas|gunluk|wie-viel|adocante|tatlandirici|sekerin-zararlari|escondido|meyve-sekeri"),
 )
 
 
@@ -315,9 +317,16 @@ def head(s, lang, **kw):
                        app=s["app"], play=s["play"], get=s["get"], SITE=SITE, **kw)
 
 
+FOOT_LINKS = {"en": ("Support", "Privacy", "Health note"), "pt": ("Suporte", "Privacidade", "Nota de saúde"), "tr": ("Destek", "Gizlilik", "Sağlık notu"),
+              "de": ("Hilfe", "Datenschutz", "Gesundheitshinweis"), "ja": ("サポート", "プライバシー", "健康に関する注意")}
+
+
 def foot(s):
     lang = next(k for k, v in S.items() if v is s)
-    return FOOT.format(foot=s["foot"], blog=s["blog"], other=s["other"], legal=s["legal"], about=s["about"], about_url=ABOUT[lang])
+    pre = "" if lang == "en" else "/" + lang
+    sup, priv, hea = FOOT_LINKS[lang]
+    links = f'<a href="{pre}/support.html">{sup}</a><a href="{pre}/privacy.html">{priv}</a><a href="/health.html">{hea}</a>'
+    return FOOT.format(legal_links=links, foot=s["foot"], blog=s["blog"], other=s["other"], legal=s["legal"], about=s["about"], about_url=ABOUT[lang])
 
 
 ORG_ID = SITE + "/#org"
@@ -393,6 +402,9 @@ def post_page(p, others):
                f'<div><p class="tip-h">{s["tip_" + kind + "_h"]}</p><p>{s["tip_" + kind + "_p"]}</p>'
                f'<a href="{s["app"].replace("ct=", "ct=" + kind + "-")}" data-play="{s["play"].replace("utm_medium=", "utm_medium=" + kind + "-")}" data-loc="tip-{kind}">{s["tip_" + kind + "_a"]} &rarr;</a></div></aside>')
         p["html"] = re.sub(rf"<p>\[\[{kind}\]\]</p>", lambda m: tip, p["html"])
+    tool_link = (f'<p class="tool-cta"><a href="{s["app"].replace("ct=", "ct=tool-")}" data-play="{s["play"].replace("utm_medium=", "utm_medium=tool-")}" '
+                 f'data-loc="tool">{UX[lang]["tool_a"]} &rarr;</a></p>')
+    p["html"] = re.sub(r'(<div class="tool" data-tool="drink-cubes"[^>]*></div>)', lambda m: m.group(1) + tool_link, p["html"], count=1)
     more = "".join(f'<li><a href="{o["path"]}">{html.escape(o["title"])}</a></li>' for o in others[:6])
     minutes = max(1, round(p["words"] / 230)) if lang != "ja" else max(1, round(len(re.sub(r"<[^>]+>|\s", "", p["html"])) / 500))
     when = f'<time datetime="{p['date']}">{nice_date(p['date'], lang)}</time>'
@@ -408,7 +420,7 @@ def post_page(p, others):
     out = head(s, lang, title=html.escape(p.get("seotitle", p["title"])), description=html.escape(p["description"]), url=url,
                ogtype="article", ogtitle=html.escape(p["title"]), ld=ld, extra=extra)
     out += f"""<main id="main" class="post">
-  <nav class="crumbs" aria-label="Breadcrumb"><a href="{s['home']}">Pipgrove</a> / <a href="{s['blog']}">Blog</a></nav>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="{s['home']}">Pipgrove</a> / <a href="{s['blog']}">{s['blog_label']}</a></nav>
   <header class="post-head">
     <h1>{html.escape(p['title'])}</h1>
     <p class="dek">{html.escape(p['description'])}</p>
@@ -418,13 +430,13 @@ def post_page(p, others):
   <article class="prose">
 {p['html']}
   </article>
-  {faq_html}
-  {src_html}
   <aside class="cta" aria-label="Pipgrove">
     <img src="/assets/art/pip_cheer.webp" alt="" width="120" height="120" loading="lazy" decoding="async">
     <div><p class="cta-h">{s['cta_h']}</p><p>{s['cta_p']}</p>
-    <div class="badges"><a class="badge" href="{s['app']}">{s['badge']}</a><a class="badge play" href="{s['play']}">{s['play_badge']}</a></div></div>
+    <div class="badges"><a class="badge" href="{s['app'].replace('ct=', 'ct=end-')}" data-play="{s['play'].replace('utm_medium=', 'utm_medium=end-')}" data-loc="end-cta">{APPLE_SVG}{s['badge']}</a><a class="badge play" href="{s['play'].replace('utm_medium=', 'utm_medium=end-')}" data-loc="end-cta">{PLAY_SVG}{s['play_badge']}</a></div></div>
   </aside>
+  {faq_html}
+  {src_html}
   <section class="more" aria-labelledby="more-h"><h2 id="more-h">{s['more']}</h2><ul>{more}</ul></section>
 </main>
 <div class="appbar" data-appbar hidden><a href="{s['app']}" data-play="{s['play']}" data-loc="appbar"><img src="/assets/icon.png" alt="" width="36" height="36"><span><b>{s['bar_t']}</b><small>{s['bar_s']}</small></span><em>{s['bar_get']}</em></a><button type="button" aria-label="{s['bar_x']}">&times;</button></div>
@@ -446,16 +458,16 @@ def index_page(posts, lang, blogs):
     if len(posts) >= 8:
         # One app card after the sixth post; ct=idx-... keeps these taps apart in App Store Connect
         app_card = (f'<li class="app-card"><div><p class="tip-h">{u["idx_app_h"]}</p><p>{u["idx_app_p"]}</p>'
-                    f'<div class="badges"><a class="badge" href="{s["app"].replace("ct=", "ct=idx-")}" data-loc="idx-card">{s["badge"]}</a>'
-                    f'<a class="badge play" href="{s["play"].replace("utm_medium=", "utm_medium=idx-")}" data-loc="idx-card">{s["play_badge"]}</a></div></div></li>')
+                    f'<div class="badges"><a class="badge" href="{s["app"].replace("ct=", "ct=idx-")}" data-loc="idx-card">{APPLE_SVG}{s["badge"]}</a>'
+                    f'<a class="badge play" href="{s["play"].replace("utm_medium=", "utm_medium=idx-")}" data-loc="idx-card">{PLAY_SVG}{s["play_badge"]}</a></div></div></li>')
         card_list.insert(6, app_card)
     cards = "".join(card_list)
     used = {category(p["slug"]) for p in posts}
     filters = ""
     if len(posts) >= 8 and len(used) > 1:
         chips = f'<button type="button" aria-pressed="true" data-f="all">{u["all"]}</button>' + "".join(
-            f'<button type="button" aria-pressed="false" data-f="{c}">{u[c]}</button>' for c in ("drinks", "foods", "basics", "habits") if c in used)
-        filters = (f'<div class="filters" role="group" aria-label="Topics" hidden>{chips}</div>'
+            f'<button type="button" aria-pressed="false" data-f="{c}">{html.escape(u[c])}</button>' for c in ("drinks", "foods", "habits") if c in used)
+        filters = (f'<div class="filters" role="group" aria-label="{u['topics']}" hidden>{chips}</div>'
                    '<script>(function(){var g=document.querySelector(".filters");if(!g)return;g.hidden=false;'
                    'g.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;var f=b.dataset.f;'
                    'g.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===b?"true":"false")});'

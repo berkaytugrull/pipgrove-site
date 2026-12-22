@@ -163,3 +163,49 @@ html:lang(ja) .prose, html:lang(ja) .dek { line-break: strict; overflow-wrap: an
 
 /* Footer links: bigger tap targets on phones */
 @media (max-width: 820px) { .foot nav { gap: 0 18px; } .foot nav a { display: inline-block; padding: 10px 0; } }
+
+/* UX v2. Pink = app prompts only; mint = links and selected states */
+.prose h2, .prose h3, .post-faq h2, .post-src h2 { scroll-margin-top: 84px; }
+.post .dek { border-left: 3px solid var(--pink); padding: 2px 0 2px 14px; color: var(--ink); font-size: 1.08rem; line-height: 1.6; }
+.bar { background: rgba(7,11,22,.96); }
+.prose td:first-child { color: var(--ink); }
+.filters button[aria-pressed="true"] { background: var(--mint); color: #062018; border-color: var(--mint); }
+.post > .cta { margin: 40px 0 0; }
+.cta .cta-h { color: var(--ink); font-size: 1.9rem; }
+.badge { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 50px; min-width: 15rem; }
+.badge svg { fill: currentColor; flex: none; }
+.is-ios .badges .play, .is-android .badges .badge:not(.play) { display: none; }
+.tool .cubes { gap: 5px; margin-bottom: 12px; }
+.tool .cubes i { width: 20px; height: 20px; border-radius: 5px; }
+.tool:has(+ .tool-cta) { margin-bottom: 0; }
+.prose .tool-cta { margin: 8px 0 1.6em; font-weight: 700; }
+.tool-cta a { color: var(--pink); text-decoration: none; display: inline-block; padding: 10px 0; }
+.post-faq summary, .toc summary { list-style: none; display: flex; justify-content: space-between; gap: 16px; }
+.post-faq summary::-webkit-details-marker, .toc summary::-webkit-details-marker { display: none; }
+.post-faq summary::after, .toc summary::after { content: "+"; color: var(--mint); font-size: 1.3em; line-height: 1.2; flex: none; }
+.post-faq details[open] summary::after, .toc[open] summary::after { content: "\2212"; }
+@media (max-width: 820px) { .appbar { background: rgba(19,33,58,.98); } .appbar button { width: 44px; height: 44px; } }
+@media (max-width: 560px) {
+  .post, .blog-index { padding-top: 28px; }
+  .bar { padding-top: 11px; padding-bottom: 11px; }
+  .post-head { margin-bottom: 30px; }
+  .post-head h1 { font-size: 2.2rem; line-height: 1.1; }
+  .prose h2 { font-size: 1.7rem; line-height: 1.15; margin-top: 1.7em; }
+  .post-faq h2, .more h2 { font-size: 1.6rem; }
+  html:lang(ja) .post-head h1 { font-size: 1.7rem; line-height: 1.35; }
+  html:lang(ja) .prose h2 { font-size: 1.35rem; }
+  .filters, .tool .chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-right: calc(-1 * var(--g)); padding-right: var(--g); }
+  .tool .chips { margin-right: -24px; padding-right: 24px; }
+  .filters::-webkit-scrollbar, .tool .chips::-webkit-scrollbar { display: none; }
+  .filters button, .tool .chips button { flex: none; min-height: 44px; }
+}
+.badge { white-space: nowrap; }
+.tool .big b { white-space: nowrap; }
+@media (max-width: 560px) {
+  .badge { font-size: .98rem; padding: 10px 14px; }
+  .tool .big { font-size: .95rem; } .tool .big b { font-size: 1.15rem; }
+  .filters { gap: 6px; } .filters button { padding: 10px 14px; font-size: .86rem; }
+  .tool .chips { -webkit-mask-image: linear-gradient(90deg, #000 82%, transparent); mask-image: linear-gradient(90deg, #000 82%, transparent); padding-right: 60px; }
+}
+/* While the bottom bar is up, the top button steps back so only one pink prompt shows */
+@media (max-width: 820px) { html:has(.appbar.on) .bar .get { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 1px var(--line); } }
