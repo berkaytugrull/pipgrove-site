@@ -259,7 +259,7 @@ def nice_date(d, lang):
     return date(y, m, dd).strftime("%B %-d, %Y")
 
 
-AUTHOR = {"@type": "Person", "name": "Berkay Tuğrul", "jobTitle": "Founder of Pipgrove",
+AUTHOR = {"@type": "Person", "name": "Berkay Tuğrul", "alternateName": "Berkay Tugrul", "jobTitle": "Founder of Pipgrove",
           "sameAs": ["https://berkaytugrul.com/"]}
 ABOUT = {"en": "/about/", "pt": "/pt/about/", "tr": "/tr/about/", "de": "/de/about/", "ja": "/ja/about/"}
 SKIP_SRC = ("pipgrove.com", "apps.apple.com", "play.google.com")
@@ -286,17 +286,32 @@ def foot(s):
     return FOOT.format(foot=s["foot"], blog=s["blog"], other=s["other"], legal=s["legal"], about=s["about"], about_url=ABOUT[lang])
 
 
+ORG_ID = SITE + "/#org"
+PERSON_ID = SITE + "/about/#berkay"
+
+
+def alt_links(paths):
+    """hreflang <link> tags for pages that are translations of each other (about, blog index)."""
+    out = "".join(f'<link rel="alternate" hreflang="{l}" href="{SITE}{p}">\n' for l, p in paths.items())
+    return out + f'<link rel="alternate" hreflang="x-default" href="{SITE}{paths["en"]}">\n'
+
+
+def alt_xml(paths):
+    out = "".join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{SITE}{p}"/>' for l, p in paths.items())
+    return out + f'<xhtml:link rel="alternate" hreflang="x-default" href="{SITE}{paths["en"]}"/>'
+
+
 def about_page(lang):
     s = S[lang]
     url = SITE + ABOUT[lang]
     ld = '<script type="application/ld+json">' + json.dumps({
         "@context": "https://schema.org", "@type": "AboutPage", "url": url, "inLanguage": lang, "name": s["ab_title"],
-        "mainEntity": {"@type": "Organization", "name": "Pipgrove", "url": SITE + "/", "logo": SITE + "/assets/icon.png",
-                       "email": "hello@pipgrove.com", "founder": AUTHOR | {"@id": url + "#berkay"},
+        "mainEntity": {"@type": "Organization", "@id": ORG_ID, "name": "Pipgrove", "url": SITE + "/", "logo": SITE + "/assets/icon.png",
+                       "email": "hello@pipgrove.com", "founder": AUTHOR | {"@id": PERSON_ID},
                        "sameAs": ["https://apps.apple.com/app/id6831633288", "https://play.google.com/store/apps/details?id=com.berkaytugrul.pipgrove",
                                   "https://www.instagram.com/pipgrove", "https://www.tiktok.com/@pipgrove"]}},
         ensure_ascii=False) + "</script>"
-    out = head(s, lang, title=s["ab_title"], description=s["ab_desc"], url=url, ogtype="website", ogtitle=s["ab_title"], ld=ld, extra="")
+    out = head(s, lang, title=s["ab_title"], description=s["ab_desc"], url=url, ogtype="website", ogtitle=s["ab_title"], ld=ld, extra=alt_links(ABOUT))
     out += f"""<main id="main" class="post">
   <header class="post-head"><h1>{s['ab_h1']}</h1><p class="dek">{s['ab_desc']}</p></header>
   <article class="prose">
@@ -315,8 +330,8 @@ def post_page(p, others):
         "@context": "https://schema.org", "@type": "BlogPosting", "inLanguage": lang,
         "headline": p["title"], "description": p["description"],
         "datePublished": p["date"], "dateModified": modified,
-        "author": AUTHOR | {"url": SITE + ABOUT[lang] + "#berkay"},
-        "publisher": {"@type": "Organization", "name": "Pipgrove", "logo": {"@type": "ImageObject", "url": SITE + "/assets/icon.png"}},
+        "author": AUTHOR | {"@id": PERSON_ID, "url": SITE + ABOUT[lang] + "#berkay"},
+        "publisher": {"@type": "Organization", "@id": ORG_ID, "name": "Pipgrove", "logo": {"@type": "ImageObject", "url": SITE + "/assets/icon.png"}},
         "image": SITE + p["image"], "mainEntityOfPage": url, "wordCount": p["words"],
     }
     crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
@@ -382,14 +397,15 @@ def post_page(p, others):
     return out + foot(s)
 
 
-def index_page(posts, lang):
+def index_page(posts, lang, blogs):
     s = S[lang]
     url = SITE + s["blog"]
     ld = '<script type="application/ld+json">' + json.dumps({
         "@context": "https://schema.org", "@type": "Blog", "name": s["idx_og"], "url": url, "inLanguage": lang,
         "blogPost": [{"@type": "BlogPosting", "headline": p["title"], "url": SITE + p["path"], "datePublished": p["date"]} for p in posts]},
         ensure_ascii=False) + "</script>"
-    out = head(s, lang, title=s["idx_title"], description=s["idx_desc"], url=url, ogtype="website", ogtitle=s["idx_og"], ld=ld, extra="")
+    out = head(s, lang, title=s["idx_title"], description=s["idx_desc"], url=url, ogtype="website", ogtitle=s["idx_og"], ld=ld,
+               extra=alt_links(blogs) if len(blogs) > 1 else "")
     cards = "".join(f"""<li class="card"><a href="{p['path']}"><img src="{p['image']}" alt="" width="96" height="96" loading="lazy" decoding="async"><span><b>{html.escape(p['title'])}</b><small>{html.escape(p['description'])}</small></span></a></li>""" for p in posts)
     out += f"""<main id="main" class="blog-index">
   <header class="post-head"><h1>{s['idx_h1']}</h1><p class="dek">{s['idx_dek']}</p></header>
@@ -401,6 +417,7 @@ def index_page(posts, lang):
 
 def main():
     posts = sorted((parse(f) for f in (ROOT / "content/blog").glob("*.md")), key=lambda p: p["date"], reverse=True)
+    blogs = {l: S[l]["blog"] for l in S if any(p["lang"] == l for p in posts)}
     for lang in S:
         mine = [p for p in posts if p["lang"] == lang]
         for p in mine:
@@ -413,7 +430,7 @@ def main():
         if mine:
             d = ROOT / S[lang]["blog"].strip("/")
             d.mkdir(parents=True, exist_ok=True)
-            (d / "index.html").write_text(index_page(mine, lang), encoding="utf-8")
+            (d / "index.html").write_text(index_page(mine, lang, blogs), encoding="utf-8")
     today = date.today().isoformat()
     # Home pages are translations of each other, so they carry hreflang alternates.
     alt = ('<xhtml:link rel="alternate" hreflang="en" href="https://pipgrove.com/"/>'
@@ -425,9 +442,9 @@ def main():
     urls = [("/", today, "1.0", alt), ("/pt/", today, "0.9", alt), ("/tr/", today, "0.9", alt), ("/de/", today, "0.9", alt), ("/ja/", today, "0.9", alt)]
     for lang in S:
         mine = [p for p in posts if p["lang"] == lang]
-        urls.append((ABOUT[lang], today, "0.5", ""))
+        urls.append((ABOUT[lang], today, "0.5", alt_xml(ABOUT)))
         if mine:
-            urls.append((S[lang]["blog"], today, "0.8", ""))
+            urls.append((S[lang]["blog"], today, "0.8", alt_xml(blogs)))
             urls += [(p["path"], p.get("updated", p["date"]), "0.7", "") for p in mine]
     sm = ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
           'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n') + "".join(
