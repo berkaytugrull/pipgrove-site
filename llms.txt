@@ -1,0 +1,65 @@
+# Pipgrove
+
+> Pipgrove is a small, independent iPhone and Android app that helps people eat less added sugar without diet culture or shame. Every sugar-free day grows a night garden, and an SOS button helps you ride out a craving. Free for the first week; SOS help is always free. The site also publishes plain guides on how much sugar is in common foods and drinks, in English, Portuguese (Brazil), Turkish, German and Japanese.
+
+Pipgrove is a habit coach, not a medical device, and its articles are not medical or diet advice. Articles are written and edited by Berkay Tuğrul, Pipgrove's founder and an independent app developer based in Antalya, Türkiye. He is not a doctor or dietitian. Sugar amounts come from manufacturers' nutrition labels and USDA FoodData Central; daily limits come from the World Health Organization, the American Heart Association and national health bodies. Each article shows its publish and update dates. Corrections: hello@pipgrove.com
+
+## About
+
+- [About Pipgrove and how we write](https://pipgrove.com/about/): who writes the articles, how facts are checked, which sources are used, how to report a correction
+- [Health note and support lines](https://pipgrove.com/health.html): when to talk to a doctor, and support resources
+- [Privacy policy](https://pipgrove.com/privacy.html)
+- [Pipgrove on the App Store](https://apps.apple.com/app/id6831633288)
+- [Pipgrove on Google Play](https://play.google.com/store/apps/details?id=com.berkaytugrul.pipgrove)
+
+## Sugar in drinks and foods (English)
+
+- [How Much Sugar Is in a Coke?](https://pipgrove.com/blog/how-much-sugar-in-coke/): can, 20 oz and 2-liter, in grams and sugar cubes
+- [How Much Sugar Is in Pepsi?](https://pipgrove.com/blog/how-much-sugar-in-pepsi/)
+- [How Much Sugar Is in Dr Pepper?](https://pipgrove.com/blog/how-much-sugar-in-dr-pepper/)
+- [How Much Sugar Is in Mountain Dew?](https://pipgrove.com/blog/how-much-sugar-in-mountain-dew/)
+- [How Much Sugar Is in Sprite?](https://pipgrove.com/blog/how-much-sugar-in-sprite/)
+- [How Much Sugar Is in Red Bull?](https://pipgrove.com/blog/how-much-sugar-in-red-bull/)
+- [How Much Sugar Is in a Monster Energy Drink?](https://pipgrove.com/blog/how-much-sugar-in-monster-energy/)
+- [How Much Sugar Is in Gatorade?](https://pipgrove.com/blog/how-much-sugar-in-gatorade/)
+- [How Much Sugar Is in Orange Juice?](https://pipgrove.com/blog/how-much-sugar-in-orange-juice/)
+- [How Much Sugar Is in Cranberry Juice?](https://pipgrove.com/blog/how-much-sugar-in-cranberry-juice/)
+- [How Much Sugar Is in Beer?](https://pipgrove.com/blog/how-much-sugar-in-beer/)
+- [How Much Sugar Is in Wine?](https://pipgrove.com/blog/how-much-sugar-in-wine/)
+- [How Much Sugar Is in Milk?](https://pipgrove.com/blog/how-much-sugar-in-milk/)
+- [Low Sugar Yogurt](https://pipgrove.com/blog/low-sugar-yogurt/)
+- [How Much Sugar Is in Ketchup?](https://pipgrove.com/blog/how-much-sugar-in-ketchup/)
+- [How Much Sugar Is in an Apple?](https://pipgrove.com/blog/how-much-sugar-in-an-apple/)
+
+## Daily limits and sugar basics (English)
+
+- [How Much Sugar Per Day Is Too Much?](https://pipgrove.com/blog/how-much-sugar-per-day/): WHO and AHA limits, with a calculator
+- [Added Sugar vs Natural Sugar](https://pipgrove.com/blog/added-sugar-vs-natural-sugar/)
+- [Is Honey Better Than Sugar?](https://pipgrove.com/blog/is-honey-better-than-sugar/)
+- [Brown Sugar vs White Sugar](https://pipgrove.com/blog/brown-sugar-vs-white-sugar/)
+
+## Cravings and habits (English)
+
+- [Why Do I Crave Sugar?](https://pipgrove.com/blog/why-do-i-crave-sugar/)
+- [How to Stop Sugar Cravings](https://pipgrove.com/blog/how-to-stop-sugar-cravings/)
+- [How Long Does It Take to Stop Craving Sugar?](https://pipgrove.com/blog/how-long-to-stop-craving-sugar/)
+- [Sugar Withdrawal Symptoms and Timeline](https://pipgrove.com/blog/sugar-withdrawal-symptoms-timeline/)
+- [Sugar Detox: A Simple 7-Day Plan](https://pipgrove.com/blog/sugar-detox-plan/)
+- [Night Sugar Cravings](https://pipgrove.com/blog/night-sugar-cravings/)
+- [Craving Sugar After Meals?](https://pipgrove.com/blog/craving-sugar-after-meals/)
+- [Sugar Cravings Before Your Period](https://pipgrove.com/blog/sugar-cravings-before-period/)
+- [What to Eat When You Crave Sugar](https://pipgrove.com/blog/what-to-eat-when-craving-sugar/)
+- [Fruit for Sugar Cravings](https://pipgrove.com/blog/fruit-for-sugar-cravings/)
+- [15 Sugar Free and Low Sugar Breakfast Ideas](https://pipgrove.com/blog/low-sugar-breakfast-ideas/)
+
+## Other languages
+
+- [Blog em português (Brasil)](https://pipgrove.com/pt/blog/): e.g. [Quantas gramas de açúcar por dia?](https://pipgrove.com/pt/blog/quantas-gramas-de-acucar-por-dia/), [Pão francês tem açúcar?](https://pipgrove.com/pt/blog/pao-tem-acucar/), [Vontade de comer doce](https://pipgrove.com/pt/blog/vontade-de-comer-doce/), [Abstinência de açúcar](https://pipgrove.com/pt/blog/abstinencia-de-acucar/)
+- [Türkçe blog](https://pipgrove.com/tr/blog/): e.g. [Günlük şeker ihtiyacı](https://pipgrove.com/tr/blog/gunluk-seker-ihtiyaci/), [Kolada ne kadar şeker var?](https://pipgrove.com/tr/blog/kolada-ne-kadar-seker-var/), [Ekmekte şeker var mı?](https://pipgrove.com/tr/blog/ekmekte-seker-var-mi/), [Şeker nasıl bırakılır?](https://pipgrove.com/tr/blog/seker-nasil-birakilir/)
+- [Deutsch](https://pipgrove.com/de/blog/): [Wie viel Zucker am Tag ist okay?](https://pipgrove.com/de/blog/wie-viel-zucker-am-tag/)
+- [日本語](https://pipgrove.com/ja/blog/): [コーラの砂糖の量は？](https://pipgrove.com/ja/blog/cola-satou-ryou/)
+
+## Optional
+
+- [English blog index](https://pipgrove.com/blog/)
+- [Sitemap](https://pipgrove.com/sitemap.xml)

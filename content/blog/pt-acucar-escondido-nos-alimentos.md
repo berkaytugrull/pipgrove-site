@@ -1,7 +1,7 @@
 lang: pt
 title: Açúcar escondido nos alimentos: onde ele está e como achar no rótulo
 seotitle: Açúcar Escondido nos Alimentos: Onde Está e Como Achar
-description: Os alimentos que mais escondem açúcar, os nomes que ele usa na lista de ingredientes e como ler a tabela nutricional e a lupa da Anvisa em menos de um minuto.
+description: Os alimentos que mais escondem açúcar, os nomes dele na lista de ingredientes e como ler a tabela nutricional e a lupa da Anvisa em menos de um minuto.
 slug: acucar-escondido-nos-alimentos
 date: 2026-11-17
 keyword: açúcar escondido nos alimentos

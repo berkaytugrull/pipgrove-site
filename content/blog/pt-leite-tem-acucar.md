@@ -1,9 +1,10 @@
 lang: pt
 title: Leite tem açúcar? Lactose, rótulo e quanto tem em cada copo
 seotitle: Leite Tem Açúcar? Quanto Tem em Cada Copo
-description: Leite tem açúcar, sim: cerca de 10 g por copo, todo de lactose. Veja se lactose é açúcar, o que muda no leite zero lactose e onde está o açúcar adicionado.
+description: Leite tem açúcar, sim: cerca de 10 g por copo, todo de lactose. Se lactose é açúcar, o leite zero lactose e onde está o açúcar adicionado.
 slug: leite-tem-acucar
 date: 2026-12-02
+updated: 2026-12-22
 keyword: leite tem açúcar
 image: /assets/art/pip_happy.webp
 faq: Leite tem açúcar? | Tem. Um copo de 200 ml de leite de vaca tem cerca de 10 g de açúcar, que é a lactose, o açúcar natural do leite. No leite puro, nada disso é açúcar adicionado, então o rótulo mostra 0 g em "açúcares adicionados".
@@ -34,7 +35,7 @@ Os valores das bebidas prontas mudam bastante de marca para marca. Use a tabela 
 
 ## Veja em cubos de açúcar
 
-Escolha uma bebida. Cada cubo tem cerca de 4 g. Os vermelhos passam do ideal de 25 g de açúcar livre por dia.
+Escolha uma bebida. Aqui, cada cubo = 4 g de açúcar, cerca de uma colher de chá. Os vermelhos passam do ideal de 25 g de açúcar livre por dia.
 
 <div class="tool" data-tool="drink-cubes" data-set="leite" data-lang="pt"></div>
 

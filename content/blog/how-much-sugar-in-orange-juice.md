@@ -1,8 +1,9 @@
 title: How Much Sugar Is in Orange Juice? A Glass vs. a Whole Orange
 seotitle: How Much Sugar Is in Orange Juice? (Glass vs. Orange)
-description: An 8 oz glass of orange juice has about 21 g of sugar, close to 5 sugar cubes. See every glass size, how it compares with a whole orange and soda, and easy swaps.
+description: An 8 oz glass of orange juice has about 21 g of sugar, close to 5 sugar cubes. Every glass size, vs a whole orange and soda, and easy swaps.
 slug: how-much-sugar-in-orange-juice
 date: 2026-11-18
+updated: 2026-12-22
 keyword: how much sugar in orange juice
 image: /assets/art/pip_calm.webp
 faq: How much sugar is in a glass of orange juice? | An 8 oz (1 cup) glass of 100% orange juice has about 21 g of sugar, based on USDA data. That is roughly 5 sugar cubes.
@@ -31,7 +32,7 @@ Brands vary a little with the oranges used, and "pulp" or "no pulp" barely chang
 
 ## See it next to soda and a whole orange
 
-Tap a drink. Each cube is about 4 g of sugar.
+Tap a drink. Each cube here is 4 g of sugar, about one teaspoon.
 
 <div class="tool" data-tool="drink-cubes" data-set="juice"></div>
 

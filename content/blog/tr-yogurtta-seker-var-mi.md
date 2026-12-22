@@ -1,9 +1,10 @@
 lang: tr
 title: Yoğurtta şeker var mı? Sade, süzme ve meyveli yoğurt karşılaştırması
 seotitle: Yoğurtta Şeker Var mı? Sade ve Meyveli Yoğurt
-description: Yoğurtta şeker var mı, varsa ne kadar? Sade yoğurt, süzme yoğurt, meyveli yoğurt, ayran ve kefirdeki şeker; etikette eklenmiş şekeri bulma ve sade yoğurdu tatlandırmanın kolay yolları.
+description: Sade yoğurtta 100 gramda 3-5 g şeker var, sütten gelen laktoz. Meyveli yoğurtta iki üç katı, çoğu eklenmiş. Süzme, ayran, kefir ve etiket okuma.
 slug: yogurtta-seker-var-mi
 date: 2026-11-23
+updated: 2026-12-22
 keyword: yoğurtta şeker var mı
 image: /assets/art/pip_encourage.webp
 faq: Yoğurtta şeker var mı? | Evet, ama sade yoğurttaki şeker sütten gelen laktozdur. 100 gram sade yoğurtta yaklaşık 3-5 gram laktoz bulunur. Bu şeker sonradan eklenmez ve Dünya Sağlık Örgütü'nün serbest şeker tanımına girmez.
@@ -29,7 +30,7 @@ Kısa cevap: **sade yoğurtta şeker var, ama bu sütten gelen laktoz. 100 gramd
 | Meyveli yoğurt | ~11-14 g | var |
 | Meyveli kefir (100 ml) | ~8-10 g | var |
 
-Markadan markaya değişir, bu yüzden tabloyu bir harita gibi kullan ve kendi aldığın ürünün etiketine bak. Bir küp şeker yaklaşık 4 gramdır.
+Markadan markaya değişir, bu yüzden tabloyu bir harita gibi kullan ve kendi aldığın ürünün etiketine bak. Burada 1 küp = 4 g şeker, yaklaşık 1 çay kaşığı.
 
 <div class="tool" data-tool="drink-cubes" data-set="yogurt-tr"></div>
 
@@ -37,7 +38,7 @@ Markadan markaya değişir, bu yüzden tabloyu bir harita gibi kullan ve kendi a
 
 Yoğurt sütten yapılır, sütün doğal şekeri de laktozdur. (200 ml sütte yaklaşık 9-10 gram laktoz var, ayrıntısı [sütte şeker var mı](/tr/blog/sutte-seker-var-mi/) yazısında.) Mayalanma sırasında yoğurt bakterileri laktozun bir kısmını kullanır ama bir kısmı kalır. Bu yüzden hiçbir şey eklenmemiş sade yoğurdun etiketinde de birkaç gram şeker görünür.
 
-Dünya Sağlık Örgütü (DSÖ), **serbest şekerlerin** günlük enerjinin %10'unun altında, ideal olarak %5'in altında tutulmasını öneriyor. Bu, bir yetişkin için yaklaşık 25 grama denk gelir. Serbest şeker; yiyeceklere eklenen şekerle bal, şurup ve meyve suyundaki şekeri kapsar. **Sütün kendi şekeri bu tanıma girmez.** Yani sade yoğurttaki laktoz bu 25 gramdan düşülmez. Kendi gününü görmek istersen [günlük şeker ihtiyacı](/tr/blog/gunluk-seker-ihtiyaci/) hesaplayıcısına bakabilirsin.
+Dünya Sağlık Örgütü (DSÖ), **serbest şekerlerin** günlük enerjinin %10'unun altında, ideal olarak %5'in altında tutulmasını öneriyor. Bu, bir yetişkin için yaklaşık 25 grama denk gelir ([DSÖ](https://www.who.int/news/item/04-03-2015-who-calls-on-countries-to-reduce-sugars-intake-among-adults-and-children)). Serbest şeker; yiyeceklere eklenen şekerle bal, şurup ve meyve suyundaki şekeri kapsar. **Sütün kendi şekeri bu tanıma girmez.** Yani sade yoğurttaki laktoz bu 25 gramdan düşülmez. Kendi gününü görmek istersen [günlük şeker ihtiyacı](/tr/blog/gunluk-seker-ihtiyaci/) hesaplayıcısına bakabilirsin.
 
 ## Etikette eklenmiş şeker nasıl bulunur?
 
@@ -72,8 +73,8 @@ Diyabetin varsa yoğurdun karbonhidrat planına nasıl gireceğini doktoruna ya 
 
 ## Kısaca
 
-- Yoğurtta şeker var: sade yoğurtta 100 gramda yaklaşık 3-5 g laktoz, eklenmiş şeker yok.
-- Meyveli yoğurtta 100 gramda genellikle 11-14 g şeker var, farkın çoğu eklenmiş şeker.
+- Yoğurtta şeker var: sade yoğurtta 100 gramda yaklaşık 3-5 g laktoz, eklenmiş şeker yok ([TürKomp: tam yağlı yoğurt](https://turkomp.tarimorman.gov.tr/food-yogurt-homojenize-tam-yagli-sut-yagi---3-8-4)).
+- Meyveli yoğurtta 100 gramda genellikle 11-14 g şeker var, farkın çoğu eklenmiş şeker ([TürKomp: çilekli yoğurt](https://turkomp.tarimorman.gov.tr/food-yogurt-cilekli-tam-yagli-749)).
 - Etikette "şekerler" satırı ikisini birlikte gösterir; içindekiler listesine bak.
 - Sade yoğurt al, meyve, tarçın ya da kakaoyla kendin tatlandır.
 

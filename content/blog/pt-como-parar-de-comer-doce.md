@@ -1,7 +1,7 @@
 lang: pt
 title: Como parar de comer doce: 10 passos que funcionam de verdade
 seotitle: Como Parar de Comer Doce: 10 Passos Simples
-description: Um guia prático para parar de comer doce sem sofrimento, com o que fazer na hora da vontade, como diminuir o açúcar aos poucos e o que esperar nas primeiras semanas.
+description: Como parar de comer doce sem sofrimento: o que fazer na hora da vontade, como diminuir o açúcar aos poucos e o que esperar nas primeiras semanas.
 slug: como-parar-de-comer-doce
 date: 2026-11-11
 keyword: como parar de comer doce

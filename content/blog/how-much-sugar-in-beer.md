@@ -1,8 +1,9 @@
 title: How Much Sugar Is in Beer? Regular, Light, Non-Alcoholic and Hard Seltzer
 seotitle: How Much Sugar in Beer? Usually 0 to 1 g per Can
-description: Does beer have sugar? How much sugar is in regular, light and non-alcoholic beer, why beer still has carbs, and how hard cider, hard lemonade and seltzer compare, in grams and sugar cubes.
+description: A 12 oz can of regular or light beer usually has 0 to 1 g of sugar. Carbs, non-alcoholic beer, hard cider and seltzer compared in grams and sugar cubes.
 slug: how-much-sugar-in-beer
 date: 2026-11-26
+updated: 2026-12-22
 keyword: how much sugar in beer
 image: /assets/art/pip_cheer.webp
 faq: Does beer have sugar? | Very little. In most regular and light beers, yeast ferments nearly all of the sugar from the malt into alcohol, so a 12 oz can usually has 0 to 1 gram of sugar. Beer still has carbohydrates, but they are mostly starch-like dextrins, not sugar.
@@ -27,9 +28,9 @@ Here are typical values for a 12 oz (355 ml) serving.
 | Hard seltzer | ~0 to 2 g | 0 |
 | Hard cider | ~15 to 25 g | ~4 to 6 |
 | Hard lemonade or other flavored malt drink | ~30 g or more | ~7 or more |
-| For comparison: Coca-Cola | 39 g | ~10 |
+| For comparison: Coca-Cola ([Coca-Cola US](https://www.coca-cola.com/us/en/brands/coca-cola/products/original/original-taste)) | 39 g | ~10 |
 
-One sugar cube is about 4 grams. The beer values come from USDA FoodData Central, which lists regular beer at about 0 g of sugar and light beer at about 0.3 g per 12 oz. The other rows are typical label values and change from brand to brand.
+Here one cube means 4 g of sugar, about one teaspoon. The beer values come from USDA FoodData Central, which lists regular beer at about 0 g of sugar and light beer at about 0.3 g per 12 oz ([USDA: regular beer](https://fdc.nal.usda.gov/food-details/168746/nutrients)) ([USDA: light beer](https://fdc.nal.usda.gov/food-details/168749/nutrients)). The other rows are typical label values and change from brand to brand.
 
 Pick a drink to see the cubes:
 
@@ -70,7 +71,7 @@ Even though beer has little sugar, it can still play a part in a sugar habit:
 - **Salty and sweet snacks together.** Beer often comes with chips, wings with sweet sauces, or pretzels with dips. If ketchup or barbecue sauce is a regular part of that, [how much sugar is in ketchup](/blog/how-much-sugar-in-ketchup/) shows how quickly sauces add up.
 - **Next-day cravings.** Alcohol can make sleep lighter later in the night, and a short night is one of the most common reasons people reach for sweets the next afternoon. We cover that pattern in [night sugar cravings](/blog/night-sugar-cravings/).
 
-None of this makes beer a "healthy" choice. The World Health Organization has said that no level of alcohol is safe for health. But if your goal is less sugar, plain beer is not where most of the sugar is hiding.
+None of this makes beer a "healthy" choice. The World Health Organization has said that no level of alcohol is safe for health ([WHO Europe](https://www.who.int/europe/news/item/04-01-2023-no-level-of-alcohol-consumption-is-safe-for-our-health)). But if your goal is less sugar, plain beer is not where most of the sugar is hiding.
 
 ## Simple lower-sugar choices in the beer aisle
 

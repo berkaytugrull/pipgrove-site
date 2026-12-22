@@ -4,6 +4,7 @@ seotitle: Tapioca Tem Açúcar? Goma, Massa Pronta e Recheios
 description: Tapioca tem açúcar? A goma (massa) de tapioca quase não tem: é amido de mandioca. Veja como ler o rótulo da massa pronta e o açúcar de cada recheio.
 slug: tapioca-tem-acucar
 date: 2026-11-28
+updated: 2026-12-22
 keyword: tapioca tem açúcar
 image: /assets/art/pip_happy.webp
 faq: Tapioca tem açúcar? | A goma de tapioca quase não tem açúcar. Ela é feita da fécula da mandioca e é formada quase só por amido. O açúcar costuma entrar pelo recheio, como leite condensado, doce de leite ou creme de avelã.
@@ -22,14 +23,14 @@ A resposta curta: **a goma de tapioca quase não tem açúcar.** Ela é praticam
 
 A goma de tapioca é a fécula da mandioca, hidratada e peneirada. Quando vai para a frigideira, o amido gelatiniza e forma o disco.
 
-Isso quer dizer que a goma é quase toda **carboidrato na forma de amido**, com pouquíssima proteína, gordura e fibra. Açúcares simples, como os que contam nos limites de saúde, aparecem só em traços.
+Isso quer dizer que a goma é quase toda **carboidrato na forma de amido**, com pouquíssima proteína, gordura e fibra ([TBCA: fécula de mandioca](https://www.tbca.net.br/base-dados/composicao_alimentos.php?cod=BRC0090B)). Açúcares simples, como os que contam nos limites de saúde, aparecem só em traços.
 
 ## A massa de tapioca pronta contém açúcar?
 
 Quem compra a goma já hidratada no mercado, aquela do pacote ou do pote, costuma perguntar se ela vem com açúcar. Na grande maioria das marcas, **não**. Mas dá para conferir em dez segundos, porque o rótulo brasileiro ajuda:
 
 - **Lista de ingredientes.** O esperado é "fécula de mandioca" ou "goma de mandioca", água e às vezes sal ou conservante. Se aparecer açúcar, xarope de glicose, maltodextrina, leite condensado ou coco adoçado, a massa tem açúcar adicionado.
-- **Tabela nutricional.** Desde as novas regras da Anvisa, a tabela mostra separadamente **açúcares totais** e **açúcares adicionados**. Na goma simples, os dois costumam aparecer como 0 g.
+- **Tabela nutricional.** Desde as novas regras da Anvisa, a tabela mostra separadamente **açúcares totais** e **açúcares adicionados** ([Anvisa](https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2020/aprovada-norma-sobre-rotulagem-nutricional)). Na goma simples, os dois costumam aparecer como 0 g.
 - **Lupa na frente da embalagem.** Se o produto tiver a lupa preta de "alto em açúcar adicionado", ele não é uma goma simples. Isso aparece mais em misturas prontas de tapioca doce ou de coco.
 
 A **farinha de tapioca granulada** (a de cuscuz e de tapioca de coco) também é feita de mandioca e, sozinha, quase não tem açúcar. Já as versões "temperadas" ou "doces" podem ter, então vale a mesma leitura do rótulo.
@@ -59,7 +60,7 @@ Toque em uma opção para ver em cubos de açúcar:
 
 Sim. Aqui vale separar duas coisas que costumam se misturar.
 
-**Açúcar** e **amido** são carboidratos diferentes. A Organização Mundial da Saúde (OMS) recomenda limitar os **açúcares livres** (açúcar adicionado, mel, xaropes e sucos) a menos de 10% das calorias do dia, de preferência perto de 5%, o que dá cerca de 25 g para um adulto médio. O amido da tapioca **não entra** nessa conta.
+**Açúcar** e **amido** são carboidratos diferentes. A Organização Mundial da Saúde (OMS) recomenda limitar os **açúcares livres** (açúcar adicionado, mel, xaropes e sucos) a menos de 10% das calorias do dia, de preferência perto de 5%, o que dá cerca de 25 g para um adulto médio ([OMS](https://www.who.int/news/item/04-03-2015-who-calls-on-countries-to-reduce-sugars-intake-among-adults-and-children)). O amido da tapioca **não entra** nessa conta.
 
 Mas o corpo quebra o amido em glicose durante a digestão. Como a goma tem pouca fibra, essa glicose chega ao sangue relativamente rápido. Por isso a tapioca sozinha costuma sustentar menos do que parece e pode dar fome de novo em pouco tempo.
 

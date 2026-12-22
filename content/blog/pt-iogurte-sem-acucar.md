@@ -1,9 +1,10 @@
 lang: pt
 title: Iogurte sem açúcar: quanto açúcar tem o iogurte e como escolher no mercado
 seotitle: Iogurte Sem Açúcar: Como Escolher no Mercado
-description: Iogurte natural tem açúcar? Veja quanto açúcar têm o iogurte natural, o grego e os de fruta, a diferença entre iogurte e bebida láctea e como achar um iogurte sem açúcar adicionado no rótulo.
+description: Iogurte natural tem cerca de 4 a 6 g de açúcar por 100 g, todo lactose; os de fruta costumam ter o dobro. Como achar iogurte sem açúcar no rótulo.
 slug: iogurte-sem-acucar
 date: 2026-11-23
+updated: 2026-12-22
 keyword: iogurte sem açúcar
 image: /assets/art/pip_calm.webp
 faq: Iogurte natural tem açúcar? | Tem, mas é o açúcar do próprio leite, a lactose. Um pote de 170 g de iogurte natural integral tem por volta de 7 a 8 g de açúcares. Na tabela nutricional, a linha de açúcares adicionados fica em 0 g, porque nada foi colocado.
@@ -22,14 +23,14 @@ Valores aproximados, por 100 g, típicos de rótulos no Brasil:
 
 | Produto | Açúcares totais | Adicionados |
 |---|---|---|
-| Iogurte natural integral | ~4-5 g | 0 g |
+| Iogurte natural integral ([USDA: iogurte natural integral](https://fdc.nal.usda.gov/food-details/171284/nutrients)) | ~4-5 g | 0 g |
 | Iogurte natural desnatado | ~5-6 g | 0 g |
 | Grego natural ou zero açúcar | ~3-5 g | 0 g |
 | Grego tradicional (adoçado) | ~10-14 g | boa parte |
 | Iogurte de fruta | ~11-14 g | boa parte |
 | Bebida láctea | ~11-14 g | boa parte |
 
-As marcas variam bastante, então use a tabela como mapa e confira o rótulo do produto que você compra. Um cubo de açúcar tem cerca de 4 g.
+As marcas variam bastante, então use a tabela como mapa e confira o rótulo do produto que você compra. Aqui, um cubo = 4 g de açúcar, cerca de uma colher de chá.
 
 <div class="tool" data-tool="drink-cubes" data-set="iogurte"></div>
 
@@ -37,7 +38,7 @@ As marcas variam bastante, então use a tabela como mapa e confira o rótulo do 
 
 O iogurte nasce do leite, e o leite tem lactose. Os fermentos que transformam o leite em iogurte consomem uma parte dela, mas sobra um pouco. Por isso até o iogurte natural, sem nada adicionado, mostra alguns gramas de açúcares na tabela.
 
-A Organização Mundial da Saúde (OMS) recomenda manter os **açúcares livres** abaixo de 10% das calorias do dia, e de preferência abaixo de 5%, o que dá cerca de 25 g para um adulto. Açúcares livres são os adicionados mais os do mel, dos xaropes e dos sucos. **Os açúcares naturais do leite ficam de fora.** Ou seja, a lactose do iogurte natural não entra nessa conta. Se quiser ver o seu dia inteiro, use a calculadora em [quantas gramas de açúcar por dia](/pt/blog/quantas-gramas-de-acucar-por-dia/).
+A Organização Mundial da Saúde (OMS) recomenda manter os **açúcares livres** abaixo de 10% das calorias do dia, e de preferência abaixo de 5%, o que dá cerca de 25 g para um adulto. Açúcares livres são os adicionados mais os do mel, dos xaropes e dos sucos. **Os açúcares naturais do leite ficam de fora.** Ou seja, a lactose do iogurte natural não entra nessa conta ([OMS](https://www.who.int/news/item/04-03-2015-who-calls-on-countries-to-reduce-sugars-intake-among-adults-and-children)). Se quiser ver o seu dia inteiro, use a calculadora em [quantas gramas de açúcar por dia](/pt/blog/quantas-gramas-de-acucar-por-dia/).
 
 ## Iogurte ou bebida láctea?
 
@@ -45,7 +46,7 @@ Essa é a pegadinha mais comum do mercado. A **bebida láctea** fica ao lado do 
 
 ## Como achar um iogurte sem açúcar no rótulo
 
-Desde a nova rotulagem da Anvisa, a tabela nutricional mostra duas linhas: **açúcares totais** e **açúcares adicionados**. São elas que contam a história:
+Desde a nova rotulagem da Anvisa, a tabela nutricional mostra duas linhas: **açúcares totais** e **açúcares adicionados** ([Anvisa](https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2020/aprovada-norma-sobre-rotulagem-nutricional)). São elas que contam a história:
 
 1. **Olhe a frente.** Se tiver a lupa "ALTO EM AÇÚCAR ADICIONADO", o produto passou do limite da Anvisa. Mas não ter lupa não quer dizer que não tem açúcar.
 2. **Vá direto aos açúcares adicionados.** No iogurte natural, essa linha fica em 0 g. Em muitos iogurtes de fruta e gregos adoçados, ela passa de 5 g por 100 g.

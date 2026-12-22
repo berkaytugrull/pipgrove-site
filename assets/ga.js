@@ -56,6 +56,7 @@
       } catch (e) {}
     }
     if (android) document.documentElement.classList.add("is-android");
+    else if (/iphone|ipad|ipod/i.test(navigator.userAgent)) document.documentElement.classList.add("is-ios");
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", label); else label();
 
@@ -77,7 +78,18 @@
     var art = document.querySelector(".prose") || document.body, shown = false;
     function check() {
       var r = art.getBoundingClientRect(), read = (window.innerHeight - r.top) / Math.max(r.height, 1);
-      if (!shown && read >= 0.4) { shown = true; b.hidden = false; requestAnimationFrame(function () { b.classList.add("on"); }); removeEventListener("scroll", check); }
+      if (!shown && read >= 0.4) {
+        shown = true; b.hidden = false; requestAnimationFrame(function () { b.classList.add("on"); }); removeEventListener("scroll", check);
+        gtag("event", "appbar_view", { page_path: location.pathname, channel: ch });
+      }
+    }
+    // Hide the bar while the end-of-article app card is on screen, so only one prompt shows at a time
+    var cta = document.querySelector(".post > .cta");
+    if (cta && "IntersectionObserver" in window) {
+      new IntersectionObserver(function (es) {
+        if (!shown || b.hidden) return;
+        b.classList.toggle("on", !es[0].isIntersecting);
+      }).observe(cta);
     }
     addEventListener("scroll", check, { passive: true });
     b.querySelector("button").addEventListener("click", function () {

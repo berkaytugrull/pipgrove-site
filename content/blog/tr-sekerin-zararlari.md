@@ -1,7 +1,7 @@
 lang: tr
 title: Şekerin zararları: fazla eklenmiş şeker vücutta neye yol açabilir?
 seotitle: Şekerin Zararları: Fazla Şeker Vücudu Nasıl Etkiler?
-description: Şekerin zararları neler, hangi şeker sayılır, hangisi sayılmaz? Araştırmaların fazla eklenmiş şeker hakkında söyledikleri, korkutmadan ve abartmadan, pratik önerilerle.
+description: Şekerin zararları neler, hangi şeker sayılır, hangisi sayılmaz? Araştırmaların fazla eklenmiş şeker hakkında söyledikleri, abartmadan ve pratik önerilerle.
 slug: sekerin-zararlari
 date: 2026-11-15
 keyword: şekerin zararları

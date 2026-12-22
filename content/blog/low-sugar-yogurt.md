@@ -1,8 +1,9 @@
 title: Low Sugar Yogurt: How Much Sugar Is in Yogurt and How to Pick One
 seotitle: Low Sugar Yogurt: How Much Sugar Is in Yogurt?
-description: How much sugar is in yogurt, from plain and Greek to fruit-flavored cups, in grams and sugar cubes. How to read the label, what counts as low sugar yogurt, and easy ways to sweeten plain yogurt.
+description: Plain yogurt has about 4 to 12 g of sugar per cup, all lactose; flavored cups often have 12 to 25 g. How to read the label and pick a low sugar yogurt.
 slug: low-sugar-yogurt
 date: 2026-11-23
+updated: 2026-12-22
 keyword: low sugar yogurt
 image: /assets/art/pip_cheer.webp
 faq: How much sugar is in yogurt? | Plain yogurt has roughly 4 to 12 grams of sugar per 6 oz cup, and all of it is lactose from the milk. Fruit-flavored and vanilla yogurts usually have about 12 to 25 grams, because sugar or fruit preparations are added on top of the lactose.
@@ -21,15 +22,15 @@ Approximate sugar per serving, based on USDA FoodData Central for plain yogurts 
 
 | Yogurt | Sugar | Added | Cubes |
 |---|---|---|---|
-| Plain whole-milk, 6 oz | ~8 g | 0 g | ~2 |
-| Plain low-fat, 6 oz | ~12 g | 0 g | ~3 |
-| Plain nonfat Greek, 6 oz | ~5 g | 0 g | ~1 |
+| Plain whole-milk, 6 oz ([USDA: plain whole-milk yogurt](https://fdc.nal.usda.gov/food-details/171284/nutrients)) | ~8 g | 0 g | ~2 |
+| Plain low-fat, 6 oz ([USDA: plain low-fat yogurt](https://fdc.nal.usda.gov/food-details/170886/nutrients)) | ~12 g | 0 g | ~3 |
+| Plain nonfat Greek, 6 oz ([USDA: plain nonfat Greek yogurt](https://fdc.nal.usda.gov/food-details/170894/nutrients)) | ~5 g | 0 g | ~1 |
 | Plain skyr, 5.3 oz | ~4 g | 0 g | ~1 |
 | Fruit-flavored, 6 oz | ~15-25 g | ~8-15 g | ~4-6 |
 | Flavored Greek, 5.3 oz | ~10-16 g | ~5-10 g | ~3-4 |
 | Unsweetened plant yogurt | ~0-2 g | 0 g | 0 |
 
-Brands vary a lot, so treat this as a map, not a rulebook. One sugar cube is about 4 grams.
+Brands vary a lot, so treat this as a map, not a rulebook. Here one cube means 4 g of sugar, about one teaspoon.
 
 <div class="tool" data-tool="drink-cubes" data-set="yogurt"></div>
 
@@ -41,17 +42,17 @@ That is why the **total sugars** number on its own can be misleading. A plain lo
 
 ## How to find a low sugar yogurt on the label
 
-Since 2020, US Nutrition Facts labels show **"Includes Xg Added Sugars"** under total sugars. That one line does most of the work:
+Since 2020, US Nutrition Facts labels show **"Includes Xg Added Sugars"** under total sugars ([FDA: added sugars](https://www.fda.gov/food/nutrition-facts-label/added-sugars-nutrition-facts-label)). That one line does most of the work:
 
 1. **Look at added sugars first.** Plain yogurt reads 0 g. Many flavored cups read 8 to 15 g.
 2. **Then glance at the ingredients.** Cane sugar, honey, agave, fruit juice concentrate and syrups all count as added sugar. Fruit preparations often include sugar too.
 3. **Compare per 100 g, not per cup.** Cup sizes range from 4 to 8 oz, so a "lower sugar" cup can just be a smaller one.
 
-There is no official US definition of "low sugar." In the UK and EU, a product can only say "low sugar" when it has 5 g of sugar or less per 100 g. A 2018 study in *BMJ Open* that checked more than 900 yogurts in UK supermarkets found that only a small minority met that threshold, and many organic and children's yogurts were among the higher-sugar products. A useful everyday rule: **aim for 0 g added sugar, or only a few grams.**
+There is no official US definition of "low sugar." In the UK and EU, a product can only say "low sugar" when it has 5 g of sugar or less per 100 g ([EU Regulation 1924/2006](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1924-20141213)). A 2018 study in *BMJ Open* that checked more than 900 yogurts in UK supermarkets found that only a small minority met that threshold, and many organic and children's yogurts were among the higher-sugar products ([BMJ Open, 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC6144340/)). A useful everyday rule: **aim for 0 g added sugar, or only a few grams.**
 
 ## How much added sugar fits in a day?
 
-The American Heart Association suggests keeping added sugar to about 25 g a day for most women and 36 g for most men. The World Health Organization recommends keeping free sugars under 10% of daily energy, and ideally under 5%. Neither counts the lactose in plain yogurt.
+The American Heart Association suggests keeping added sugar to about 25 g a day for most women and 36 g for most men ([AHA](https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/sugar/added-sugars)). The World Health Organization recommends keeping free sugars under 10% of daily energy, and ideally under 5% ([WHO](https://www.who.int/news/item/04-03-2015-who-calls-on-countries-to-reduce-sugars-intake-among-adults-and-children)). Neither counts the lactose in plain yogurt.
 
 That puts a 12 g added sugar yogurt at about half of a 25 g day before lunch. It is not a reason to panic, but it is a good reason to look at the label. For the bigger picture, see [added sugar vs. natural sugar](/blog/added-sugar-vs-natural-sugar/) and [how much sugar per day](/blog/how-much-sugar-per-day/).
 
