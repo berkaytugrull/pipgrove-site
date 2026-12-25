@@ -39,7 +39,7 @@ What does **not** count: the sugar that is naturally in whole fruit, vegetables,
 
 For most people, a few sources make up most of the total:
 
-- **Sweet drinks.** One 12 oz can of regular soda has about 39 g, which is already over the daily limit for most women. See [how much sugar is in a Coke](/blog/how-much-sugar-in-coke/).
+- **Sweet drinks.** One 12 oz can of regular soda has about 39 g, which is already over the daily limit for most women. See [how much sugar is in a Coke](/blog/how-much-sugar-in-coke/). Sweet tea counts too: a medium fast food cup often has 30 to 47 g, see [how much sugar is in sweet tea](/blog/how-much-sugar-in-sweet-tea/).
 - **Coffee shop drinks.** Flavored lattes and iced coffees often carry 25 to 50 g.
 - **Breakfast.** Sweet cereal, flavored yogurt, granola and pastries add up before 9 am.
 - **Snacks and desserts.** Cookies, candy, ice cream and bars.
