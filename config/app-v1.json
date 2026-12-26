@@ -1,5 +1,6 @@
 {
   "paywallXDelayMs": 1500,
+  "hardPaywall": true,
   "day3Paywall": true,
   "lifetime": true,
   "giftOffer": true,
