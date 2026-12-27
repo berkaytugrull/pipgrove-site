@@ -83,4 +83,4 @@ Talk to a doctor if you have diabetes or prediabetes, a heart rhythm problem, hi
 - Monster Zero Ultra has no sugar but still has caffeine.
 - Sizing down, half and half, or a sugar-free bridge are the easiest first steps.
 
-If the hardest part is the moment the craving hits, [Pipgrove](/) has an SOS button for exactly that moment, and it is always free. For a step-by-step reset, try the [7-day sugar detox plan](/blog/sugar-detox-plan/).
+If the hardest part is the moment the craving hits, [Pipgrove](/) has an SOS button for exactly that moment. For a step-by-step reset, try the [7-day sugar detox plan](/blog/sugar-detox-plan/).

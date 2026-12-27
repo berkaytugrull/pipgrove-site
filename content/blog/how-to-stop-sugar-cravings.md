@@ -78,4 +78,4 @@ If you have diabetes, a history of disordered eating, or cravings that feel out 
 - Keep sweet swaps ready: berries, an apple with cinnamon, yogurt with fruit, tea.
 - Over time: sleep more, eat real meals, plan for your craving times, keep sweets out of easy reach.
 
-Want a coach in your pocket for the moment it hits? [Pipgrove](/) has an SOS button that walks you through the wave, and it is always free. Read next: [why do I crave sugar?](/blog/why-do-i-crave-sugar/) and [sugar withdrawal symptoms and timeline](/blog/sugar-withdrawal-symptoms-timeline/).
+Want a coach in your pocket for the moment it hits? [Pipgrove](/) has an SOS button that walks you through the wave. Read next: [why do I crave sugar?](/blog/why-do-i-crave-sugar/) and [sugar withdrawal symptoms and timeline](/blog/sugar-withdrawal-symptoms-timeline/).

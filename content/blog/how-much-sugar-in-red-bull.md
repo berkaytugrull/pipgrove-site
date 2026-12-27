@@ -78,4 +78,4 @@ Talk to a doctor if you have diabetes, prediabetes, a heart rhythm problem or hi
 - Red Bull Sugarfree and Zero have no sugar but still have caffeine.
 - Sizing down or going sugar-free are the two easiest first steps.
 
-If the hardest part is the moment the craving hits, [Pipgrove](/) has an SOS button for exactly that moment, and it is always free. For a step-by-step reset, try the [7-day sugar detox plan](/blog/sugar-detox-plan/).
+If the hardest part is the moment the craving hits, [Pipgrove](/) has an SOS button for exactly that moment. For a step-by-step reset, try the [7-day sugar detox plan](/blog/sugar-detox-plan/).
