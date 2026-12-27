@@ -63,4 +63,4 @@ Whole fruit has natural sugar, but it comes with fibre and water, which slow you
 
 If your cravings mostly hit late in the evening, read [why night sugar cravings happen and how to stop them](/blog/night-sugar-cravings/). Want to know how much sugar you are having now? Try the [daily sugar calculator](/blog/how-much-sugar-per-day/).
 
-[Pipgrove](/) has a swap list built in, and the SOS button walks you through a craving in two minutes. It is always free.
+[Pipgrove](/) has a swap list built in, and the SOS button walks you through a craving in two minutes.
